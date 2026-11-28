@@ -1,7 +1,7 @@
 {
   "schemaVersion": 55,
-  "checkedAt": "2026-11-28T15:14:32.444879+00:00",
-  "checkedHour": "2026-11-28T15:00:00+00:00",
+  "checkedAt": "2026-11-28T16:01:20.868352+00:00",
+  "checkedHour": "2026-11-28T16:00:00+00:00",
   "targetDate": "2026-11-28",
   "reason": "quota_limited",
   "editionDate": "2026-11-24",
@@ -10,35 +10,35 @@
     "targetDate": "2026-11-28",
     "reason": "quota_limited",
     "coverage": {
-      "upcoming": 39,
+      "upcoming": 17,
       "withOdds": 0,
-      "withModel": 17
+      "withModel": 12
     },
     "providers": {
       "fixtures": "ok",
       "odds": "empty",
       "sportmonks": "ok",
       "catalogAvailable": true,
-      "failedEventLists": 0,
+      "failedEventLists": 3,
       "failedOddsRequests": 0
     },
     "requestedLeagues": [],
     "oddsCreditsRemaining": 1,
     "budget": {
       "remaining": 1,
-      "checkedAt": "2026-11-28T13:22:10.509410+00:00",
+      "checkedAt": "2026-11-28T16:00:45.752658+00:00",
       "dailyCredits": {},
       "dailyLimits": {
         "core": 2,
         "preview": 0,
         "extra": 0
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-11-28T13:22:10.509410+00:00",
-    "runId": "46149242250"
+    "checkedAt": "2026-11-28T16:00:45.752658+00:00",
+    "runId": "46162803591"
   },
   "previewAnalysis": {
     "targetDate": "2026-11-25",
@@ -88,7 +88,7 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-11-28T15:14:30.004405+00:00",
+    "checkedAt": "2026-11-28T16:01:18.637364+00:00",
     "unresolved": 16,
     "pending": 0
   }
