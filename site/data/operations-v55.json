@@ -1,7 +1,7 @@
 {
   "schemaVersion": 55,
-  "checkedAt": "2026-11-28T23:37:17.956743+00:00",
-  "checkedHour": "2026-11-28T23:00:00+00:00",
+  "checkedAt": "2026-11-29T00:22:39.717185+00:00",
+  "checkedHour": "2026-11-29T00:00:00+00:00",
   "targetDate": "2026-11-29",
   "reason": "not_checked",
   "editionDate": "2026-11-24",
@@ -85,10 +85,28 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-11-28T23:37:15.868744+00:00",
+    "checkedAt": "2026-11-29T00:22:34.421501+00:00",
     "unresolved": 16,
     "pending": 0
   }
