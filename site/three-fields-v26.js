@@ -164,19 +164,31 @@
     </details>`;
   }
   function card(p,recommended,edition){
-    const validPrice=Number.isFinite(Number(p.price))&&Number(p.price)>1;
+    const validPrice=!p.modelOnly && Number.isFinite(Number(p.price))&&Number(p.price)>1;
+    const day = p.modelOnly ? `${dateText(osloDate(new Date(p.kickoff)))} · ` : '';
     return `<article class="tf-card">
-      <div class="tf-meta">${esc(p.league||'Fotball')} <span>· ${esc(kickoff(p.kickoff))}</span></div>
+      <div class="tf-meta">${esc(p.league||'Fotball')} <span>· ${esc(day + kickoff(p.kickoff))}</span></div>
       <div class="tf-teams">${esc(p.home)} <span class="tf-versus">mot</span> ${esc(p.away)}</div>
       <div class="tf-market"><span>${esc(p.label||'Marked under vurdering')}</span>${validPrice?`<strong>${esc(price(p.price))}</strong>`:''}</div>
-      ${analysisDetails(p,recommended,edition)}
+      ${p.modelOnly
+        ? `<p class="tf-probability-source">Modellanslag ${Math.round(p.probability * 100)} % · uten odds</p>`
+        : analysisDetails(p,recommended,edition)}
     </article>`;
   }
   let parent;
   let loading=false;
+  const lastEditions=new Map();
   async function get(path){
-    try{const response=await fetch(`data/${path}.json?t=${Date.now()}`,{cache:'no-store'});
-      return response.ok?await response.json():null;}catch{return null;}
+    try{
+      const response=await fetch(`data/${path}.json?t=${Date.now()}`,{cache:'no-store'});
+      if(response.status===404 || response.status===410)lastEditions.delete(path);
+      if(response.ok){
+        const value=await response.json();
+        if(['today','tomorrow','model-outlook'].includes(path))lastEditions.set(path,value);
+        return value;
+      }
+    }catch{/* Reapply the time filters to the last successful response below. */}
+    return lastEditions.get(path) ?? null;
   }
   function renderList(list, html){
     const expanded=new Set(Array.from(list.querySelectorAll('details.tf-analysis[open]'),
@@ -187,26 +199,58 @@
       if(expanded.has(details.getAttribute('data-analysis-key')))details.open=true;
     }
   }
+  function availableForecasts(outlook, priced, capacity, now){
+    const identity=window.OddsVisibleV40?.fixtureIdentity;
+    const generated=Date.parse(outlook?.generatedAt), expires=Date.parse(outlook?.expiresAt);
+    const day=24*60*60*1000;
+    if(!identity || !Array.isArray(outlook?.picks) ||
+       !(generated<=+now && +now<expires && expires-generated<=day))return [];
+    const keys=p=>[identity(p),p.publicationKey,p.fixtureKey,p.matchId && 'id:'+p.matchId].filter(Boolean);
+    const seen=new Set(priced.flatMap(keys));
+    const forecasts=[];
+    for(const p of outlook.picks){
+      if(forecasts.length>=capacity)break;
+      if(!p || p.modelOnly!==true || !p.matchId || !identity(p) || p.price!=null ||
+         !['H','B','U','O25','U25'].includes(p.market) || typeof p.label!=='string' || !p.label.trim() ||
+         !Number.isFinite(p.probability) || !(p.probability>0.5 && p.probability<=1))continue;
+      const start=Date.parse(p.kickoff), analysed=Date.parse(p.analysedAt ?? outlook.generatedAt);
+      if(!(analysed<=generated && start>+now && start<=expires && start<=analysed+day))continue;
+      const matchKeys=keys(p);
+      if(matchKeys.some(key=>seen.has(key)))continue;
+      for(const key of matchKeys)seen.add(key);
+      forecasts.push(p);
+    }
+    return forecasts;
+  }
   async function load(){
     if(loading)return;
     loading=true;
     try{
-      const [today,preview,update,operations]=await Promise.all([get('today'),get('tomorrow'),get('update-status-v51'),get('operations-v55')]);
+      const [today,preview,update,operations,outlook]=await Promise.all([
+        get('today'),get('tomorrow'),get('update-status-v51'),get('operations-v55'),get('model-outlook')
+      ]);
       const now=new Date();
       const chosen=window.OddsVisibleV40?.selectEdition(today,preview,now)||null;
       const edition=chosen?.edition;
       const selectedDay=chosen&&!chosen.expired?dayOf(edition):'';
       $('today-date').textContent=selectedDay?dateText(selectedDay):dateText(osloDate(now));
-      $('last-updated').textContent=selectedDay&&edition?.generatedAt?`Oppdatert ${kickoff(edition.generatedAt)}`:'';
+      const groups=chosen?.groups||{};
+      const watch=groups.watch||[];
+      const priced=Object.values(groups).flat();
+      const forecasts=availableForecasts(outlook,priced,5-watch.length,now);
+      const timestamps=forecasts.map(p=>p.analysedAt ?? outlook.generatedAt);
+      if(priced.length)timestamps.push(edition?.generatedAt);
+      const updatedAt=Math.max(...timestamps.map(Date.parse).filter(Number.isFinite));
+      $('last-updated').textContent=Number.isFinite(updatedAt)?`Oppdatert ${kickoff(updatedAt)}`:'';
       for(const id of ['safe','high','watch']){
-        const entries=chosen?.groups[id]||[];
+        const entries=id==='watch'?[...watch,...forecasts]:groups[id]||[];
         $('tf-'+id+'-count').textContent=String(entries.length);
         renderList($('tf-'+id+'-list'),()=>entries.length?
           entries.map(p=>card(p,id!=='watch',edition)).join(''):
           '<p class="tf-empty">Ingen aktuelle tips.</p>');
       }
       const status=$('tf-status');
-      const any=Object.values(chosen?.groups||{}).some(list=>list.length);
+      const any=priced.length>0||forecasts.length>0;
       parent.querySelector('.tf-columns').hidden=!any;
       const messages={source_error:'Datakilden er midlertidig utilgjengelig.',
         analysis_error:'Oppdateringen kunne ikke fullføres.',quota_limited:'Avventer tilgjengelig oddskvote.',
@@ -215,7 +259,10 @@
         not_checked:'Dagens analyse er ikke klar.'};
       const currentStatus=operations?.schemaVersion===55&&operations.targetDate===osloDate(now)?operations.reason:null;
       const delayed=['source_error','analysis_error'].includes(currentStatus);
-      status.textContent=!today&&!preview?'Tipsene kunne ikke lastes.':
+      const forecastStatus=['quota_limited','waiting_for_odds','coverage_limited','source_error','analysis_error'].includes(currentStatus)
+        ? ' '+messages[currentStatus] : '';
+      status.textContent=forecasts.length&&!priced.length?'Kampprognoser for de neste 24 timene.'+forecastStatus:
+        !today&&!preview?'Tipsene kunne ikke lastes.':
         currentStatus&&(!any||delayed)?messages[currentStatus]||(!any?'Ingen kommende tips.':''):
         !any&&update?.state==='waiting_for_odds'&&update.targetDate===osloDate(now)?'Venter på odds.':
         !any?'Ingen kommende tips.':'';

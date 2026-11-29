@@ -232,6 +232,8 @@ def _candidates(snapshot, now):
 
 def finalize(snapshot, now=None, *, publication_locks=None):
     """Choose three categories while retaining each match's first published side."""
+    from result_sources_v51 import fixture_identity
+
     at=now or dt(snapshot.get('generatedAt'))
     if not at:raise ValueError('Missing generatedAt')
     if not isinstance(snapshot.get('matches'),list):raise ValueError('Missing matches')
@@ -252,7 +254,6 @@ def finalize(snapshot, now=None, *, publication_locks=None):
     blocked=Counter()
     for category,p in candidates:
         if publication_locks:
-            from publication_policy_v53 import fixture_identity
             locked = publication_locks.get(fixture_identity(p))
             if locked and (p['market'] != locked['market'] or category != locked['category']):
                 blocked['previously_published_selection'] += 1
@@ -272,6 +273,7 @@ def finalize(snapshot, now=None, *, publication_locks=None):
             continue
         # Strip sorting/internal fields. Preserve identity and original quote.
         selection={k:v for k,v in p.items() if k!='_selectionStrength'}
+        selection['publicationKey'] = fixture_identity(p)
         token=f'{identity}|{p["marketIdentity"]}'
         selection['selectionId']='v40:'+hashlib.sha256(token.encode()).hexdigest()[:20]
         if is_qualified:

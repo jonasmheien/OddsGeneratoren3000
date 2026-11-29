@@ -11,10 +11,26 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from form_history_v38 import utc
 
 OSLO = ZoneInfo('Europe/Oslo')
 ROOT = Path(__file__).resolve().parents[1]
 PREVIEW = ROOT / 'site' / 'data' / 'tomorrow.json'
+
+
+def target_day(snapshot, now):
+    """A job crossing Oslo midnight still owns the date it originally analysed."""
+    today = now.astimezone(OSLO).date()
+    tomorrow = today + timedelta(days=1)
+    if 'generatedAt' not in snapshot:
+        return tomorrow.isoformat()
+    started = utc(snapshot['generatedAt'])
+    if started is None or started > now:
+        raise ValueError('Invalid preview analysis time')
+    target = started.astimezone(OSLO).date() + timedelta(days=1)
+    if target not in (today, tomorrow):
+        raise ValueError('Expired preview date')
+    return target.isoformat()
 
 
 def validate_preview(snapshot: dict, now: datetime) -> dict:
@@ -23,7 +39,7 @@ def validate_preview(snapshot: dict, now: datetime) -> dict:
         raise ValueError('Current time must have a timezone')
     if not isinstance(snapshot, dict):
         raise ValueError('Invalid preview JSON')
-    expected = (now.astimezone(OSLO).date() + timedelta(days=1)).isoformat()
+    expected = target_day(snapshot, now)
     if snapshot.get('localDate') != expected:
         raise ValueError(f'Wrong preview date: expected {expected}, got {snapshot.get("localDate")}')
     if (snapshot.get('dataStatus') or {}).get('fixtures') != 'ok':
@@ -69,7 +85,7 @@ def main():
     now = datetime.now(timezone.utc)
     status = snapshot.get('dataStatus') or {}
     coverage = snapshot.get('coverage') or {}
-    expected = (now.astimezone(OSLO).date() + timedelta(days=1)).isoformat()
+    expected = target_day(snapshot, now)
     if (snapshot.get('localDate') == expected and status.get('fixtures') == 'ok'
             and status.get('odds') in ('ok', 'empty')
             and isinstance(snapshot.get('matches'), list)

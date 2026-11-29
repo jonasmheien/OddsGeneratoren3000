@@ -58,20 +58,30 @@ def visible_kickoffs(edition, now):
     return picks
 
 
-def is_due(active, preview, now, *, hourly=True):
-    if not isinstance(active, dict) or now.tzinfo is None:
+def is_due(active, preview, now, *, hourly=True, attempts=None):
+    if now.tzinfo is None:
         return False
     local = now.astimezone(OSLO)
     day = local.date().isoformat()
     tomorrow = (local.date() + timedelta(days=1)).isoformat()
-    if (active.get('editionDate') or active.get('localDate')) != day:
-        return False
     if isinstance(preview, dict) and preview.get('previewEdition') is True and preview.get('editionDate') == tomorrow:
         return False
     # After midnight, the normal morning publication takes responsibility.
     # The hourly limit prevents repeated expensive data calls on API failures.
     if not 11 <= local.hour <= 23 or (hourly and local.minute > 8):
         return False
+    attempts = attempts or {}
+    last_preview = attempts.get('preview') or {}
+    checked = parse_dt(last_preview.get('checkedAt'))
+    if last_preview.get('targetDate') == tomorrow and checked and now - checked < timedelta(hours=1):
+        return False
+    active_day = (active or {}).get('editionDate') or (active or {}).get('localDate')
+    if active_day != day:
+        # A low-quota day may not create a priced edition. Today's confirmed
+        # fixture analysis can still trigger the regular evening preview.
+        core = attempts.get('core') or {}
+        return (local.hour >= 18 and (not active_day or active_day < day)
+                and core.get('targetDate') == day and (core.get('providers') or {}).get('fixtures') == 'ok')
     starts = visible_kickoffs(active, now)
     if starts:
         return max(starts) <= now.astimezone(timezone.utc)
@@ -86,7 +96,9 @@ def main():
     args = p.parse_args()
     active = read(ROOT / 'state' / 'active.json') or read(ROOT / 'site' / 'data' / 'today.json')
     preview = read(ROOT / 'site' / 'data' / 'tomorrow.json')
-    due = is_due(active, preview, datetime.now(timezone.utc), hourly=not args.broad_window)
+    analysis = read(ROOT / 'state/analysis-status-v55.json') or {}
+    due = is_due(active, preview, datetime.now(timezone.utc), hourly=not args.broad_window,
+                 attempts=analysis.get('attempts'))
     print('ROLLOVER_TOMORROW_DUE=' + str(due).lower())
     if args.due:
         raise SystemExit(0 if due else 1)

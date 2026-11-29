@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from final_selection_v40 import OSLO, dt
+from model_outlook import read_outlook
 from odds_budget_v55 import atomic_json, read_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,7 +96,8 @@ def publish(root=ROOT, now=None, *, mode='', analysis_failed=False, results_fail
         atomic_json(root / 'state/result-status-v55.json', results)
     current = attempts.get('core') or {}
     reason = current.get('reason', 'not_checked') if current.get('targetDate') == today else 'not_checked'
-    payload = {'schemaVersion': 55, 'checkedAt': now.isoformat(),
+    outlook = read_outlook(root)
+    payload = {'schemaVersion': 55, 'outlookGeneratedAt': outlook.get('generatedAt'), 'checkedAt': now.isoformat(),
                'checkedHour': now.replace(minute=0, second=0, microsecond=0).isoformat(),
                'targetDate': today, 'reason': reason,
                'editionDate': active.get('editionDate') or active.get('localDate'),
@@ -112,6 +114,10 @@ def publish(root=ROOT, now=None, *, mode='', analysis_failed=False, results_fail
             handle.write('### Driftskontroll\n\n')
             handle.write(f'- Dagens analyse: `{reason}`\n')
             handle.write(f'- Publisert utgave: `{payload["editionDate"]}`\n')
+            expiry = dt(outlook.get('expiresAt'))
+            forecasts = sum(1 for p in outlook.get('picks', []) if isinstance(p, dict)
+                            and (start := dt(p.get('kickoff'))) and expiry and now < start <= expiry)
+            handle.write(f'- Kommende kampprognoser uten odds: `{forecasts}` (inntil fem vises)\n')
             handle.write(f'- Resultatkontroll: `{results["state"]}`\n')
             if current.get('oddsCreditsRemaining') is not None:
                 handle.write(f'- Odds-kreditter igjen: `{current["oddsCreditsRemaining"]}`\n')

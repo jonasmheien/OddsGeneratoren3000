@@ -31,10 +31,11 @@ from odds_first_v25 import fixtures_from_quotes
 from international_v43 import INTERNATIONAL_KEYS
 from matchday_sports_v44 import discover_matchday_sports
 from morning_refresh_v29 import DEFERRED_ODDS_REFRESH, has_morning_edition, load_edition
+from model_outlook import publish_outlook
 from edition_status_v51 import WAITING_FOR_ODDS, no_supported_prices
 from nations_league_fixtures import verify_events as verify_nations_league_events
 from sportmonks_v45 import discover as discover_sportmonks
-from odds_budget_v55 import OddsClient, BudgetExceeded
+from odds_budget_v55 import OddsClient, BudgetExceeded, atomic_json
 from market_expansion import (TEAM_TOTAL_LINES, extend_goal_probabilities,
                               first_half_probabilities, corner_probabilities)
 import national_form_v48 as national_form
@@ -73,7 +74,7 @@ if os.getenv('ODDS_CORNERS_ENABLED','') == '1':
 MARKETS = ('H', 'U', 'B', 'O25', 'U25', 'O35', 'BTTS')
 
 
-def sports_today(fixtures: list, now: datetime, max_sports: int = ODDS_SPORTS_PER_RUN, target_date=None) -> list[str]:
+def sports_today(fixtures: list, now: datetime, max_sports: int = ODDS_SPORTS_PER_RUN, target_date=None, *, until=None) -> list[str]:
     """Use API quota on eligible upcoming competitions, not arbitrary fixed leagues."""
     counts = defaultdict(int)
     today = target_date or now.astimezone(OSLO).date()
@@ -84,7 +85,7 @@ def sports_today(fixtures: list, now: datetime, max_sports: int = ODDS_SPORTS_PE
             kickoff = iso_datetime(fixture['utcDate'])
         except (KeyError, TypeError, ValueError):
             continue
-        if kickoff <= now or kickoff.astimezone(OSLO).date() != today:
+        if kickoff <= now or (until is not None and kickoff > until) or kickoff.astimezone(OSLO).date() != today:
             continue
         code = (fixture.get('competition') or {}).get('code')
         if code in SPORT_BY_COMPETITION:
@@ -422,7 +423,7 @@ def predictions_for(m: dict, rows: list[dict]) -> list[dict]:
     return result
 
 
-def missing_form_teams(fixtures: list, now: datetime, limit: int = 16, target_date=None) -> list[int]:
+def missing_form_teams(fixtures: list, now: datetime, limit: int = 16, target_date=None, *, until=None) -> list[int]:
     """Find CL sides lacking even five past results in our fixture history.
 
     Team endpoints can return domestic-league results as well as CL matches.
@@ -436,7 +437,8 @@ def missing_form_teams(fixtures: list, now: datetime, limit: int = 16, target_da
             start=iso_datetime(m['utcDate'])
         except (KeyError,ValueError,TypeError):
             continue
-        if start<=now or start.astimezone(OSLO).date()!=(target_date or now.astimezone(OSLO).date()):
+        if (start <= now or (until is not None and start > until)
+                or start.astimezone(OSLO).date() != (target_date or now.astimezone(OSLO).date())):
             continue
         for item in ('homeTeam','awayTeam'):
             team_id=(m.get(item) or {}).get('id')
@@ -704,6 +706,9 @@ def main():
         raise ValueError('ODDS_TARGET_DAY_OFFSET must be 0 or 1')
     date = now.astimezone(OSLO).date() + timedelta(days=preview_offset)
     output_path = OUT.resolve()
+    public_output = output_path == (ROOT / 'site/data/today.json').resolve()
+    if preview_offset and public_output:
+        raise SystemExit('En forhåndsanalyse krever en egen kandidatfil (ODDS_OUTPUT_PATH).')
     execution_root = ROOT if output_path.is_relative_to(ROOT.resolve()) else output_path.parent
     _ODDS_CLIENT = OddsClient(execution_root, now, preview=preview_offset == 1)
     key = os.getenv('FOOTBALL_DATA_API_KEY', '').strip()
@@ -722,6 +727,7 @@ def main():
         last_football_request=time.monotonic()
         return fetch_json(url, {'X-Auth-Token': key})
     sports = []
+    defer_odds_refresh = False
     if key:
         # One small discovery query finds today's eligible fixtures. Pull full
         # form for just the selected competitions to avoid global truncation.
@@ -730,13 +736,19 @@ def main():
         url = BASE + '/matches?' + urlencode(query)
         try:
             response = fetch_football(url)
-            day_fixtures = response.get('matches', [])
+            day_fixtures = response.get('matches')
             if not isinstance(day_fixtures, list):
                 raise ValueError('Unknown API fixture response')
             sports = sports_today(day_fixtures, now, target_date=date)
             fixtures_by_id = {m['id']: m for m in day_fixtures if m.get('id')}
             sport_to_code = {v: k for k,v in SPORT_BY_COMPETITION.items()}
-            for sport in sports:
+            next_day = date + timedelta(days=1)
+            horizon = now + timedelta(hours=24)
+            # Tomorrow's form uses the rate-limited fixture feed. Keep today's
+            # existing allocation and add up to two leagues inside the window.
+            next_day_sports = sports_today(day_fixtures, now, max_sports=2, target_date=next_day, until=horizon)
+            history_sports = dict.fromkeys(sports + next_day_sports)
+            for sport in history_sports:
                 code = sport_to_code[sport]
                 if code.startswith('APF-'):
                     continue  # API-Football leagues have their own history source.
@@ -744,7 +756,7 @@ def main():
                     'dateFrom': (date - timedelta(days=180)).isoformat(),
                     'dateTo': (date + timedelta(days=2)).isoformat(), 'limit': 500})
                 try:
-                    hist = fetch_football(history_url).get('matches', [])
+                    hist = fetch_football(history_url).get('matches')
                     if not isinstance(hist, list):
                         raise ValueError('Unknown API history response')
                     fixtures_by_id.update({m['id']: m for m in hist if m.get('id')})
@@ -752,7 +764,11 @@ def main():
                     errors.append(f'Historikk ({code}): feil ({type(exc).__name__})')
             # CL form is often sparse in November. Supplement it with the
             # teams' league results, while staying inside the API rate limit.
-            needs=missing_form_teams(list(fixtures_by_id.values()),now,target_date=date)
+            available = list(fixtures_by_id.values())
+            needs = missing_form_teams(available, now, target_date=date)
+            if not preview_offset and len(needs) < 16:
+                next_teams = missing_form_teams(available, now, target_date=next_day, until=horizon)
+                needs = list(dict.fromkeys(needs + next_teams))[:16]
             team_requests_ok=0
             for team_id in needs:
                 url=BASE+f'/teams/{team_id}/matches?'+urlencode({
@@ -826,17 +842,8 @@ def main():
         status['requestedLeagues'] = sports[:ODDS_SPORTS_PER_RUN]
         print(f'ODDS_QUOTA remaining={remaining} leagues_found={discovered_sports_count} '
               f'leagues_requested={len(status["requestedLeagues"])}')
-        if (discovered_sports_count and not sports and preview_offset == 0
-                and status['fixtures'] == 'ok' and has_morning_edition(load_edition(), now)):
-            if OUT.resolve() != ROOT / 'site' / 'data' / 'today.json':
-                OUT.parent.mkdir(parents=True, exist_ok=True)
-                OUT.write_text(json.dumps({DEFERRED_ODDS_REFRESH: True, 'localDate': date.isoformat()}),
-                               encoding='utf-8')
-            print('Lav oddskvote. Beholder dagens publiserte utgave.')
-            from operations_v55 import record_attempt
-            record_attempt(execution_root, {'localDate':date.isoformat(), 'dataStatus':status,
-                           DEFERRED_ODDS_REFRESH:True}, now, mode=purpose)
-            return
+        defer_odds_refresh = bool(discovered_sports_count and not sports and preview_offset == 0
+                                  and status['fixtures'] == 'ok' and has_morning_edition(load_edition(), now))
         status['oddsMarketKeys'] = ['h2h', 'totals']
         successful_requests = failed_requests = 0
         for sport in sports[:ODDS_SPORTS_PER_RUN]:
@@ -967,11 +974,21 @@ def main():
     for code, c in sorted(coverage_by_league.items()):
         print(f"COVERAGE {code}: {c['upcoming']} upcoming, {c['withOdds']} with odds, "
               f"{c['withModel']} with model, {c['eligible']} picks")
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(f"Built {len(snapshot['matches'])} fixtures. Fixture status={status['fixtures']}, odds status={status['odds']}; candidates={len(snapshot['recommendations'])}; requested leagues={status.get('requestedLeagues', [])}")
+    publish_outlook(execution_root, snapshot, now)
     from operations_v55 import record_attempt
     record_attempt(execution_root, snapshot, now, mode='preview' if preview_offset else 'core')
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    if defer_odds_refresh:
+        if not public_output:
+            atomic_json(OUT, {DEFERRED_ODDS_REFRESH: True, 'localDate': date.isoformat()})
+        print('Lav oddskvote. Beholder dagens publiserte utgave.')
+        return
+    waiting = no_supported_prices(snapshot)
+    if waiting:
+        snapshot[WAITING_FOR_ODDS] = True
+    if not public_output:
+        atomic_json(OUT, snapshot)
+    print(f"Built {len(snapshot['matches'])} fixtures. Fixture status={status['fixtures']}, odds status={status['odds']}; candidates={len(snapshot['recommendations'])}; requested leagues={status.get('requestedLeagues', [])}")
     if errors:
         for error in errors:
             print('WARN:', error, file=sys.stderr)
@@ -982,14 +999,14 @@ def main():
     if not odds_key or status['odds'] == 'error':
         print('ERROR: odds-kilden er ikke tilgjengelig, behold forrige utgave', file=sys.stderr)
         sys.exit(1)
-    if no_supported_prices(snapshot):
-        snapshot[WAITING_FOR_ODDS] = True
-        OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding='utf-8')
+    if waiting:
         print('EDITION_WAITING_FOR_ODDS: ingen støttede odds tilgjengelig, behold publisert utgave')
         return
     if snapshot['coverage']['upcomingMatches'] and not snapshot['coverage']['matchedOdds']:
         print('ERROR: kommende kamper uten noen matchede odds, prøv igjen i neste morgenkjøring', file=sys.stderr)
         sys.exit(1)
+    if public_output:
+        atomic_json(OUT, snapshot)
 
 if __name__ == '__main__':
     main()

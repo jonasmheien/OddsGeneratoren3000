@@ -82,12 +82,17 @@ def result_team_key(name, is_national=False):
     return key if is_national else _RESULT_KEYS.get(key, key)
 
 
-def selection_key(pick):
+def fixture_identity(pick):
     kickoff = dt(pick.get('kickoff'))
     home, away = (team_key(pick.get(side), national(pick)) for side in ('home', 'away'))
-    if not kickoff or not home or not away or home == away or not pick.get('market'):
+    if not kickoff or not home or not away or home == away:
         return None
-    return f'{kickoff.astimezone(OSLO).date()}|{home}|{away}|{pick["market"]}'
+    return f'{kickoff.astimezone(OSLO).date()}|{home}|{away}'
+
+
+def selection_key(pick):
+    identity = fixture_identity(pick)
+    return f'{identity}|{pick["market"]}' if identity and pick.get('market') else None
 
 
 def match_saved_picks(picks, rows):
