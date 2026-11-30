@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-11-29T22:49:52.131059+00:00",
-  "expiresAt": "2026-11-30T22:49:52.131059+00:00",
+  "generatedAt": "2026-11-30T09:32:52.860061+00:00",
+  "expiresAt": "2026-12-01T09:32:52.860061+00:00",
   "picks": [
+    {
+      "fixtureKey": "2026-11-30|espanyol|getafe",
+      "publicationKey": "2026-11-30|espanyol|getafe",
+      "matchId": "564763",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "league": "Primera Division",
+      "kickoff": "2026-11-30T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.6206,
+      "modelOnly": true,
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
+    },
     {
       "fixtureKey": "2026-11-30|casapia|braga",
       "publicationKey": "2026-11-30|casapia|braga",
@@ -12,9 +26,9 @@
       "kickoff": "2026-11-30T20:15:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.605,
+      "probability": 0.6047,
       "modelOnly": true,
-      "analysedAt": "2026-11-29T22:49:52.131059+00:00"
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
     },
     {
       "fixtureKey": "2026-11-30|slbenfica|famalicao",
@@ -26,9 +40,9 @@
       "kickoff": "2026-11-30T20:15:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.5695,
+      "probability": 0.5693,
       "modelOnly": true,
-      "analysedAt": "2026-11-29T22:49:52.131059+00:00"
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
     },
     {
       "fixtureKey": "2026-11-30|odensebk|nordsjlland",
@@ -42,7 +56,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5506,
       "modelOnly": true,
-      "analysedAt": "2026-11-29T22:49:52.131059+00:00"
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
     },
     {
       "fixtureKey": "2026-11-30|lecce|atalanta",
@@ -56,7 +70,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5472,
       "modelOnly": true,
-      "analysedAt": "2026-11-29T22:49:52.131059+00:00"
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
     },
     {
       "fixtureKey": "2026-11-30|cagliari|milan",
@@ -70,7 +84,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5241,
       "modelOnly": true,
-      "analysedAt": "2026-11-29T22:49:52.131059+00:00"
+      "analysedAt": "2026-11-30T09:32:52.860061+00:00"
     }
   ]
 }
