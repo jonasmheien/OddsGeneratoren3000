@@ -1,27 +1,27 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-11-24T00:56:12.888745+00:00",
+  "generatedAt": "2026-12-01T05:49:39.527876+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 147,
+    "total": 148,
     "wins": 54,
     "losses": 77,
     "settled": 131,
     "voids": 0,
     "unverified": 16,
-    "pending": 0,
+    "pending": 1,
     "hitRatePct": 41.2
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 54,
+      "total": 55,
       "wins": 29,
       "losses": 14,
       "settled": 43,
       "voids": 0,
       "unverified": 11,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 67.4
     },
     "high": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-01",
+      "categories": {
+        "safe": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-11-23",
       "categories": {
@@ -575,6 +610,21 @@
     }
   ],
   "tips": [
+    {
+      "id": "ca94e757eef503c10ab8f30f",
+      "editionDate": "2026-12-01",
+      "category": "safe",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoff": "2026-12-01T20:00:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.2,
+      "firstPublishedAt": "2026-12-01T05:49:39.418000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "68d0ccb610de34c5aa4a543f",
       "editionDate": "2026-11-23",
@@ -3704,24 +3754,6 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
@@ -3732,7 +3764,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,

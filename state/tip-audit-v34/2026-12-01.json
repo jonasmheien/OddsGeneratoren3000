@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-01",
+  "revisions": [
+    {
+      "id": "15d7a79bb1ba83f000b7c0e0",
+      "editionGeneratedAt": "2026-12-01T05:49:26.051272+00:00",
+      "recordedAt": "2026-12-01T05:49:39.418Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 0,
+        "safe": 1,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [],
+        "safe": [
+          {
+            "matchId": "560668",
+            "home": "Coventry City",
+            "away": "Ipswich Town",
+            "league": "Premier League",
+            "kickoff": "2026-12-01T20:00:00+00:00",
+            "market": "O15",
+            "label": "Over 1,5 mål",
+            "price": 1.2,
+            "probability": 0.7857,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-01T05:49:10Z",
+            "bookmakerCount": 4,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLWL",
+              "awayLastFive": "DLLDD",
+              "modelSample": [
+                12,
+                12
+              ],
+              "formModelProbability": 0.7886,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}

@@ -2,38 +2,44 @@
   "schemaVersion": 55,
   "attempts": {
     "core": {
-      "targetDate": "2026-11-30",
-      "reason": "quota_limited",
+      "targetDate": "2026-12-01",
+      "reason": "ready",
       "coverage": {
-        "upcoming": 6,
-        "withOdds": 0,
-        "withModel": 5
+        "upcoming": 1,
+        "withOdds": 1,
+        "withModel": 1
       },
       "providers": {
         "fixtures": "ok",
-        "odds": "empty",
+        "odds": "ok",
         "sportmonks": "ok",
         "catalogAvailable": true,
         "failedEventLists": 0,
         "failedOddsRequests": 0
       },
-      "requestedLeagues": [],
-      "oddsCreditsRemaining": 1,
+      "requestedLeagues": [
+        "soccer_epl"
+      ],
+      "oddsCreditsRemaining": 494,
       "budget": {
-        "remaining": 1,
-        "checkedAt": "2026-11-30T13:42:57.592968+00:00",
-        "dailyCredits": {},
-        "dailyLimits": {
+        "remaining": 494,
+        "checkedAt": "2026-12-01T05:49:26.051272+00:00",
+        "dailyCredits": {
           "core": 2,
-          "preview": 0,
-          "extra": 0
+          "requests": 2,
+          "extra": 4
         },
-        "cacheHits": 1,
+        "dailyLimits": {
+          "core": 6,
+          "preview": 2,
+          "extra": 4
+        },
+        "cacheHits": 0,
         "denied": [],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-11-30T13:42:57.592968+00:00",
-      "runId": "46431148819"
+      "checkedAt": "2026-12-01T05:49:26.051272+00:00",
+      "runId": "46585740818"
     },
     "preview": {
       "targetDate": "2026-11-30",
