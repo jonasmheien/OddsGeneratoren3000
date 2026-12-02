@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-02T15:10:19.505038+00:00",
-  "checkedAt": "2026-12-02T17:23:09.437153+00:00",
-  "checkedHour": "2026-12-02T17:00:00+00:00",
+  "checkedAt": "2026-12-02T18:02:31.420283+00:00",
+  "checkedHour": "2026-12-02T18:00:00+00:00",
   "targetDate": "2026-12-02",
   "reason": "quota_limited",
   "editionDate": "2026-12-02",
@@ -91,9 +91,17 @@
     "runId": "46319926859"
   },
   "results": {
-    "state": "idle",
-    "matchedFixtures": 0,
-    "checkedAt": "2026-12-02T17:23:09.229334+00:00",
+    "state": "checked",
+    "sources": [
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 1,
+        "error": null
+      }
+    ],
+    "matchedFixtures": 1,
+    "checkedAt": "2026-12-02T18:02:30.483320+00:00",
     "unresolved": 16,
     "pending": 12
   }
