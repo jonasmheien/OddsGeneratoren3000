@@ -155,6 +155,7 @@ class ModelOutlookTests(unittest.TestCase):
                       patch.object(build_data, 'datetime', wraps=datetime) as clock,
                       patch.object(build_data.time, 'sleep'), patch.object(build_data, 'fetch_json', side_effect=feed),
                       patch.object(build_data, 'odds_remaining', return_value=1),
+                      patch('prediction_sources.urlopen', side_effect=TimeoutError),
                       patch.object(build_data, 'load_edition', return_value=None)):
                     clock.now.return_value = NOW
                     build_data.main()

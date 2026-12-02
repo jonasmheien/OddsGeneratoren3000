@@ -48,6 +48,7 @@ def classify(snapshot, now):
     return {'targetDate': target, 'reason': reason, 'coverage': counts,
             'providers': {'fixtures': status.get('fixtures'), 'odds': status.get('odds'),
                           'sportmonks': (status.get('sportmonks') or {}).get('state'),
+                          'vitibet': status.get('vitibet'),
                           'catalogAvailable': discovery.get('catalogAvailable'),
                           'failedEventLists': discovery.get('failedSports', 0),
                           'failedOddsRequests': status.get('failedOddsRequests', 0)},

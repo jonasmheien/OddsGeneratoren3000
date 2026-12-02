@@ -32,6 +32,7 @@ from international_v43 import INTERNATIONAL_KEYS
 from matchday_sports_v44 import discover_matchday_sports
 from morning_refresh_v29 import DEFERRED_ODDS_REFRESH, has_morning_edition, load_edition
 from model_outlook import publish_outlook
+from prediction_sources import vitibet_predictions
 from edition_status_v51 import WAITING_FOR_ODDS, no_supported_prices
 from nations_league_fixtures import verify_events as verify_nations_league_events
 from sportmonks_v45 import discover as discover_sportmonks
@@ -667,6 +668,7 @@ def build_snapshot(now: datetime, fixtures: list, odds_events: list | None, manu
         'nationalWithModel': sum((m['model'] or {}).get('modelMethod') == NATIONAL_METHOD
                                  for m in active_today),
         'externalPredictions': sum(len(m.get('predictions') or []) for m in active_today),
+        'webPredictions': sum(1 for m in active_today for pred in m['predictions'] if pred.get('entry') == 'web'),
         'manualPredictions': sum(1 for m in active_today for pred in (m.get('predictions') or []) if pred.get('entry')=='manual'),
         'apiPredictions': sum(1 for m in active_today for pred in (m.get('predictions') or []) if pred.get('entry')=='api'),
         'safeFound': len(safe_bets), 'highFound': len(high_risk),
@@ -677,6 +679,9 @@ def build_snapshot(now: datetime, fixtures: list, odds_events: list | None, manu
         {'name':'The Odds API', 'role':'Bookmakerodds', 'state':'connected' if status.get('odds')=='ok' else 'unavailable'},
         {'name':'API-Football Predictions', 'role':'Uavhengig modell',
          'state':'connected' if status.get('externalPredictionsStatus')=='ok' else 'unavailable' if status.get('externalPredictionsStatus')=='error' else 'not_connected'},
+        {'name':'Vitibet', 'role':'Fotballtips sammenholdt med verifisert lagform',
+         'state':'connected' if coverage['webPredictions'] else 'unavailable'
+                 if status.get('vitibet', {}).get('state') == 'error' else 'empty'},
         {'name':'Eksterne prognoser', 'role':'Kildeangitte, manuelt innlagte vurderinger',
          'state':'manual' if coverage['manualPredictions'] else 'not_connected'},
     ]
@@ -929,6 +934,10 @@ def main():
         status['externalPredictionsCount']=len(external)
     else:
         status['externalPredictionsStatus']='not_configured'
+    vitibet, status['vitibet'] = vitibet_predictions(fixtures, now, date, oslo=OSLO, team_key=club_identity)
+    for match_id, predictions in vitibet.items():
+        external.setdefault(match_id, []).extend(predictions)
+    print('VITIBET', status['vitibet'])
     national_history = []
     if any(national_form.is_national_fixture(match) and match.get('status') in ('TIMED', 'SCHEDULED')
            for match in fixtures):

@@ -14,6 +14,8 @@ from collections import Counter
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+from prediction_sources import backed_predictions
+
 OSLO = ZoneInfo('Europe/Oslo')
 ALIASES = {
     'hsv': 'hamburgersv', 'hamburgsv': 'hamburgersv',
@@ -181,9 +183,34 @@ def _candidates(snapshot, now):
              'qualificationTier':'qualified'}
         out.append((cat,obj))
     for m in matches:
+        odds = m.get('odds') or {}
+        for code, chance, prediction in backed_predictions(m, now):
+            q = odds.get(code)
+            if not quote(q, now, max_age=6):
+                continue
+            reference = fair(m, code, now)
+            if reference is None or abs(chance - reference) > .20:
+                continue
+            price = float(q['price'])
+            edge = chance * price - 1
+            if edge < .02:
+                continue
+            if 1.14 <= price <= 1.70 and chance >= .60 and reference >= .58:
+                category = 'safe'
+            elif 2.20 <= price <= 8 and .20 <= chance <= .60:
+                category = 'high'
+            else:
+                continue
+            reasons = [
+                f'{prediction["source"]} og formmodellen peker på samme utfall.',
+                f'Laveste anslag {chance:.0%}. Oddsen krever {1 / price:.0%} for å gå i null.',
+            ]
+            pick = _base(m, code, q, 'model', category, chance, reasons, 60 + edge * 25)
+            pick['predictionSources'] = [prediction['source']]
+            pick['predictionSourceUrl'] = prediction['url']
+            out.append((category, pick))
         model=m.get('model') or {}
         probs=model.get('probabilities') or {}
-        odds=m.get('odds') or {}
         sample=model.get('sample') or []
         es=model.get('effectiveSample') or []
         support=(len(sample)==2 and all(type(s) is int and s>=5 for s in sample)

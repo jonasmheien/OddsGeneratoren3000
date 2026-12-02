@@ -214,6 +214,7 @@ class ResultIdentityV51(unittest.TestCase):
                   patch.object(build_data, 'discover_matchday_sports', return_value=([], discovery)),
                   patch.object(build_data, 'discover_sportmonks', return_value=([], {'state': 'ok'})),
                   patch.object(build_data, 'odds_remaining', return_value=23),
+                  patch('prediction_sources.urlopen', side_effect=TimeoutError),
                   patch.object(build_data, 'datetime', Clock)):
                 build_data.main()  # The production failure previously raised SystemExit(1).
             self.assertTrue(no_supported_prices(json.loads(candidate.read_text())))

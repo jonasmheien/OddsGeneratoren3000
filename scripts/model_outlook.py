@@ -6,6 +6,7 @@ from odds_budget_v55 import atomic_json
 from quality_monitor_v42 import read_json
 from result_sources_v51 import fixture_identity
 from publication_policy_v53 import publication_locks
+from prediction_sources import backed_predictions
 
 MARKETS = ('H', 'B', 'U', 'O25', 'U25')
 WINDOW = timedelta(hours=24)
@@ -17,7 +18,7 @@ def read_outlook(root):
     return data if isinstance(data, dict) and isinstance(data.get('picks'), list) else {}
 
 
-def model_pick(match, key, now):
+def model_pick(match, key, now, *, backed=None):
     model = match.get('model')
     if not isinstance(model, dict):
         return None
@@ -35,8 +36,13 @@ def model_pick(match, key, now):
             choices.append((probability, market))
     if not choices:
         return None
+    tags = {}
     probability, market = max(choices)
+    if backed:
+        market, probability, prediction = backed
+        tags = {'predictionSources': [prediction['source']], 'predictionSourceUrl': prediction['url']}
     return {
+        **tags,
         'fixtureKey': fixture_key(match), 'publicationKey': key, 'matchId': str(match['id']),
         'home': match['home'], 'away': match['away'], 'league': match.get('league') or 'Fotball',
         'kickoff': match['kickoff'], 'market': market, 'label': market_label(market),
@@ -75,11 +81,12 @@ def publish_outlook(root, snapshot, now):
             blocked.add(key)
             continue
         odds = match.get('odds') or {}
-        if not isinstance(odds, dict) or any(
-                market_identity(code) and quote(value, now, min_books=1) for code, value in odds.items()):
+        backed = next((p for p in backed_predictions(match, now) if p[1] > .5), None)
+        if not isinstance(odds, dict) or (not backed and any(
+                market_identity(code) and quote(value, now, min_books=1) for code, value in odds.items())):
             blocked.add(key)
             continue
-        pick = model_pick(match, key, now)
+        pick = model_pick(match, key, now, backed=backed)
         if pick:
             ranked.append(pick)
         elif match.get('model') is None:
@@ -109,7 +116,7 @@ def publish_outlook(root, snapshot, now):
                 previous[key] = dict(pick, publicationKey=key, analysedAt=analysed.isoformat())
 
     def order(pick):
-        return -pick['probability'], dt(pick['kickoff']), pick['publicationKey'], pick['matchId']
+        return -bool(pick.get('predictionSources')), -pick['probability'], dt(pick['kickoff']), pick['publicationKey'], pick['matchId']
 
     chosen = {}
     for pick in sorted(ranked, key=order):

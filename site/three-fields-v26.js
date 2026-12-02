@@ -134,7 +134,9 @@
           typeof x.source==='string' && x.source.trim())[0];
     let heading='Vurdering';
     let reason='';
-    if(verifiedExpert){
+    if(p.predictionSourceUrl && p.predictionSources?.includes('Vitibet')){
+      reason='Vitibet og lagformen peker på samme utfall.';
+    }else if(verifiedExpert){
       heading='Ekspertens begrunnelse';
       reason=`${esc(verifiedExpert.reason)} <span class="tf-attribution">${esc(verifiedExpert.source)}</span>`;
     }else if(p._candidateType==='market'){
@@ -171,7 +173,7 @@
       <div class="tf-teams">${esc(p.home)} <span class="tf-versus">mot</span> ${esc(p.away)}</div>
       <div class="tf-market"><span>${esc(p.label||'Marked under vurdering')}</span>${validPrice?`<strong>${esc(price(p.price))}</strong>`:''}</div>
       ${p.modelOnly
-        ? `<p class="tf-probability-source">Modellanslag ${Math.round(p.probability * 100)} % · uten odds</p>`
+        ? `<p class="tf-probability-source">Modellanslag ${Math.round(p.probability * 100)} % · ${p.predictionSources?.includes('Vitibet')?'form og Vitibet':'uten odds'}</p>`
         : analysisDetails(p,recommended,edition)}
     </article>`;
   }
