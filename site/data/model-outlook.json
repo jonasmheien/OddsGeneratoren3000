@@ -1,43 +1,7 @@
 {
-  "generatedAt": "2026-12-02T09:51:03.158636+00:00",
-  "expiresAt": "2026-12-03T09:51:03.158636+00:00",
+  "generatedAt": "2026-12-02T10:58:01.077075+00:00",
+  "expiresAt": "2026-12-03T10:58:01.077075+00:00",
   "picks": [
-    {
-      "predictionSources": [
-        "Vitibet"
-      ],
-      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557490",
-      "fixtureKey": "2026-12-02|chelsea|crystalpalace",
-      "publicationKey": "2026-12-02|chelsea|crystalpalace",
-      "matchId": "560665",
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "league": "Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.5487,
-      "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
-    },
-    {
-      "predictionSources": [
-        "Vitibet"
-      ],
-      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1557493",
-      "fixtureKey": "2026-12-02|liverpool|sunderland",
-      "publicationKey": "2026-12-02|liverpool|sunderland",
-      "matchId": "560663",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "league": "Premier League",
-      "kickoff": "2026-12-02T19:30:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.5374,
-      "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
-    },
     {
       "predictionSources": [
         "Vitibet"
@@ -54,7 +18,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5225,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|flamengo|chapecoense",
@@ -68,7 +32,7 @@
       "label": "Hjemmeseier",
       "probability": 0.6234,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|gremio|mirassol",
@@ -82,7 +46,35 @@
       "label": "Under 2,5 mål",
       "probability": 0.5682,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-02|newcastle|manunited",
+      "publicationKey": "2026-12-02|newcastle|manunited",
+      "matchId": "560670",
+      "home": "Newcastle",
+      "away": "Man United",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.566,
+      "modelOnly": true,
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-02|brentford|arsenal",
+      "publicationKey": "2026-12-02|brentford|arsenal",
+      "matchId": "560667",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5516,
+      "modelOnly": true,
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|santos|botafogo",
@@ -96,7 +88,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5485,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|bahia|mineiro",
@@ -110,7 +102,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5468,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|palmeiras|coritiba",
@@ -124,7 +116,35 @@
       "label": "Hjemmeseier",
       "probability": 0.5464,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-02|stjohnstone|stmirren",
+      "publicationKey": "2026-12-02|stjohnstone|stmirren",
+      "matchId": "sm-match:19722728",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.546,
+      "modelOnly": true,
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-02|astonvilla|everton",
+      "publicationKey": "2026-12-02|astonvilla|everton",
+      "matchId": "560666",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5397,
+      "modelOnly": true,
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|vascodagama|vitoria",
@@ -138,7 +158,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5396,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|clubedoremo|corinthians",
@@ -152,7 +172,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5376,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-02|falkirk|motherwell",
@@ -166,7 +186,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5312,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|paranaense|saopaulo",
@@ -180,7 +200,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5261,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     },
     {
       "fixtureKey": "2026-12-03|bragantino|fluminense",
@@ -194,7 +214,21 @@
       "label": "Under 2,5 mål",
       "probability": 0.5134,
       "modelOnly": true,
-      "analysedAt": "2026-12-02T09:51:03.158636+00:00"
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-02|bournemouth|brightonhove",
+      "publicationKey": "2026-12-02|bournemouth|brightonhove",
+      "matchId": "560671",
+      "home": "Bournemouth",
+      "away": "Brighton Hove",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5037,
+      "modelOnly": true,
+      "analysedAt": "2026-12-02T10:58:01.077075+00:00"
     }
   ]
 }
