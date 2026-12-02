@@ -5742,6 +5742,270 @@
         "sourceMatchId": "560668"
       },
       "settledAt": "2026-12-02T05:41:59.605286+00:00"
+    },
+    {
+      "matchId": "564857",
+      "home": "Barça",
+      "away": "Atleti",
+      "league": "Primera Division",
+      "kickoff": "2026-12-02T20:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.31,
+      "id": "0a2d95febe363d4f1e207d5c",
+      "selectionKey": "2026-12-02|barca|atleti|O25",
+      "category": "safe",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "564857"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:b8a455b28ca30fd95640228161c7c5c5",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-02T20:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.38,
+      "id": "257ff3e097723819399543fb",
+      "selectionKey": "2026-12-02|barcelona|atleticomadrid|H",
+      "category": "safe",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "odds:b8a455b28ca30fd95640228161c7c5c5"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560669",
+      "home": "Man City",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.8,
+      "id": "2aa4ef098a3f7771f769986b",
+      "selectionKey": "2026-12-02|mancity|leedsunited|B",
+      "category": "watch",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "560669"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560664",
+      "home": "Hull City",
+      "away": "Nottingham",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.9,
+      "id": "6bd29db1bff50da428db0c94",
+      "selectionKey": "2026-12-02|hullcity|nottingham|H",
+      "category": "high",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "560664"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722731",
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.52,
+      "id": "9745a16aa6ceab46bf48ae51",
+      "selectionKey": "2026-12-02|hearts|aberdeen|H",
+      "category": "safe",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "sm-match:19722731"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560665",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.62,
+      "id": "a7482212edeaa8721c903bb1",
+      "selectionKey": "2026-12-02|chelsea|crystalpalace|H",
+      "category": "safe",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "560665"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722729",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.55,
+      "id": "be84fa8d1c3eaeb04f726978",
+      "selectionKey": "2026-12-02|rangers|dundeeunited|U25",
+      "category": "high",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "sm-match:19722729"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:3c67cd0664aafabdbc26a8b8d82fd467",
+      "home": "Dundee FC",
+      "away": "Celtic",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 8.07,
+      "id": "befa61461b6a0e5da4fcbde7",
+      "selectionKey": "2026-12-02|dundeefc|celtic|H",
+      "category": "high",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "odds:3c67cd0664aafabdbc26a8b8d82fd467"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "564855",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "Primera Division",
+      "kickoff": "2026-12-02T18:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 6.62,
+      "id": "d3aa04516192e3a919be55c9",
+      "selectionKey": "2026-12-02|realsociedad|realmadrid|H",
+      "category": "high",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "564855"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722733",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 8.07,
+      "id": "d58041029b25c5512459f99e",
+      "selectionKey": "2026-12-02|dundee|celtic|H",
+      "category": "high",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "sm-match:19722733"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560663",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.38,
+      "id": "db53d22e7c0f3500cf118267",
+      "selectionKey": "2026-12-02|liverpool|sunderland|U25",
+      "category": "watch",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "560663"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722730",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.57,
+      "id": "f240a509c4450670e11d69fb",
+      "selectionKey": "2026-12-02|kilmarnock|hibernian|O25",
+      "category": "safe",
+      "editionDate": "2026-12-02",
+      "firstPublishedAt": "2026-12-02T09:52:45.145000+00:00",
+      "publicationRevision": "8d65883b8c448f46cab539a0",
+      "sourceIds": [
+        "sm-match:19722730"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

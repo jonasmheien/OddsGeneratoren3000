@@ -1,26 +1,23 @@
 {
   "schemaVersion": 42,
-  "editionDate": "2026-12-01",
-  "editionGeneratedAt": "2026-12-01T08:35:09.789736+00:00",
-  "checkedAt": "2026-12-02T09:50:20.282210+00:00",
-  "freshness": "not_published",
-  "analysisAgeHours": 25.25,
+  "editionDate": "2026-12-02",
+  "editionGeneratedAt": "2026-12-02T09:51:03.158636+00:00",
+  "checkedAt": "2026-12-02T09:52:45.504095+00:00",
+  "freshness": "current",
+  "analysisAgeHours": 0.03,
   "data": {
-    "upcomingMatches": 1,
-    "matchesWithOdds": 1,
-    "oddsCoveragePct": 100.0,
-    "withModel": 1,
-    "oddsFixturesWithLinkedForm": 1,
-    "externalPredictions": 0,
-    "qualifiedRecommendations": 0,
-    "safeBets": 0,
-    "highRisk": 0,
-    "interestingObjects": 0,
-    "oddsCreditsRemaining": 492
+    "upcomingMatches": 23,
+    "matchesWithOdds": 22,
+    "oddsCoveragePct": 95.7,
+    "withModel": 20,
+    "oddsFixturesWithLinkedForm": 19,
+    "externalPredictions": 3,
+    "qualifiedRecommendations": 5,
+    "safeBets": 5,
+    "highRisk": 5,
+    "interestingObjects": 2,
+    "oddsCreditsRemaining": 483
   },
-  "issues": [
-    "Ingen dagsutgave publisert for i dag",
-    "Ingen eksterne prognoser er koblet til analysen"
-  ],
+  "issues": [],
   "note": "Dekning og kildetilgang er ikke et mål på historisk kalibrering, avkastning eller positiv forventet verdi."
 }

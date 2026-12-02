@@ -1,51 +1,59 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-01T05:49:26.051272+00:00",
-  "checkedAt": "2026-12-02T09:50:20.371540+00:00",
+  "outlookGeneratedAt": "2026-12-02T09:51:03.158636+00:00",
+  "checkedAt": "2026-12-02T09:52:45.595558+00:00",
   "checkedHour": "2026-12-02T09:00:00+00:00",
   "targetDate": "2026-12-02",
-  "reason": "not_checked",
-  "editionDate": "2026-12-01",
-  "editionGeneratedAt": "2026-12-01T08:35:09.789736+00:00",
+  "reason": "ready",
+  "editionDate": "2026-12-02",
+  "editionGeneratedAt": "2026-12-02T09:51:03.158636+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-01",
+    "targetDate": "2026-12-02",
     "reason": "ready",
     "coverage": {
-      "upcoming": 1,
-      "withOdds": 1,
-      "withModel": 1
+      "upcoming": 23,
+      "withOdds": 22,
+      "withModel": 20
     },
     "providers": {
       "fixtures": "ok",
       "odds": "ok",
       "sportmonks": "ok",
+      "vitibet": {
+        "state": "ok",
+        "read": 67,
+        "matched": 8,
+        "failedDates": []
+      },
       "catalogAvailable": true,
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
     "requestedLeagues": [
-      "soccer_epl"
+      "soccer_epl",
+      "soccer_spl",
+      "soccer_spain_la_liga"
     ],
-    "oddsCreditsRemaining": 492,
+    "oddsCreditsRemaining": 483,
     "budget": {
-      "remaining": 492,
-      "checkedAt": "2026-12-01T08:35:09.789736+00:00",
+      "remaining": 483,
+      "checkedAt": "2026-12-02T09:51:03.158636+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
-        "extra": 4
+        "core": 6,
+        "requests": 4,
+        "extra": 3
       },
       "dailyLimits": {
         "core": 6,
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-01T08:35:09.789736+00:00",
-    "runId": "46608245777"
+    "checkedAt": "2026-12-02T09:51:03.158636+00:00",
+    "runId": "46854962170"
   },
   "previewAnalysis": {
     "targetDate": "2026-11-30",
@@ -84,8 +92,8 @@
   "results": {
     "state": "idle",
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-02T09:50:20.050948+00:00",
+    "checkedAt": "2026-12-02T09:52:45.259082+00:00",
     "unresolved": 16,
-    "pending": 0
+    "pending": 12
   }
 }
