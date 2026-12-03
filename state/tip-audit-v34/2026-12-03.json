@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-03",
+  "revisions": [
+    {
+      "id": "b79d997dd8347ec1356111f2",
+      "editionGeneratedAt": "2026-12-03T10:08:43.603430+00:00",
+      "recordedAt": "2026-12-03T10:09:47.936Z",
+      "summary": {
+        "total": 2,
+        "qualified": 0,
+        "high": 2,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 2
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560662",
+            "home": "Tottenham",
+            "away": "Fulham",
+            "league": "Premier League",
+            "kickoff": "2026-12-03T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.64,
+            "probability": 0.267,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-03T10:08:55Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "LDDDW",
+              "modelSample": [
+                12,
+                12
+              ],
+              "formModelProbability": 0.267,
+              "bookmakerImpliedProbability": 0.20510620173004532,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:bd8eb3c65b3856156db222ba23a08423",
+            "home": "Varbergs BoIS",
+            "away": "Örgryte IS",
+            "league": "Allsvenskan",
+            "kickoff": "2026-12-03T18:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.48,
+            "probability": 0.3707,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-03T10:08:46Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.3706867970722502,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
+    }
+  ]
+}

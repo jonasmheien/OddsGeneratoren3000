@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-02",
+    "picks": [
+      {
+        "status": "lost",
+        "matchId": "sm-match:19722733",
+        "market": "H",
+        "price": 8.07
+      },
+      {
+        "status": "lost",
+        "matchId": "564855",
+        "market": "H",
+        "price": 6.62
+      },
+      {
+        "status": "lost",
+        "matchId": "560664",
+        "market": "H",
+        "price": 3.9
+      },
+      {
+        "status": "lost",
+        "matchId": "sm-match:19722729",
+        "market": "U25",
+        "price": 3.55
+      },
+      {
+        "status": "won",
+        "matchId": "564857",
+        "market": "O25",
+        "price": 1.31
+      },
+      {
+        "status": "won",
+        "matchId": "sm-match:19722731",
+        "market": "H",
+        "price": 1.52
+      },
+      {
+        "status": "won",
+        "matchId": "560665",
+        "market": "H",
+        "price": 1.62
+      },
+      {
+        "status": "won",
+        "matchId": "sm-match:19722730",
+        "market": "O25",
+        "price": 1.57
+      },
+      {
+        "status": "lost",
+        "matchId": "560663",
+        "market": "U25",
+        "price": 2.38
+      },
+      {
+        "status": "lost",
+        "matchId": "560669",
+        "market": "B",
+        "price": 4.8
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "picks": [
       {
@@ -318,47 +383,6 @@
         "matchId": "odds:b53069411f63a0d3aed21fa84d225faf",
         "market": "H",
         "price": 4.6
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "picks": [
-      {
-        "status": "won",
-        "matchId": "odds:8a1174de9079b530bd6612e3fde6e2fa",
-        "market": "H",
-        "price": 1.25
-      },
-      {
-        "status": "won",
-        "matchId": "odds:030f628eb3a7ad16c3bca6884c18c56e",
-        "market": "H",
-        "price": 1.27
-      },
-      {
-        "status": "lost",
-        "matchId": "odds:3caa30ea2ac5a1be30724132ba10d82b",
-        "market": "O25",
-        "price": 1.58
-      },
-      {
-        "status": "lost",
-        "matchId": "odds:21f1d732a768ec97ab405050ec9be408",
-        "market": "B",
-        "price": 3.98
-      },
-      {
-        "status": "won",
-        "matchId": "odds:87441c4ff41ea3d37812826345450408",
-        "market": "U25",
-        "price": 2.48
-      },
-      {
-        "status": "won",
-        "matchId": "odds:c096e9bfabbbb93326413433b7c63511",
-        "market": "H",
-        "price": 3.77
       }
     ]
   }
