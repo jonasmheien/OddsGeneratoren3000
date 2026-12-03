@@ -1,5 +1,34 @@
 {
-  "generatedAt": "2026-12-03T10:08:43.603430+00:00",
-  "expiresAt": "2026-12-04T10:08:43.603430+00:00",
-  "picks": []
+  "generatedAt": "2026-12-03T19:35:35.140071+00:00",
+  "expiresAt": "2026-12-04T19:35:35.140071+00:00",
+  "picks": [
+    {
+      "fixtureKey": "2026-12-04|telstar|groningen",
+      "publicationKey": "2026-12-04|telstar|groningen",
+      "matchId": "558812",
+      "home": "Telstar",
+      "away": "Groningen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-04T19:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.595,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T19:35:35.140071+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-04|bayern|scpaderborn",
+      "publicationKey": "2026-12-04|bayern|scpaderborn",
+      "matchId": "565882",
+      "home": "Bayern",
+      "away": "SC Paderborn",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-04T19:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.5589,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T19:35:35.140071+00:00"
+    }
+  ]
 }
