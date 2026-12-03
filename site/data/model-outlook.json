@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T19:35:35.140071+00:00",
-  "expiresAt": "2026-12-04T19:35:35.140071+00:00",
+  "generatedAt": "2026-12-03T20:31:55.381406+00:00",
+  "expiresAt": "2026-12-04T20:31:55.381406+00:00",
   "picks": [
     {
       "fixtureKey": "2026-12-04|telstar|groningen",
@@ -14,7 +14,35 @@
       "label": "Over 2,5 mål",
       "probability": 0.595,
       "modelOnly": true,
-      "analysedAt": "2026-12-03T19:35:35.140071+00:00"
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-04|sportingcp|maritimo",
+      "publicationKey": "2026-12-04|sportinglisbon|maritimo",
+      "matchId": "567365",
+      "home": "Sporting CP",
+      "away": "Marítimo",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-04T20:15:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.5922,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-04|alaves|espanyol",
+      "publicationKey": "2026-12-04|alaves|espanyol",
+      "matchId": "564770",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "league": "Primera Division",
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5792,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
     },
     {
       "fixtureKey": "2026-12-04|bayern|scpaderborn",
@@ -28,7 +56,35 @@
       "label": "Hjemmeseier",
       "probability": 0.5589,
       "modelOnly": true,
-      "analysedAt": "2026-12-03T19:35:35.140071+00:00"
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-04|toulouse|psg",
+      "publicationKey": "2026-12-04|toulouse|psg",
+      "matchId": "559609",
+      "home": "Toulouse",
+      "away": "PSG",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5281,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-04|bologna|roma",
+      "publicationKey": "2026-12-04|bologna|roma",
+      "matchId": "558502",
+      "home": "Bologna",
+      "away": "Roma",
+      "league": "Serie A",
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5026,
+      "modelOnly": true,
+      "analysedAt": "2026-12-03T20:31:55.381406+00:00"
     }
   ]
 }

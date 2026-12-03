@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-03T10:09:48.047240+00:00",
+  "generatedAt": "2026-12-03T20:33:05.045875+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 162,
+    "total": 163,
     "wins": 59,
     "losses": 83,
     "settled": 142,
     "voids": 0,
     "unverified": 18,
-    "pending": 2,
+    "pending": 3,
     "hitRatePct": 41.5
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 78,
+      "total": 79,
       "wins": 14,
       "losses": 56,
       "settled": 70,
       "voids": 0,
       "unverified": 6,
-      "pending": 2,
+      "pending": 3,
       "hitRatePct": 20.0
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-04",
+      "categories": {
+        "safe": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-03",
       "categories": {
@@ -681,6 +716,21 @@
   ],
   "tips": [
     {
+      "id": "03e050a02f9f3be3c7abf4f0",
+      "editionDate": "2026-12-04",
+      "category": "high",
+      "home": "Sheffield Utd",
+      "away": "West Ham",
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.05,
+      "firstPublishedAt": "2026-12-03T20:33:04.414000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "id": "417f1353b14cdce71cc924cc",
       "editionDate": "2026-12-03",
       "category": "high",
@@ -707,7 +757,12 @@
       "price": 4.64,
       "firstPublishedAt": "2026-12-03T10:09:47.936000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -4094,40 +4149,22 @@
     }
   ],
   "resultFeed": {
-    "state": "degraded",
+    "state": "checked",
     "sources": [
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 6,
+        "matchedFixtures": 1,
         "error": null
       },
       {
         "provider": "Sportmonks",
         "state": "checked",
-        "matchedFixtures": 4,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "unavailable",
-        "matchedFixtures": 0,
-        "error": "HTTPError"
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
         "matchedFixtures": 0,
         "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "unavailable",
-        "matchedFixtures": 0,
-        "error": "HTTPError"
       }
     ],
-    "matchedFixtures": 10
+    "matchedFixtures": 1
   },
   "publicationPolicy": {
     "version": 53,

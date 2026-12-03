@@ -6116,6 +6116,33 @@
         "560662"
       ],
       "result": {
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
+      }
+    },
+    {
+      "matchId": "561979",
+      "home": "Sheffield Utd",
+      "away": "West Ham",
+      "league": "Championship",
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.05,
+      "id": "03e050a02f9f3be3c7abf4f0",
+      "selectionKey": "2026-12-04|sheffieldutd|westham|H",
+      "category": "high",
+      "editionDate": "2026-12-04",
+      "firstPublishedAt": "2026-12-03T20:33:04.414000+00:00",
+      "publicationRevision": "80c4a609e487ad6070191038",
+      "sourceIds": [
+        "561979"
+      ],
+      "result": {
         "status": "scheduled"
       }
     }

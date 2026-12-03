@@ -35,7 +35,12 @@
       "publicationKey": "2026-12-03|tottenham|fulham",
       "selectionId": "v40:ed96a3d9758bd118d226",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     }
   ],
@@ -3912,6 +3917,6 @@
     ]
   },
   "editionDate": "2026-12-03",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-03T20:33:05.045875+00:00",
   "editionLocked": true
 }

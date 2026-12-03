@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-03T19:35:35.140071+00:00",
-  "checkedAt": "2026-12-03T19:36:12.776664+00:00",
-  "checkedHour": "2026-12-03T19:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-03T20:31:55.381406+00:00",
+  "checkedAt": "2026-12-03T20:33:06.420763+00:00",
+  "checkedHour": "2026-12-03T20:00:00+00:00",
   "targetDate": "2026-12-03",
   "reason": "quota_limited",
   "editionDate": "2026-12-03",
@@ -56,38 +56,54 @@
     "runId": "47186636302"
   },
   "previewAnalysis": {
-    "targetDate": "2026-11-30",
+    "targetDate": "2026-12-04",
     "reason": "quota_limited",
     "coverage": {
-      "upcoming": 6,
-      "withOdds": 0,
-      "withModel": 5
+      "upcoming": 8,
+      "withOdds": 2,
+      "withModel": 8
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "empty",
+      "odds": "ok",
       "sportmonks": "ok",
+      "vitibet": {
+        "state": "ok",
+        "read": 72,
+        "matched": 5,
+        "failedDates": []
+      },
       "catalogAvailable": true,
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [],
-    "oddsCreditsRemaining": 1,
+    "requestedLeagues": [
+      "soccer_efl_champ",
+      "soccer_france_ligue_one"
+    ],
+    "oddsCreditsRemaining": 471,
     "budget": {
-      "remaining": 1,
-      "checkedAt": "2026-11-29T22:49:52.131059+00:00",
-      "dailyCredits": {},
-      "dailyLimits": {
-        "core": 2,
-        "preview": 0,
-        "extra": 0
+      "remaining": 471,
+      "checkedAt": "2026-12-03T20:31:55.381406+00:00",
+      "dailyCredits": {
+        "core": 6,
+        "requests": 6,
+        "extra": 4,
+        "preview": 2
       },
-      "cacheHits": 0,
-      "denied": [],
+      "dailyLimits": {
+        "core": 6,
+        "preview": 2,
+        "extra": 4
+      },
+      "cacheHits": 1,
+      "denied": [
+        "preview"
+      ],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-11-29T22:49:52.131059+00:00",
-    "runId": "46319926859"
+    "checkedAt": "2026-12-03T20:31:55.381406+00:00",
+    "runId": "47196907355"
   },
   "results": {
     "state": "checked",
@@ -95,7 +111,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -105,9 +121,9 @@
         "error": null
       }
     ],
-    "matchedFixtures": 0,
-    "checkedAt": "2026-12-03T19:36:10.035913+00:00",
+    "matchedFixtures": 1,
+    "checkedAt": "2026-12-03T20:33:05.045875+00:00",
     "unresolved": 18,
-    "pending": 2
+    "pending": 3
   }
 }
