@@ -12,16 +12,16 @@
       "market": "B",
       "marketType": "match_result",
       "label": "Borteseier",
-      "price": 4.64,
+      "price": 4.7,
       "bookmakers": 23,
-      "oddsUpdatedAt": "2026-12-03T10:08:55Z",
+      "oddsUpdatedAt": "2026-12-03T15:07:50Z",
       "oddsSource": "The Odds API · bookmaker-median",
       "probability": 0.267,
       "category": "high",
       "qualificationTier": "model",
       "_candidateType": "model",
       "rationale": [
-        "Modellkandidat: 27 % formanslag mot 21 % fra bookmakerodds.",
+        "Modellkandidat: 27 % formanslag mot 20 % fra bookmakerodds.",
         "Ikke historisk kalibrert eller godkjent som dokumentert verdiobjekt."
       ],
       "fixtureKey": "2026-12-03|tottenham|fulham",
@@ -37,55 +37,20 @@
       "result": {
         "status": "scheduled"
       }
-    },
-    {
-      "matchId": "odds:bd8eb3c65b3856156db222ba23a08423",
-      "home": "Varbergs BoIS",
-      "away": "Örgryte IS",
-      "kickoff": "2026-12-03T18:00:00+00:00",
-      "league": "Allsvenskan",
-      "market": "H",
-      "marketType": "match_result",
-      "label": "Hjemmeseier",
-      "price": 2.48,
-      "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-03T10:08:46Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.3707,
-      "category": "high",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 37 %.",
-        "Ingen dokumentert positiv spillverdi."
-      ],
-      "fixtureKey": "2026-12-03|varbergsbois|orgryteis",
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "home"
-      },
-      "publicationKey": "2026-12-03|varbergsbois|orgryteis",
-      "selectionId": "v40:643225eca7697d23780d",
-      "result": {
-        "status": "scheduled"
-      }
     }
   ],
   "coverage": {
-    "upcomingMatches": 3,
-    "matchedOdds": 3,
+    "upcomingMatches": 2,
+    "matchedOdds": 2,
     "withModel": 2,
     "oddsWithVerifiedForm": 2,
     "nationalWithModel": 0,
-    "externalPredictions": 1,
-    "webPredictions": 1,
+    "externalPredictions": 0,
+    "webPredictions": 0,
     "manualPredictions": 0,
     "apiPredictions": 0,
     "safeFound": 0,
-    "highFound": 2,
+    "highFound": 1,
     "targetPerCategory": [
       3,
       5
@@ -111,7 +76,7 @@
     {
       "name": "Vitibet",
       "role": "Fotballtips sammenholdt med verifisert lagform",
-      "state": "connected"
+      "state": "empty"
     },
     {
       "name": "Eksterne prognoser",
@@ -135,13 +100,13 @@
     "minimumConservativeScenarioEdge": 0.02,
     "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
   },
-  "generatedAt": "2026-12-03T10:08:43.603430+00:00",
+  "generatedAt": "2026-12-03T15:07:42.961484+00:00",
   "localDate": "2026-12-03",
   "dataStatus": {
     "fixtures": "ok",
     "odds": "ok",
     "teamFormRequests": 0,
-    "fixtureCount": 2473,
+    "fixtureCount": 2472,
     "sportmonks": {
       "state": "ok",
       "matches": 145,
@@ -161,15 +126,13 @@
         "soccer_epl",
         "soccer_sweden_allsvenskan"
       ],
-      "errors": [
-        "Events unavailable for soccer_spain_segunda_division"
-      ],
+      "errors": [],
       "checkedSports": 17,
-      "failedSports": 1
+      "failedSports": 0
     },
     "internationalSportsSelected": [],
-    "oddsCreditsRemaining": 477,
-    "oddsBudgetLimited": false,
+    "oddsCreditsRemaining": 473,
+    "oddsBudgetLimited": true,
     "requestedLeagues": [
       "soccer_epl",
       "soccer_sweden_allsvenskan"
@@ -178,29 +141,32 @@
       "h2h",
       "totals"
     ],
-    "extraEventsLoaded": 1,
-    "successfulOddsRequests": 2,
+    "extraMarketsSkippedQuota": true,
+    "extraEventsLoaded": 0,
+    "successfulOddsRequests": 1,
     "failedOddsRequests": 0,
-    "oddsEventCount": 2,
+    "oddsEventCount": 1,
     "oddsBudget": {
-      "remaining": 477,
-      "checkedAt": "2026-12-03T10:08:43.603430+00:00",
+      "remaining": 473,
+      "checkedAt": "2026-12-03T15:07:42.961484+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
-        "extra": 2
+        "core": 6,
+        "requests": 5,
+        "extra": 4
       },
       "dailyLimits": {
         "core": 6,
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
-      "denied": [],
+      "cacheHits": 1,
+      "denied": [
+        "core"
+      ],
       "uncertainCredits": 0
     },
     "oddsFixtureSource": "The Odds API (bookmaker listings)",
-    "oddsFirstFixtures": 2,
+    "oddsFirstFixtures": 1,
     "officialFormBridge": {
       "historyFixturesAvailable": 932,
       "matchedOddsTeams": 2,
@@ -218,18 +184,12 @@
     },
     "externalPredictionsStatus": "not_configured",
     "vitibet": {
-      "state": "ok",
-      "read": 21,
-      "matched": 1,
+      "state": "empty",
+      "read": 13,
+      "matched": 0,
       "failedDates": []
     },
     "coverageByLeague": {
-      "ODDS-SWE": {
-        "upcoming": 1,
-        "withOdds": 1,
-        "withModel": 0,
-        "eligible": 0
-      },
       "PL": {
         "upcoming": 1,
         "withOdds": 1,
@@ -244,144 +204,18 @@
       }
     },
     "analysisReadiness": {
-      "upcoming": 3,
-      "matchedOdds": 3,
+      "upcoming": 2,
+      "matchedOdds": 2,
       "withModel": 2,
       "recommended": 0,
       "safe": 0,
-      "highRisk": 2,
-      "message": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
+      "highRisk": 1,
+      "message": "Vanligste avvisning skyldtes for lav beregnet spillverdi."
     }
   },
   "errors": [],
   "method": "Konservativ ikke-kalibrert Poisson-baseline fra siste inntil 6 registrerte resultater. Screening er en hypotese, ikke dokumentert positiv forventningsverdi.",
   "matches": [
-    {
-      "id": "odds:bd8eb3c65b3856156db222ba23a08423",
-      "league": "Allsvenskan",
-      "leagueCode": "ODDS-SWE",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Varbergs BoIS",
-      "away": "Örgryte IS",
-      "homeAliases": [
-        "Varbergs BoIS"
-      ],
-      "awayAliases": [
-        "Örgryte IS"
-      ],
-      "kickoff": "2026-12-03T18:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 2.48,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-03T10:08:46Z",
-          "sampleBook": "pmu_fr"
-        },
-        "B": {
-          "price": 2.55,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-03T10:08:46Z",
-          "sampleBook": "unibet_fr"
-        },
-        "U": {
-          "price": 3.42,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-03T10:08:46Z",
-          "sampleBook": "betsson"
-        },
-        "O25": {
-          "price": 1.73,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-03T10:08:46Z",
-          "sampleBook": "codere_it"
-        },
-        "U25": {
-          "price": 2.03,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-03T10:08:46Z",
-          "sampleBook": "pinnacle"
-        },
-        "O35": {
-          "price": 2.86,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-03T10:08:32Z",
-          "sampleBook": "pinnacle"
-        },
-        "O15": {
-          "price": 1.24,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-03T10:08:32Z",
-          "sampleBook": "pinnacle"
-        },
-        "U35": {
-          "price": 1.39,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-03T10:08:32Z",
-          "sampleBook": "pinnacle"
-        },
-        "U15": {
-          "price": 3.85,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-03T10:08:32Z",
-          "sampleBook": "codere_it"
-        },
-        "H1O15": {
-          "price": 2.54,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-03T10:08:04Z",
-          "sampleBook": "gtbets"
-        },
-        "H1U15": {
-          "price": 1.48,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-03T10:08:04Z",
-          "sampleBook": "gtbets"
-        }
-      },
-      "predictions": [
-        {
-          "source": "Vitibet",
-          "entry": "web",
-          "market": "H",
-          "probabilities": {
-            "H": 0.6
-          },
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1653398",
-          "observedAt": "2026-12-03T10:08:43.603430+00:00"
-        }
-      ]
-    },
     {
       "id": "560662",
       "league": "Premier League",
@@ -754,39 +588,39 @@
       },
       "odds": {
         "B": {
-          "price": 4.64,
+          "price": 4.7,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "nordicbet"
         },
         "H": {
-          "price": 1.77,
+          "price": 1.76,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
+          "lastUpdated": "2026-12-03T15:07:50Z",
           "sampleBook": "mybookieag"
         },
         "U": {
-          "price": 3.7,
+          "price": 3.72,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "winamax_de"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "gtbets"
         },
         "O25": {
-          "price": 1.88,
+          "price": 1.89,
           "source": "The Odds API · bookmaker-median",
           "books": 16,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "unibet_se"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "mybookieag"
         },
         "U25": {
-          "price": 1.93,
+          "price": 1.91,
           "source": "The Odds API · bookmaker-median",
           "books": 16,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "unibet_se"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": []
@@ -1163,39 +997,39 @@
       },
       "odds": {
         "B": {
-          "price": 4.64,
+          "price": 4.7,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "nordicbet"
         },
         "H": {
-          "price": 1.77,
+          "price": 1.76,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
+          "lastUpdated": "2026-12-03T15:07:50Z",
           "sampleBook": "mybookieag"
         },
         "U": {
-          "price": 3.7,
+          "price": 3.72,
           "source": "The Odds API · bookmaker-median",
           "books": 23,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "winamax_de"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "gtbets"
         },
         "O25": {
-          "price": 1.88,
+          "price": 1.89,
           "source": "The Odds API · bookmaker-median",
           "books": 16,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "unibet_se"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "mybookieag"
         },
         "U25": {
-          "price": 1.93,
+          "price": 1.91,
           "source": "The Odds API · bookmaker-median",
           "books": 16,
-          "lastUpdated": "2026-12-03T10:08:55Z",
-          "sampleBook": "unibet_se"
+          "lastUpdated": "2026-12-03T15:07:50Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": []
@@ -2693,379 +2527,6 @@
       "predictions": []
     },
     {
-      "id": "561979",
-      "league": "Championship",
-      "leagueCode": "ELC",
-      "leagueCrest": "https://crests.football-data.org/ELC.png",
-      "homeCrest": "https://crests.football-data.org/356.png",
-      "awayCrest": "https://crests.football-data.org/563.png",
-      "home": "Sheffield Utd",
-      "away": "West Ham",
-      "homeAliases": [
-        "Sheffield United FC"
-      ],
-      "awayAliases": [
-        "West Ham United FC"
-      ],
-      "kickoff": "2026-12-04T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "DDWLWWD",
-      "formAway": "WLDLDLL",
-      "formMatchesHome": [
-        {
-          "matchId": "561966",
-          "source": "football-data.org",
-          "sourceMatchId": "561966",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-28T15:00:00Z",
-          "localDate": "2026-11-28",
-          "homeTeam": {
-            "id": 69,
-            "name": "Queens Park Rangers FC"
-          },
-          "awayTeam": {
-            "id": 356,
-            "name": "Sheffield United FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": 356,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "Queens Park Rangers FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561956",
-          "source": "football-data.org",
-          "sourceMatchId": "561956",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-24T19:45:00Z",
-          "localDate": "2026-11-24",
-          "homeTeam": {
-            "id": 356,
-            "name": "Sheffield United FC"
-          },
-          "awayTeam": {
-            "id": 340,
-            "name": "Southampton FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": 356,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "Southampton FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561941",
-          "source": "football-data.org",
-          "sourceMatchId": "561941",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-21T15:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 356,
-            "name": "Sheffield United FC"
-          },
-          "awayTeam": {
-            "id": 346,
-            "name": "Watford FC"
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "analyzedTeamId": 356,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Watford FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561931",
-          "source": "football-data.org",
-          "sourceMatchId": "561931",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-07T15:00:00Z",
-          "localDate": "2026-11-07",
-          "homeTeam": {
-            "id": 348,
-            "name": "Charlton Athletic FC"
-          },
-          "awayTeam": {
-            "id": 356,
-            "name": "Sheffield United FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": 356,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Charlton Athletic FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561919",
-          "source": "football-data.org",
-          "sourceMatchId": "561919",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-03T19:45:00Z",
-          "localDate": "2026-11-03",
-          "homeTeam": {
-            "id": 1081,
-            "name": "Preston North End FC"
-          },
-          "awayTeam": {
-            "id": 356,
-            "name": "Sheffield United FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "analyzedTeamId": 356,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Preston North End FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [
-        {
-          "matchId": "561974",
-          "source": "football-data.org",
-          "sourceMatchId": "561974",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-28T15:00:00Z",
-          "localDate": "2026-11-28",
-          "homeTeam": {
-            "id": 563,
-            "name": "West Ham United FC"
-          },
-          "awayTeam": {
-            "id": 70,
-            "name": "Stoke City FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 563,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Stoke City FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561955",
-          "source": "football-data.org",
-          "sourceMatchId": "561955",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-24T19:45:00Z",
-          "localDate": "2026-11-24",
-          "homeTeam": {
-            "id": 325,
-            "name": "Portsmouth FC"
-          },
-          "awayTeam": {
-            "id": 563,
-            "name": "West Ham United FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 563,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Portsmouth FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561951",
-          "source": "football-data.org",
-          "sourceMatchId": "561951",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-21T15:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 563,
-            "name": "West Ham United FC"
-          },
-          "awayTeam": {
-            "id": 1081,
-            "name": "Preston North End FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": 563,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "Preston North End FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561935",
-          "source": "football-data.org",
-          "sourceMatchId": "561935",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-07T15:00:00Z",
-          "localDate": "2026-11-07",
-          "homeTeam": {
-            "id": 59,
-            "name": "Blackburn Rovers FC"
-          },
-          "awayTeam": {
-            "id": 563,
-            "name": "West Ham United FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": 563,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Blackburn Rovers FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "561925",
-          "source": "football-data.org",
-          "sourceMatchId": "561925",
-          "competition": "Championship",
-          "competitionCode": "ELC",
-          "kickoffUtc": "2026-11-04T19:45:00Z",
-          "localDate": "2026-11-04",
-          "homeTeam": {
-            "id": 715,
-            "name": "Cardiff City FC"
-          },
-          "awayTeam": {
-            "id": 563,
-            "name": "West Ham United FC"
-          },
-          "homeGoals": 3,
-          "awayGoals": 3,
-          "analyzedTeamId": 563,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "Cardiff City FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 7,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 7,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": {
-        "probabilities": {
-          "H": 0.5188,
-          "U": 0.2389,
-          "B": 0.2423,
-          "O25": 0.5323,
-          "U25": 0.4677,
-          "O35": 0.3097,
-          "BTTS": 0.5452,
-          "O15": 0.7689,
-          "U15": 0.2311,
-          "U35": 0.6919,
-          "BTTSN": 0.4548,
-          "THO05": 0.8191,
-          "THU05": 0.1809,
-          "THO15": 0.5099,
-          "THU15": 0.4901,
-          "THO25": 0.2454,
-          "THU25": 0.7546,
-          "TAO05": 0.6638,
-          "TAU05": 0.3362,
-          "TAO15": 0.2973,
-          "TAU15": 0.7027,
-          "TAO25": 0.0976,
-          "TAU25": 0.9024,
-          "H1O05": 0.7442,
-          "H1O15": 0.3954,
-          "H1U15": 0.6046
-        },
-        "expectedGoals": [
-          1.71,
-          1.09
-        ],
-        "sample": [
-          7,
-          7
-        ],
-        "quality": "basic",
-        "effectiveSample": [
-          5.97,
-          5.98
-        ],
-        "modelMethod": "strength_adjusted_v21",
-        "historyWindowDays": 180
-      },
-      "odds": {},
-      "predictions": []
-    },
-    {
       "id": "564770",
       "league": "Primera Division",
       "leagueCode": "PD",
@@ -3431,6 +2892,379 @@
         "effectiveSample": [
           9.35,
           9.36
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {},
+      "predictions": []
+    },
+    {
+      "id": "561979",
+      "league": "Championship",
+      "leagueCode": "ELC",
+      "leagueCrest": "https://crests.football-data.org/ELC.png",
+      "homeCrest": "https://crests.football-data.org/356.png",
+      "awayCrest": "https://crests.football-data.org/563.png",
+      "home": "Sheffield Utd",
+      "away": "West Ham",
+      "homeAliases": [
+        "Sheffield United FC"
+      ],
+      "awayAliases": [
+        "West Ham United FC"
+      ],
+      "kickoff": "2026-12-04T20:00:00+00:00",
+      "status": "SCHEDULED",
+      "formHome": "DDWLWWD",
+      "formAway": "WLDLDLL",
+      "formMatchesHome": [
+        {
+          "matchId": "561966",
+          "source": "football-data.org",
+          "sourceMatchId": "561966",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-28T15:00:00Z",
+          "localDate": "2026-11-28",
+          "homeTeam": {
+            "id": 69,
+            "name": "Queens Park Rangers FC"
+          },
+          "awayTeam": {
+            "id": 356,
+            "name": "Sheffield United FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 356,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "Queens Park Rangers FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561956",
+          "source": "football-data.org",
+          "sourceMatchId": "561956",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-24T19:45:00Z",
+          "localDate": "2026-11-24",
+          "homeTeam": {
+            "id": 356,
+            "name": "Sheffield United FC"
+          },
+          "awayTeam": {
+            "id": 340,
+            "name": "Southampton FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 356,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Southampton FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561941",
+          "source": "football-data.org",
+          "sourceMatchId": "561941",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-21T15:00:00Z",
+          "localDate": "2026-11-21",
+          "homeTeam": {
+            "id": 356,
+            "name": "Sheffield United FC"
+          },
+          "awayTeam": {
+            "id": 346,
+            "name": "Watford FC"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 356,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Watford FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561931",
+          "source": "football-data.org",
+          "sourceMatchId": "561931",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-07T15:00:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 348,
+            "name": "Charlton Athletic FC"
+          },
+          "awayTeam": {
+            "id": 356,
+            "name": "Sheffield United FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "analyzedTeamId": 356,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Charlton Athletic FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561919",
+          "source": "football-data.org",
+          "sourceMatchId": "561919",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-03T19:45:00Z",
+          "localDate": "2026-11-03",
+          "homeTeam": {
+            "id": 1081,
+            "name": "Preston North End FC"
+          },
+          "awayTeam": {
+            "id": 356,
+            "name": "Sheffield United FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "analyzedTeamId": 356,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Preston North End FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "561974",
+          "source": "football-data.org",
+          "sourceMatchId": "561974",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-28T15:00:00Z",
+          "localDate": "2026-11-28",
+          "homeTeam": {
+            "id": 563,
+            "name": "West Ham United FC"
+          },
+          "awayTeam": {
+            "id": 70,
+            "name": "Stoke City FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 563,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Stoke City FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561955",
+          "source": "football-data.org",
+          "sourceMatchId": "561955",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-24T19:45:00Z",
+          "localDate": "2026-11-24",
+          "homeTeam": {
+            "id": 325,
+            "name": "Portsmouth FC"
+          },
+          "awayTeam": {
+            "id": 563,
+            "name": "West Ham United FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 563,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Portsmouth FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561951",
+          "source": "football-data.org",
+          "sourceMatchId": "561951",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-21T15:00:00Z",
+          "localDate": "2026-11-21",
+          "homeTeam": {
+            "id": 563,
+            "name": "West Ham United FC"
+          },
+          "awayTeam": {
+            "id": 1081,
+            "name": "Preston North End FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 563,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Preston North End FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561935",
+          "source": "football-data.org",
+          "sourceMatchId": "561935",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-07T15:00:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 59,
+            "name": "Blackburn Rovers FC"
+          },
+          "awayTeam": {
+            "id": 563,
+            "name": "West Ham United FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "analyzedTeamId": 563,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Blackburn Rovers FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "561925",
+          "source": "football-data.org",
+          "sourceMatchId": "561925",
+          "competition": "Championship",
+          "competitionCode": "ELC",
+          "kickoffUtc": "2026-11-04T19:45:00Z",
+          "localDate": "2026-11-04",
+          "homeTeam": {
+            "id": 715,
+            "name": "Cardiff City FC"
+          },
+          "awayTeam": {
+            "id": 563,
+            "name": "West Ham United FC"
+          },
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "analyzedTeamId": 563,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "Cardiff City FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 7,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 7,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.5188,
+          "U": 0.2389,
+          "B": 0.2423,
+          "O25": 0.5323,
+          "U25": 0.4677,
+          "O35": 0.3097,
+          "BTTS": 0.5452,
+          "O15": 0.7689,
+          "U15": 0.2311,
+          "U35": 0.6919,
+          "BTTSN": 0.4548,
+          "THO05": 0.8191,
+          "THU05": 0.1809,
+          "THO15": 0.5099,
+          "THU15": 0.4901,
+          "THO25": 0.2454,
+          "THU25": 0.7546,
+          "TAO05": 0.6638,
+          "TAU05": 0.3362,
+          "TAO15": 0.2973,
+          "TAU15": 0.7027,
+          "TAO25": 0.0976,
+          "TAU25": 0.9024,
+          "H1O05": 0.7442,
+          "H1O15": 0.3954,
+          "H1U15": 0.6046
+        },
+        "expectedGoals": [
+          1.71,
+          1.09
+        ],
+        "sample": [
+          7,
+          7
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          5.97,
+          5.98
         ],
         "modelMethod": "strength_adjusted_v21",
         "historyWindowDays": 180
@@ -3812,212 +3646,6 @@
       "predictions": []
     }
   ],
-  "additionalMarkets": {
-    "tips": [],
-    "watchlist": [
-      {
-        "matchId": "560662",
-        "home": "Tottenham",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "O25",
-        "label": "Over 2,5 mål",
-        "marketType": "goals",
-        "price": 1.88,
-        "bookmakers": 16,
-        "oddsUpdatedAt": "2026-12-03T10:08:55Z",
-        "probability": 0.3803,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 16 bookmakere",
-          "Eget, ikke-kalibrert modellanslag: 38 %"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 12
-      },
-      {
-        "matchId": "odds:0c1ccc010b185ada698661a21316696c",
-        "home": "Tottenham Hotspur",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "O25",
-        "label": "Over 2,5 mål",
-        "marketType": "goals",
-        "price": 1.88,
-        "bookmakers": 16,
-        "oddsUpdatedAt": "2026-12-03T10:08:55Z",
-        "probability": 0.3803,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 16 bookmakere",
-          "Eget, ikke-kalibrert modellanslag: 38 %"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 12
-      },
-      {
-        "matchId": "odds:bd8eb3c65b3856156db222ba23a08423",
-        "home": "Varbergs BoIS",
-        "away": "Örgryte IS",
-        "league": "Allsvenskan",
-        "kickoff": "2026-12-03T18:00:00+00:00",
-        "market": "O25",
-        "label": "Over 2,5 mål",
-        "marketType": "goals",
-        "price": 1.73,
-        "bookmakers": 9,
-        "oddsUpdatedAt": "2026-12-03T10:08:46Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 9 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "560662",
-        "home": "Tottenham",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "COO105",
-        "label": "Over 10.5 hjørnespark",
-        "marketType": "corners",
-        "price": 1.85,
-        "bookmakers": 2,
-        "oddsUpdatedAt": "2026-12-03T10:09:35Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Mangler verifiserbar kort- eller hjørnesparkhistorikk",
-          "Pris fra 2 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "560662",
-        "home": "Tottenham",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "COU105",
-        "label": "Under 10.5 hjørnespark",
-        "marketType": "corners",
-        "price": 1.92,
-        "bookmakers": 2,
-        "oddsUpdatedAt": "2026-12-03T10:09:35Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Mangler verifiserbar kort- eller hjørnesparkhistorikk",
-          "Pris fra 2 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "560662",
-        "home": "Tottenham",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "CAO35",
-        "label": "Over 3.5 kort",
-        "marketType": "cards",
-        "price": 1.65,
-        "bookmakers": 2,
-        "oddsUpdatedAt": "2026-12-03T10:09:35Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Mangler verifiserbar kort- eller hjørnesparkhistorikk",
-          "Pris fra 2 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "560662",
-        "home": "Tottenham",
-        "away": "Fulham",
-        "league": "Premier League",
-        "kickoff": "2026-12-03T20:00:00+00:00",
-        "market": "CAU35",
-        "label": "Under 3.5 kort",
-        "marketType": "cards",
-        "price": 2.16,
-        "bookmakers": 2,
-        "oddsUpdatedAt": "2026-12-03T10:09:35Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Mangler verifiserbar kort- eller hjørnesparkhistorikk",
-          "Pris fra 2 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      }
-    ],
-    "coverage": {
-      "Hjørnespark": 6,
-      "Kort": 4,
-      "Målscorer": 0,
-      "Mål": 13,
-      "Lagmål": 0,
-      "1. omgang": 2,
-      "Begge lag scorer": 0
-    },
-    "marketFamilies": [
-      {
-        "key": "corners",
-        "label": "Hjørnespark",
-        "availableQuotes": 6
-      },
-      {
-        "key": "cards",
-        "label": "Kort",
-        "availableQuotes": 4
-      },
-      {
-        "key": "goalscorer",
-        "label": "Målscorer",
-        "availableQuotes": 0
-      },
-      {
-        "key": "goals",
-        "label": "Mål",
-        "availableQuotes": 13
-      },
-      {
-        "key": "team_goals",
-        "label": "Lagmål",
-        "availableQuotes": 0
-      },
-      {
-        "key": "first_half",
-        "label": "1. omgang",
-        "availableQuotes": 2
-      },
-      {
-        "key": "btts",
-        "label": "Begge lag scorer",
-        "availableQuotes": 0
-      }
-    ],
-    "issues": [
-      "Utvidede målmarkeder: BudgetExceeded",
-      "Målscorerodds: BudgetExceeded"
-    ],
-    "providerRequests": 1,
-    "notes": "Kun verifiserte bookmakerpriser. For kort/hjørnespark kreves historiske data. Målscorer krever bekreftet startoppstilling."
-  },
   "scorePredictions": {
     "games": [
       {
@@ -4047,16 +3675,6 @@
           "awayGoals": 0,
           "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
         }
-      },
-      {
-        "matchId": "odds:bd8eb3c65b3856156db222ba23a08423",
-        "home": "Varbergs BoIS",
-        "away": "Örgryte IS",
-        "kickoff": "2026-12-03T18:00:00+00:00",
-        "league": "Allsvenskan",
-        "sources": [],
-        "consensus": null,
-        "ownModel": null
       },
       {
         "matchId": "558812",
@@ -4115,6 +3733,20 @@
         }
       },
       {
+        "matchId": "564770",
+        "home": "Alavés",
+        "away": "Espanyol",
+        "kickoff": "2026-12-04T20:00:00+00:00",
+        "league": "Primera Division",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
         "matchId": "561979",
         "home": "Sheffield Utd",
         "away": "West Ham",
@@ -4145,9 +3777,9 @@
       "market": "B",
       "marketType": "winner",
       "label": "Borteseier",
-      "price": 4.64,
+      "price": 4.7,
       "probability": 0.267,
-      "oddsUpdatedAt": "2026-12-03T10:08:55Z",
+      "oddsUpdatedAt": "2026-12-03T15:07:50Z",
       "bookmakers": 23,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -4161,9 +3793,9 @@
       "market": "B",
       "marketType": "winner",
       "label": "Borteseier",
-      "price": 4.64,
+      "price": 4.7,
       "probability": 0.267,
-      "oddsUpdatedAt": "2026-12-03T10:08:55Z",
+      "oddsUpdatedAt": "2026-12-03T15:07:50Z",
       "bookmakers": 23,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -4177,9 +3809,9 @@
       "market": "U25",
       "marketType": "goals",
       "label": "Under 2,5 mål",
-      "price": 1.93,
+      "price": 1.91,
       "probability": 0.6197,
-      "oddsUpdatedAt": "2026-12-03T10:08:55Z",
+      "oddsUpdatedAt": "2026-12-03T15:07:50Z",
       "bookmakers": 16,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -4193,9 +3825,9 @@
       "market": "U25",
       "marketType": "goals",
       "label": "Under 2,5 mål",
-      "price": 1.93,
+      "price": 1.91,
       "probability": 0.6197,
-      "oddsUpdatedAt": "2026-12-03T10:08:55Z",
+      "oddsUpdatedAt": "2026-12-03T15:07:50Z",
       "bookmakers": 16,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -4203,19 +3835,17 @@
   ],
   "modelVersion": "2.0-foundation",
   "qualityAudit": {
-    "screened": 25,
+    "screened": 10,
     "qualified": 0,
     "topLimit": 5,
     "observations": 4,
     "rejections": {
-      "manglende_kamphistorikk": 11,
-      "for_lav_konservativ_verdi": 10,
-      "for_lite_historikk": 4
+      "for_lav_konservativ_verdi": 10
     },
     "calibrated": false,
     "method": "Eksplisitt sensitivitetsscenario, markedsforankring og usikkerhetstrekk; ikke validert som konfidensintervall",
     "coverageLimit": "Tilgjengelige kilde-/bookmakerodds, ikke alle globale markeder",
-    "whyNoPicks": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
+    "whyNoPicks": "Vanligste avvisning skyldtes for lav beregnet spillverdi."
   },
   "interestingObjects": [],
   "finalSelection": {
@@ -4225,7 +3855,7 @@
     "mainCategoriesOnly": true,
     "categories": {
       "safe": 0,
-      "high": 2,
+      "high": 1,
       "watch": 0
     },
     "target": [
@@ -4238,7 +3868,8 @@
       "watch": "For få konfliktfrie, kildebaserte kandidater."
     },
     "rejected": {
-      "same_fixture_or_correlated_outcome": 6
+      "same_fixture_or_correlated_outcome": 1,
+      "previously_published_selection": 4
     },
     "trace": [
       {
@@ -4255,40 +3886,27 @@
         "selectedMarket": "B"
       },
       {
-        "fixture": "2026-12-03|varbergsbois|orgryteis",
-        "selectionId": "v40:643225eca7697d23780d",
-        "market": "H",
-        "group": "high",
-        "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-03|varbergsbois|orgryteis",
-        "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "H"
-      },
-      {
         "fixture": "2026-12-03|tottenham|fulham",
         "market": "U25",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "B"
       },
       {
         "fixture": "2026-12-03|tottenham|fulham",
         "market": "U25",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "B"
       },
       {
         "fixture": "2026-12-03|tottenham|fulham",
         "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "B"
       },
       {
         "fixture": "2026-12-03|tottenham|fulham",
         "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "B"
       }
     ]

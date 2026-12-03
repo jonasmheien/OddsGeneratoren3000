@@ -93,6 +93,64 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "20df83ea984fa7bbfbb95439",
+      "editionGeneratedAt": "2026-12-03T15:07:42.961484+00:00",
+      "recordedAt": "2026-12-03T15:08:44.356Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560662",
+            "home": "Tottenham",
+            "away": "Fulham",
+            "league": "Premier League",
+            "kickoff": "2026-12-03T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.7,
+            "probability": 0.267,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-03T15:07:50Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "LDDDW",
+              "modelSample": [
+                12,
+                12
+              ],
+              "formModelProbability": 0.267,
+              "bookmakerImpliedProbability": 0.20267961068872434,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }

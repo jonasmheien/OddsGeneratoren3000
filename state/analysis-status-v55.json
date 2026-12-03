@@ -3,10 +3,10 @@
   "attempts": {
     "core": {
       "targetDate": "2026-12-03",
-      "reason": "ready",
+      "reason": "quota_limited",
       "coverage": {
-        "upcoming": 3,
-        "withOdds": 3,
+        "upcoming": 2,
+        "withOdds": 2,
         "withModel": 2
       },
       "providers": {
@@ -14,39 +14,41 @@
         "odds": "ok",
         "sportmonks": "ok",
         "vitibet": {
-          "state": "ok",
-          "read": 21,
-          "matched": 1,
+          "state": "empty",
+          "read": 13,
+          "matched": 0,
           "failedDates": []
         },
         "catalogAvailable": true,
-        "failedEventLists": 1,
+        "failedEventLists": 0,
         "failedOddsRequests": 0
       },
       "requestedLeagues": [
         "soccer_epl",
         "soccer_sweden_allsvenskan"
       ],
-      "oddsCreditsRemaining": 477,
+      "oddsCreditsRemaining": 473,
       "budget": {
-        "remaining": 477,
-        "checkedAt": "2026-12-03T10:08:43.603430+00:00",
+        "remaining": 473,
+        "checkedAt": "2026-12-03T15:07:42.961484+00:00",
         "dailyCredits": {
-          "core": 4,
-          "requests": 3,
-          "extra": 2
+          "core": 6,
+          "requests": 5,
+          "extra": 4
         },
         "dailyLimits": {
           "core": 6,
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 0,
-        "denied": [],
+        "cacheHits": 1,
+        "denied": [
+          "core"
+        ],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-03T10:08:43.603430+00:00",
-      "runId": "47083052411"
+      "checkedAt": "2026-12-03T15:07:42.961484+00:00",
+      "runId": "47134731039"
     },
     "preview": {
       "targetDate": "2026-11-30",
