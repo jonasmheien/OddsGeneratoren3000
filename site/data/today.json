@@ -35,7 +35,14 @@
       "publicationKey": "2026-12-03|tottenham|fulham",
       "selectionId": "v40:ed96a3d9758bd118d226",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-05",
+        "sourceMatchId": "560662"
       }
     }
   ],
@@ -3912,6 +3919,6 @@
     ]
   },
   "editionDate": "2026-12-03",
-  "resultUpdatedAt": "2026-12-03T21:28:44.210173+00:00",
+  "resultUpdatedAt": "2026-12-03T22:00:19.080667+00:00",
   "editionLocked": true
 }

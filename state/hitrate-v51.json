@@ -6116,8 +6116,16 @@
         "560662"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-05",
+        "sourceMatchId": "560662"
+      },
+      "settledAt": "2026-12-03T22:00:19.080667+00:00"
     },
     {
       "matchId": "561979",
