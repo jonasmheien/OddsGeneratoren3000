@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-03T22:00:19.080667+00:00",
+  "generatedAt": "2026-12-04T20:57:22.156031+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 163,
@@ -727,7 +727,12 @@
       "price": 3.05,
       "firstPublishedAt": "2026-12-03T20:33:04.414000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
