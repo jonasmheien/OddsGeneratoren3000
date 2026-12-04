@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-04T20:57:22.156031+00:00",
+  "generatedAt": "2026-12-04T22:17:31.808341+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 163,
     "wins": 59,
-    "losses": 84,
-    "settled": 143,
+    "losses": 85,
+    "settled": 144,
     "voids": 0,
     "unverified": 19,
-    "pending": 1,
-    "hitRatePct": 41.3
+    "pending": 0,
+    "hitRatePct": 41.0
   },
   "categories": {
     "safe": {
@@ -28,12 +28,12 @@
       "label": "High Risk",
       "total": 79,
       "wins": 14,
-      "losses": 57,
-      "settled": 71,
+      "losses": 58,
+      "settled": 72,
       "voids": 0,
       "unverified": 7,
-      "pending": 1,
-      "hitRatePct": 19.7
+      "pending": 0,
+      "hitRatePct": 19.4
     },
     "watch": {
       "label": "Interessante objekter",
@@ -64,12 +64,12 @@
         "high": {
           "total": 1,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 1,
-          "hitRatePct": null
+          "pending": 0,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 0,
@@ -727,12 +727,14 @@
       "price": 3.05,
       "firstPublishedAt": "2026-12-03T20:33:04.414000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
-          "away": 0
-        }
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-06",
+        "sourceMatchId": "561979"
       }
     },
     {

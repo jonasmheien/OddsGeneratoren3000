@@ -6146,13 +6146,16 @@
         "561979"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
-          "away": 0
-        }
-      }
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-06",
+        "sourceMatchId": "561979"
+      },
+      "settledAt": "2026-12-04T22:17:31.808341+00:00"
     }
   ]
 }
