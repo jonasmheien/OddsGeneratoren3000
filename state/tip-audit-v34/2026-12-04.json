@@ -59,6 +59,66 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "a54236ecf0f455e1c0edae9c",
+      "editionGeneratedAt": "2026-12-03T20:31:55.381406+00:00",
+      "recordedAt": "2026-12-04T16:54:45.898Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "561979",
+            "home": "Sheffield Utd",
+            "away": "West Ham",
+            "league": "Championship",
+            "kickoff": "2026-12-04T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.05,
+            "probability": 0.3841,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-03T20:32:12Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDWLW",
+              "awayLastFive": "WLDLD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3841,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": false,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "quote_outdated_or_missing"
+              ]
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
