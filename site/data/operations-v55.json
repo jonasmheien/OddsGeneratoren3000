@@ -1,23 +1,23 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-04T22:31:59.279522+00:00",
-  "checkedAt": "2026-12-04T22:32:22.580967+00:00",
-  "checkedHour": "2026-12-04T22:00:00+00:00",
-  "targetDate": "2026-12-04",
-  "reason": "no_fixtures",
-  "editionDate": "2026-12-03",
-  "editionGeneratedAt": "2026-12-03T15:07:42.961484+00:00",
+  "outlookGeneratedAt": "2026-12-05T01:01:48.380821+00:00",
+  "checkedAt": "2026-12-05T01:03:03.972817+00:00",
+  "checkedHour": "2026-12-05T01:00:00+00:00",
+  "targetDate": "2026-12-05",
+  "reason": "ready",
+  "editionDate": "2026-12-05",
+  "editionGeneratedAt": "2026-12-05T01:01:48.380821+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-04",
-    "reason": "no_fixtures",
+    "targetDate": "2026-12-05",
+    "reason": "ready",
     "coverage": {
-      "upcoming": 0,
-      "withOdds": 0,
-      "withModel": 0
+      "upcoming": 51,
+      "withOdds": 10,
+      "withModel": 50
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "empty",
+      "odds": "ok",
       "sportmonks": "ok",
       "vitibet": {
         "state": "error",
@@ -28,15 +28,23 @@
         ]
       },
       "catalogAvailable": true,
-      "failedEventLists": 0,
-      "failedOddsRequests": 0
+      "failedEventLists": 1,
+      "failedOddsRequests": 1
     },
-    "requestedLeagues": [],
-    "oddsCreditsRemaining": 471,
+    "requestedLeagues": [
+      "soccer_efl_champ",
+      "soccer_epl"
+    ],
+    "oddsCreditsRemaining": 465,
     "budget": {
-      "remaining": 471,
-      "checkedAt": "2026-12-04T22:31:59.279522+00:00",
-      "dailyCredits": {},
+      "remaining": 465,
+      "checkedAt": "2026-12-05T01:01:48.380821+00:00",
+      "dailyCredits": {
+        "core": 4,
+        "requests": 3,
+        "uncertainCredits": 2,
+        "extra": 4
+      },
       "dailyLimits": {
         "core": 6,
         "preview": 2,
@@ -44,10 +52,10 @@
       },
       "cacheHits": 1,
       "denied": [],
-      "uncertainCredits": 0
+      "uncertainCredits": 2
     },
-    "checkedAt": "2026-12-04T22:31:59.279522+00:00",
-    "runId": "47438933967"
+    "checkedAt": "2026-12-05T01:01:48.380821+00:00",
+    "runId": "47458543961"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-04",
@@ -113,11 +121,29 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-04T22:32:20.451661+00:00",
+    "checkedAt": "2026-12-05T01:02:57.776287+00:00",
     "unresolved": 19,
-    "pending": 0
+    "pending": 7
   }
 }

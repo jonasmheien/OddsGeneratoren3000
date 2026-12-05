@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-04"
+      "lastHistoricalCheckDay": "2026-12-05"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -6156,6 +6156,160 @@
         "sourceMatchId": "561979"
       },
       "settledAt": "2026-12-04T22:17:31.808341+00:00"
+    },
+    {
+      "matchId": "560678",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 8.04,
+      "id": "2acb3dc90fc3621cb3eedcd6",
+      "selectionKey": "2026-12-05|bournemouth|hullcity|B",
+      "category": "high",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560678"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560673",
+      "home": "Man United",
+      "away": "Coventry City",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.4,
+      "id": "2f7e0f5ab1e70a9bc14028d7",
+      "selectionKey": "2026-12-05|manunited|coventrycity|B",
+      "category": "high",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560673"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560674",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.44,
+      "id": "73a916e8d664eb46ca628781",
+      "selectionKey": "2026-12-05|leedsunited|ipswichtown|H",
+      "category": "safe",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560674"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:fead8c029f933d58e55e0bd36236e87e",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.4,
+      "id": "8972e3f7cf8749b47351d9de",
+      "selectionKey": "2026-12-05|manchesterunited|coventrycity|B",
+      "category": "high",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "odds:fead8c029f933d58e55e0bd36236e87e"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560676",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.36,
+      "id": "d66136544ecce8f911dbbe83",
+      "selectionKey": "2026-12-05|chelsea|liverpool|H",
+      "category": "high",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560676"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560679",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.65,
+      "id": "d9cb14611962d6beca8ea130",
+      "selectionKey": "2026-12-05|astonvilla|crystalpalace|H",
+      "category": "safe",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560679"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560677",
+      "home": "Brentford",
+      "away": "Man City",
+      "league": "Premier League",
+      "kickoff": "2026-12-05T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.3,
+      "id": "fd56a63d296baed847d9d8aa",
+      "selectionKey": "2026-12-05|brentford|mancity|H",
+      "category": "high",
+      "editionDate": "2026-12-05",
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "publicationRevision": "dccef6d046d6471696fc6d68",
+      "sourceIds": [
+        "560677"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

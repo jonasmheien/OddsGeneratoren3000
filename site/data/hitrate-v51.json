@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-04T22:17:31.808341+00:00",
+  "generatedAt": "2026-12-05T01:02:57.776287+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 163,
+    "total": 170,
     "wins": 59,
     "losses": 85,
     "settled": 144,
     "voids": 0,
     "unverified": 19,
-    "pending": 0,
+    "pending": 7,
     "hitRatePct": 41.0
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 60,
+      "total": 62,
       "wins": 34,
       "losses": 14,
       "settled": 48,
       "voids": 0,
       "unverified": 12,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 70.8
     },
     "high": {
       "label": "High Risk",
-      "total": 79,
+      "total": 84,
       "wins": 14,
       "losses": 58,
       "settled": 72,
       "voids": 0,
       "unverified": 7,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 19.4
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-05",
+      "categories": {
+        "safe": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-04",
       "categories": {
@@ -715,6 +750,111 @@
     }
   ],
   "tips": [
+    {
+      "id": "2f7e0f5ab1e70a9bc14028d7",
+      "editionDate": "2026-12-05",
+      "category": "high",
+      "home": "Man United",
+      "away": "Coventry City",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.4,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "8972e3f7cf8749b47351d9de",
+      "editionDate": "2026-12-05",
+      "category": "high",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.4,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "73a916e8d664eb46ca628781",
+      "editionDate": "2026-12-05",
+      "category": "safe",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.44,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "d66136544ecce8f911dbbe83",
+      "editionDate": "2026-12-05",
+      "category": "high",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "kickoff": "2026-12-05T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.36,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "fd56a63d296baed847d9d8aa",
+      "editionDate": "2026-12-05",
+      "category": "high",
+      "home": "Brentford",
+      "away": "Man City",
+      "kickoff": "2026-12-05T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.3,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "2acb3dc90fc3621cb3eedcd6",
+      "editionDate": "2026-12-05",
+      "category": "high",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 8.04,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "d9cb14611962d6beca8ea130",
+      "editionDate": "2026-12-05",
+      "category": "safe",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "kickoff": "2026-12-05T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.65,
+      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "03e050a02f9f3be3c7abf4f0",
       "editionDate": "2026-12-04",
@@ -4163,7 +4303,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -4171,9 +4311,27 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
