@@ -3,36 +3,31 @@
   "attempts": {
     "core": {
       "targetDate": "2026-12-05",
-      "reason": "ready",
+      "reason": "source_error",
       "coverage": {
-        "upcoming": 51,
-        "withOdds": 10,
-        "withModel": 50
+        "upcoming": 0,
+        "withOdds": 0,
+        "withModel": 0
       },
       "providers": {
         "fixtures": "ok",
-        "odds": "ok",
+        "odds": "empty",
         "sportmonks": "ok",
         "vitibet": {
-          "state": "error",
-          "read": 0,
-          "matched": 0,
-          "failedDates": [
-            "2026-12-05"
-          ]
+          "state": "ok",
+          "read": 147,
+          "matched": 9,
+          "failedDates": []
         },
         "catalogAvailable": true,
-        "failedEventLists": 1,
-        "failedOddsRequests": 1
+        "failedEventLists": 0,
+        "failedOddsRequests": 0
       },
-      "requestedLeagues": [
-        "soccer_efl_champ",
-        "soccer_epl"
-      ],
+      "requestedLeagues": [],
       "oddsCreditsRemaining": 465,
       "budget": {
         "remaining": 465,
-        "checkedAt": "2026-12-05T01:01:48.380821+00:00",
+        "checkedAt": "2026-12-05T20:38:34.980179+00:00",
         "dailyCredits": {
           "core": 4,
           "requests": 3,
@@ -44,12 +39,12 @@
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 1,
+        "cacheHits": 0,
         "denied": [],
         "uncertainCredits": 2
       },
-      "checkedAt": "2026-12-05T01:01:48.380821+00:00",
-      "runId": "47458543961"
+      "checkedAt": "2026-12-05T20:38:34.980179+00:00",
+      "runId": "47566573690"
     },
     "preview": {
       "targetDate": "2026-12-04",
