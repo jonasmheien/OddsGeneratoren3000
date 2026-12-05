@@ -1,53 +1,88 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-05T20:38:57.480478+00:00",
+  "generatedAt": "2026-12-05T22:08:40.440599+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 170,
+    "total": 175,
     "wins": 62,
     "losses": 87,
     "settled": 149,
     "voids": 0,
     "unverified": 20,
-    "pending": 1,
+    "pending": 6,
     "hitRatePct": 41.6
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 62,
+      "total": 64,
       "wins": 35,
       "losses": 15,
       "settled": 50,
       "voids": 0,
       "unverified": 12,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 70.0
     },
     "high": {
       "label": "High Risk",
-      "total": 84,
+      "total": 86,
       "wins": 16,
       "losses": 59,
       "settled": 75,
       "voids": 0,
       "unverified": 8,
-      "pending": 1,
+      "pending": 3,
       "hitRatePct": 21.3
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 24,
+      "total": 25,
       "wins": 11,
       "losses": 13,
       "settled": 24,
       "voids": 0,
       "unverified": 0,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 45.8
     }
   },
   "days": [
+    {
+      "date": "2026-12-06",
+      "categories": {
+        "safe": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "categories": {
@@ -751,6 +786,81 @@
   ],
   "tips": [
     {
+      "id": "a96541eddd8a4ebf4a9e69b2",
+      "editionDate": "2026-12-06",
+      "category": "high",
+      "home": "FC Nordsjaelland",
+      "away": "Lyngby",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 6.62,
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "a2e4f88020c795086a02b0a3",
+      "editionDate": "2026-12-06",
+      "category": "watch",
+      "home": "FC Midtjylland",
+      "away": "Silkeborg IF",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.75,
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "ec5f7c5e511deeff251d145c",
+      "editionDate": "2026-12-06",
+      "category": "safe",
+      "home": "Brondby IF",
+      "away": "OB Odense BK",
+      "kickoff": "2026-12-06T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.6,
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "84560587d1ad4234e00242d1",
+      "editionDate": "2026-12-06",
+      "category": "high",
+      "home": "Brøndby IF",
+      "away": "Odense BK",
+      "kickoff": "2026-12-06T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.2,
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "5f986b4df02e17d1dbbf5e54",
+      "editionDate": "2026-12-06",
+      "category": "safe",
+      "home": "AC Horsens",
+      "away": "FC Copenhagen",
+      "kickoff": "2026-12-06T17:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.53,
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "id": "2f7e0f5ab1e70a9bc14028d7",
       "editionDate": "2026-12-05",
       "category": "high",
@@ -843,12 +953,7 @@
       "price": 3.3,
       "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 0,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {

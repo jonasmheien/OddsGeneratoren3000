@@ -6348,12 +6348,117 @@
         "560677"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 0,
-          "away": 0
-        }
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:cccdc7b6f0b0138755bca9c234b10b8c",
+      "home": "AC Horsens",
+      "away": "FC Copenhagen",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T17:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.53,
+      "id": "5f986b4df02e17d1dbbf5e54",
+      "selectionKey": "2026-12-06|achorsens|fccopenhagen|B",
+      "category": "safe",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "odds:cccdc7b6f0b0138755bca9c234b10b8c"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19713829",
+      "home": "Brøndby IF",
+      "away": "Odense BK",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.2,
+      "id": "84560587d1ad4234e00242d1",
+      "selectionKey": "2026-12-06|brndbyif|odensebk|B",
+      "category": "high",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "sm-match:19713829"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19713831",
+      "home": "FC Midtjylland",
+      "away": "Silkeborg IF",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.75,
+      "id": "a2e4f88020c795086a02b0a3",
+      "selectionKey": "2026-12-06|fcmidtjylland|silkeborg|U25",
+      "category": "watch",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "sm-match:19713831"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:dfe2647ec8ba8903a51a3a947e5a1449",
+      "home": "FC Nordsjaelland",
+      "away": "Lyngby",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 6.62,
+      "id": "a96541eddd8a4ebf4a9e69b2",
+      "selectionKey": "2026-12-06|fcnordsjaelland|lyngby|B",
+      "category": "high",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "odds:dfe2647ec8ba8903a51a3a947e5a1449"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:b8bd370241e98224412e6eb0e59f2a18",
+      "home": "Brondby IF",
+      "away": "OB Odense BK",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.6,
+      "id": "ec5f7c5e511deeff251d145c",
+      "selectionKey": "2026-12-06|brondbyif|obodensebk|O25",
+      "category": "safe",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "odds:b8bd370241e98224412e6eb0e59f2a18"
+      ],
+      "result": {
+        "status": "scheduled"
       }
     }
   ]

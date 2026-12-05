@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:38:34.980179+00:00",
-  "expiresAt": "2026-12-06T20:38:34.980179+00:00",
+  "generatedAt": "2026-12-05T22:07:30.949101+00:00",
+  "expiresAt": "2026-12-06T22:07:30.949101+00:00",
   "picks": [
     {
       "predictionSources": [
@@ -16,9 +16,9 @@
       "kickoff": "2026-12-06T13:30:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.6043,
+      "probability": 0.6058,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "predictionSources": [
@@ -34,9 +34,41 @@
       "kickoff": "2026-12-06T19:45:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.5888,
+      "probability": 0.5893,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "predictionSources": [
+        "Vitibet"
+      ],
+      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1549074",
+      "fixtureKey": "2026-12-06|fcnordsjaelland|lyngby",
+      "publicationKey": "2026-12-06|fcnordsjaelland|lyngby",
+      "matchId": "odds:dfe2647ec8ba8903a51a3a947e5a1449",
+      "home": "FC Nordsjaelland",
+      "away": "Lyngby",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.5495,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|getafe|valencia",
+      "publicationKey": "2026-12-06|getafe|valencia",
+      "matchId": "564774",
+      "home": "Getafe",
+      "away": "Valencia",
+      "league": "Primera Division",
+      "kickoff": "2026-12-06T17:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.6606,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|nordsjlland|lyngbyboldklub",
@@ -48,9 +80,37 @@
       "kickoff": "2026-12-06T13:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.6386,
+      "probability": 0.6369,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|tottenham|arsenal",
+      "publicationKey": "2026-12-06|tottenham|arsenal",
+      "matchId": "560672",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "kickoff": "2026-12-06T16:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.6255,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|schalke|dortmund",
+      "publicationKey": "2026-12-06|schalke|dortmund",
+      "matchId": "565876",
+      "home": "Schalke",
+      "away": "Dortmund",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-06T14:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.6108,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|heerenveen|cambuur",
@@ -62,9 +122,51 @@
       "kickoff": "2026-12-06T11:15:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5954,
+      "probability": 0.5976,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|rioave|casapia",
+      "publicationKey": "2026-12-06|rioave|casapia",
+      "matchId": "567371",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-06T15:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5945,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|everton|fulham",
+      "publicationKey": "2026-12-06|everton|fulham",
+      "matchId": "560681",
+      "home": "Everton",
+      "away": "Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5924,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|estorilpraia|vitoriasc",
+      "publicationKey": "2026-12-06|estorilpraia|vitoriasc",
+      "matchId": "567370",
+      "home": "Estoril Praia",
+      "away": "Vitória SC",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-06T18:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.588,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|lazio|atalanta",
@@ -76,9 +178,37 @@
       "kickoff": "2026-12-06T14:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5698,
+      "probability": 0.5711,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|staderennais|brest",
+      "publicationKey": "2026-12-06|staderennais|brest",
+      "matchId": "559608",
+      "home": "Stade Rennais",
+      "away": "Brest",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-06T16:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5702,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|troyes|olympiquelyon",
+      "publicationKey": "2026-12-06|troyes|lyon",
+      "matchId": "559603",
+      "home": "Troyes",
+      "away": "Olympique Lyon",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5682,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|genoa|torino",
@@ -90,23 +220,9 @@
       "kickoff": "2026-12-06T11:30:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5619,
+      "probability": 0.5602,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-06|fcmidtjylland|silkeborg",
-      "publicationKey": "2026-12-06|fcmidtjylland|silkeborg",
-      "matchId": "sm-match:19713831",
-      "home": "FC Midtjylland",
-      "away": "Silkeborg IF",
-      "league": "Superliga",
-      "kickoff": "2026-12-06T13:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5571,
-      "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|horsens|fckbenhavn",
@@ -118,9 +234,23 @@
       "kickoff": "2026-12-06T17:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5515,
+      "probability": 0.5529,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|marseille|nice",
+      "publicationKey": "2026-12-06|marseille|nice",
+      "matchId": "559607",
+      "home": "Marseille",
+      "away": "Nice",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5509,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|goahead|twente",
@@ -132,9 +262,23 @@
       "kickoff": "2026-12-06T13:30:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5442,
+      "probability": 0.547,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|elversberg|stuttgart",
+      "publicationKey": "2026-12-06|elversberg|stuttgart",
+      "matchId": "565880",
+      "home": "Elversberg",
+      "away": "Stuttgart",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-06T16:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5429,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|denhaag|excelsior",
@@ -146,9 +290,79 @@
       "kickoff": "2026-12-06T15:45:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5389,
+      "probability": 0.5407,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|famalicao|acadviseu",
+      "publicationKey": "2026-12-06|famalicao|acadviseu",
+      "matchId": "567373",
+      "home": "Famalicão",
+      "away": "Acad. Viseu",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-06T20:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5247,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|newcastle|sunderland",
+      "publicationKey": "2026-12-06|newcastle|sunderland",
+      "matchId": "560675",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5214,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|amadora|gilvicente",
+      "publicationKey": "2026-12-06|amadora|gilvicente",
+      "matchId": "567366",
+      "home": "Amadora",
+      "away": "Gil Vicente",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-06T15:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.518,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|atleti|realbetis",
+      "publicationKey": "2026-12-06|atleti|realbetis",
+      "matchId": "564771",
+      "home": "Atleti",
+      "away": "Real Betis",
+      "league": "Primera Division",
+      "kickoff": "2026-12-06T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5157,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|osasuna|elche",
+      "publicationKey": "2026-12-06|osasuna|elche",
+      "matchId": "564768",
+      "home": "Osasuna",
+      "away": "Elche",
+      "league": "Primera Division",
+      "kickoff": "2026-12-06T13:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5094,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
       "fixtureKey": "2026-12-06|juventus|udinese",
@@ -160,23 +374,37 @@
       "kickoff": "2026-12-06T17:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5083,
+      "probability": 0.5075,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     },
     {
-      "fixtureKey": "2026-12-06|brndbyif|odensebk",
-      "publicationKey": "2026-12-06|brndbyif|odensebk",
-      "matchId": "sm-match:19713829",
-      "home": "Brøndby IF",
-      "away": "Odense BK",
-      "league": "Superliga",
-      "kickoff": "2026-12-06T15:00:00+00:00",
+      "fixtureKey": "2026-12-06|athletic|realmadrid",
+      "publicationKey": "2026-12-06|athletic|realmadrid",
+      "matchId": "564775",
+      "home": "Athletic",
+      "away": "Real Madrid",
+      "league": "Primera Division",
+      "kickoff": "2026-12-06T15:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5057,
+      "modelOnly": true,
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-06|burnley|prestonne",
+      "publicationKey": "2026-12-06|burnley|prestonne",
+      "matchId": "561987",
+      "home": "Burnley",
+      "away": "Preston NE",
+      "league": "Championship",
+      "kickoff": "2026-12-06T12:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5064,
+      "probability": 0.502,
       "modelOnly": true,
-      "analysedAt": "2026-12-05T20:38:34.980179+00:00"
+      "analysedAt": "2026-12-05T22:07:30.949101+00:00"
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-06",
+  "revisions": [
+    {
+      "id": "b6bb432066a78329ddc5948c",
+      "editionGeneratedAt": "2026-12-05T22:07:30.949101+00:00",
+      "recordedAt": "2026-12-05T22:08:39.705Z",
+      "summary": {
+        "total": 5,
+        "qualified": 0,
+        "high": 2,
+        "safe": 2,
+        "watch": 1,
+        "withBothFive": 3,
+        "withFormModel": 3,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 5
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "sm-match:19713829",
+            "home": "Brøndby IF",
+            "away": "Odense BK",
+            "league": "Superliga",
+            "kickoff": "2026-12-06T15:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.2,
+            "probability": 0.3442,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-05T22:07:48Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLLWW",
+              "awayLastFive": "WWLWD",
+              "modelSample": [
+                10,
+                10
+              ],
+              "formModelProbability": 0.3442,
+              "bookmakerImpliedProbability": 0.22295442064799562,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:dfe2647ec8ba8903a51a3a947e5a1449",
+            "home": "FC Nordsjaelland",
+            "away": "Lyngby",
+            "league": "Superliga",
+            "kickoff": "2026-12-06T13:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 6.62,
+            "probability": 0.2306,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-05T22:07:48Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWWLD",
+              "awayLastFive": "LLLWL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2306,
+              "bookmakerImpliedProbability": 0.14042771432525497,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:cccdc7b6f0b0138755bca9c234b10b8c",
+            "home": "AC Horsens",
+            "away": "FC Copenhagen",
+            "league": "Superliga",
+            "kickoff": "2026-12-06T17:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 1.53,
+            "probability": 0.6116,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-05T22:07:48Z",
+            "bookmakerCount": 22,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.61156381802547,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:b8bd370241e98224412e6eb0e59f2a18",
+            "home": "Brondby IF",
+            "away": "OB Odense BK",
+            "league": "Superliga",
+            "kickoff": "2026-12-06T15:00:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.6,
+            "probability": 0.5887,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-05T22:07:34Z",
+            "bookmakerCount": 6,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.5886889460154241,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "sm-match:19713831",
+            "home": "FC Midtjylland",
+            "away": "Silkeborg IF",
+            "league": "Superliga",
+            "kickoff": "2026-12-06T13:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.75,
+            "probability": 0.439,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-05T22:07:07Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWDWW",
+              "awayLastFive": "LLWLD",
+              "modelSample": [
+                10,
+                10
+              ],
+              "formModelProbability": 0.439,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
