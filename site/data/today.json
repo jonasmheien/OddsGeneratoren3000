@@ -129,7 +129,14 @@
       "publicationKey": "2026-12-05|brentford|mancity",
       "selectionId": "v40:31464f10abf1b9e88a44",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560677"
       }
     },
     {
@@ -479,7 +486,14 @@
       "publicationKey": "2026-12-05|brentford|mancity",
       "selectionId": "v40:31464f10abf1b9e88a44",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560677"
       }
     },
     {
@@ -31531,6 +31545,6 @@
     ]
   },
   "editionDate": "2026-12-05",
-  "resultUpdatedAt": "2026-12-05T22:08:40.440599+00:00",
+  "resultUpdatedAt": "2026-12-05T22:20:21.945999+00:00",
   "editionLocked": true
 }

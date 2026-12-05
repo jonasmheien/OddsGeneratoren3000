@@ -6348,8 +6348,16 @@
         "560677"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560677"
+      },
+      "settledAt": "2026-12-05T22:20:21.945999+00:00"
     },
     {
       "matchId": "odds:cccdc7b6f0b0138755bca9c234b10b8c",
