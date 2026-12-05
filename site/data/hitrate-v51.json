@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-05T17:05:49.461119+00:00",
+  "generatedAt": "2026-12-05T17:27:58.071420+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 170,
@@ -762,12 +762,7 @@
       "price": 5.4,
       "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 2,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -4336,7 +4331,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 5,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -4346,7 +4341,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 5
+    "matchedFixtures": 1
   },
   "publicationPolicy": {
     "version": 53,
