@@ -6206,7 +6206,12 @@
         "560673"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 3,
+          "away": 1
+        }
       }
     },
     {
@@ -6258,7 +6263,7 @@
         "odds:fead8c029f933d58e55e0bd36236e87e"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
