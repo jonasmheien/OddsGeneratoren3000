@@ -60,7 +60,14 @@
       "publicationKey": "2026-12-05|bournemouth|hullcity",
       "selectionId": "v40:5f1909e0a72ac8fac523",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560678"
       }
     },
     {
@@ -184,7 +191,12 @@
       "publicationKey": "2026-12-05|manunited|coventrycity",
       "selectionId": "v40:0da1e717558dae9bab84",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     },
     {
@@ -283,7 +295,14 @@
       "publicationKey": "2026-12-05|leedsunited|ipswichtown",
       "selectionId": "v40:96a8039bf5d7e3793dfc",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560674"
       }
     },
     {
@@ -318,7 +337,14 @@
       "publicationKey": "2026-12-05|astonvilla|crystalpalace",
       "selectionId": "v40:de3b77ecb2ee14c60564",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560679"
       }
     }
   ],
@@ -382,7 +408,14 @@
       "publicationKey": "2026-12-05|bournemouth|hullcity",
       "selectionId": "v40:5f1909e0a72ac8fac523",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560678"
       }
     },
     {
@@ -506,7 +539,12 @@
       "publicationKey": "2026-12-05|manunited|coventrycity",
       "selectionId": "v40:0da1e717558dae9bab84",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     },
     {
@@ -603,7 +641,14 @@
       "publicationKey": "2026-12-05|chelsea|liverpool",
       "selectionId": "v40:970b4e1ab24dfb962aa8",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 3,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560676"
       }
     }
   ],
@@ -31482,6 +31527,6 @@
     ]
   },
   "editionDate": "2026-12-05",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-05T17:05:49.461119+00:00",
   "editionLocked": true
 }

@@ -258,6 +258,64 @@
         ],
         "watch": []
       }
+    },
+    {
+      "id": "d3b77f2b1d96ebe4bb0a138c",
+      "editionGeneratedAt": "2026-12-05T01:01:48.380821+00:00",
+      "recordedAt": "2026-12-05T17:05:49.333Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560677",
+            "home": "Brentford",
+            "away": "Man City",
+            "league": "Premier League",
+            "kickoff": "2026-12-05T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.3,
+            "probability": 0.3317,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-05T01:02:06Z",
+            "bookmakerCount": 24,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWWLW",
+              "awayLastFive": "WDDLL",
+              "modelSample": [
+                13,
+                13
+              ],
+              "formModelProbability": 0.4763,
+              "bookmakerImpliedProbability": 0.2902994946975776,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
