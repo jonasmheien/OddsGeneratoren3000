@@ -550,6 +550,66 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "646570d1a0ff2e4b011710d1",
+      "editionGeneratedAt": "2026-12-06T00:11:13.896824+00:00",
+      "recordedAt": "2026-12-06T18:43:40.705Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558505",
+            "home": "Milan",
+            "away": "Parma",
+            "league": "Serie A",
+            "kickoff": "2026-12-06T19:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.41,
+            "probability": 0.4781,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-06T00:11:29Z",
+            "bookmakerCount": 8,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWWL",
+              "awayLastFive": "LLLWD",
+              "modelSample": [
+                13,
+                13
+              ],
+              "formModelProbability": 0.4781,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": false,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "quote_outdated_or_missing"
+              ]
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
