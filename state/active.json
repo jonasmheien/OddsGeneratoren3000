@@ -141,7 +141,11 @@
       "publicationKey": "2026-12-06|brndbyif|odensebk",
       "selectionId": "v40:df04806b260d29e17b91",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        }
       }
     },
     {
@@ -246,7 +250,14 @@
       "publicationKey": "2026-12-06|genoa|torino",
       "selectionId": "v40:f0d2104fd0f6b26641d9",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-08",
+        "sourceMatchId": "558499"
       }
     }
   ],
@@ -14880,7 +14891,11 @@
       "publicationKey": "2026-12-06|fcmidtjylland|silkeborg",
       "selectionId": "v40:767211b83d91c2ceceea",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        }
       }
     }
   ],
@@ -15094,6 +15109,6 @@
     ]
   },
   "editionDate": "2026-12-06",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-06T17:00:39.473011+00:00",
   "editionLocked": true
 }
