@@ -222,12 +222,14 @@
       "publicationKey": "2026-12-06|milan|parma",
       "selectionId": "v40:ab9147ede20f139c5caa",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-08",
+        "sourceMatchId": "558505"
       }
     },
     {
@@ -15121,6 +15123,6 @@
     ]
   },
   "editionDate": "2026-12-06",
-  "resultUpdatedAt": "2026-12-06T20:39:46.473905+00:00",
+  "resultUpdatedAt": "2026-12-06T22:12:59.425331+00:00",
   "editionLocked": true
 }
