@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-05"
+      "lastHistoricalCheckDay": "2026-12-06"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -6464,6 +6464,72 @@
       "publicationRevision": "b6bb432066a78329ddc5948c",
       "sourceIds": [
         "odds:b8bd370241e98224412e6eb0e59f2a18"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558499",
+      "home": "Genoa",
+      "away": "Torino",
+      "league": "Serie A",
+      "kickoff": "2026-12-06T11:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.44,
+      "id": "1efb858bfb9c72fbef45a25d",
+      "selectionKey": "2026-12-06|genoa|torino|B",
+      "category": "high",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "publicationRevision": "2fe9efb978e098b1cad871a6",
+      "sourceIds": [
+        "558499"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558500",
+      "home": "Juventus",
+      "away": "Udinese",
+      "league": "Serie A",
+      "kickoff": "2026-12-06T17:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.39,
+      "id": "51d0347d32549da1f770cec4",
+      "selectionKey": "2026-12-06|juventus|udinese|B",
+      "category": "high",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "publicationRevision": "2fe9efb978e098b1cad871a6",
+      "sourceIds": [
+        "558500"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558505",
+      "home": "Milan",
+      "away": "Parma",
+      "league": "Serie A",
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.41,
+      "id": "6f82ab23032e7e26f16a0b7b",
+      "selectionKey": "2026-12-06|milan|parma|U25",
+      "category": "high",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "publicationRevision": "2fe9efb978e098b1cad871a6",
+      "sourceIds": [
+        "558505"
       ],
       "result": {
         "status": "scheduled"

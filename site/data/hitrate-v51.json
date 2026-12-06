@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-05T22:20:21.945999+00:00",
+  "generatedAt": "2026-12-06T00:12:27.905317+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 175,
+    "total": 178,
     "wins": 62,
     "losses": 88,
     "settled": 150,
     "voids": 0,
     "unverified": 20,
-    "pending": 5,
+    "pending": 8,
     "hitRatePct": 41.3
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 86,
+      "total": 89,
       "wins": 16,
       "losses": 60,
       "settled": 76,
       "voids": 0,
       "unverified": 8,
-      "pending": 2,
+      "pending": 5,
       "hitRatePct": 21.1
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 2,
+          "total": 5,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 2,
+          "pending": 5,
           "hitRatePct": null
         },
         "watch": {
@@ -785,6 +785,51 @@
     }
   ],
   "tips": [
+    {
+      "id": "6f82ab23032e7e26f16a0b7b",
+      "editionDate": "2026-12-06",
+      "category": "high",
+      "home": "Milan",
+      "away": "Parma",
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.41,
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "51d0347d32549da1f770cec4",
+      "editionDate": "2026-12-06",
+      "category": "high",
+      "home": "Juventus",
+      "away": "Udinese",
+      "kickoff": "2026-12-06T17:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.39,
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "1efb858bfb9c72fbef45a25d",
+      "editionDate": "2026-12-06",
+      "category": "high",
+      "home": "Genoa",
+      "away": "Torino",
+      "kickoff": "2026-12-06T11:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.44,
+      "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "a96541eddd8a4ebf4a9e69b2",
       "editionDate": "2026-12-06",
@@ -4455,7 +4500,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -4463,9 +4508,27 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
