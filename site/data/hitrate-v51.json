@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-06T17:53:45.276127+00:00",
+  "generatedAt": "2026-12-06T18:26:34.449319+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 178,
@@ -8,8 +8,8 @@
     "losses": 91,
     "settled": 153,
     "voids": 0,
-    "unverified": 21,
-    "pending": 4,
+    "unverified": 22,
+    "pending": 3,
     "hitRatePct": 40.5
   },
   "categories": {
@@ -20,8 +20,8 @@
       "losses": 15,
       "settled": 50,
       "voids": 0,
-      "unverified": 12,
-      "pending": 2,
+      "unverified": 13,
+      "pending": 1,
       "hitRatePct": 70.0
     },
     "high": {
@@ -57,8 +57,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 2,
+          "unverified": 1,
+          "pending": 1,
           "hitRatePct": null
         },
         "high": {
@@ -812,7 +812,12 @@
       "price": 7.39,
       "firstPublishedAt": "2026-12-06T00:12:27.808000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     },
     {
@@ -883,7 +888,7 @@
       "price": 1.6,
       "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
