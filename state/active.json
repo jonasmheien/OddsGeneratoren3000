@@ -106,12 +106,14 @@
       "publicationKey": "2026-12-06|juventus|udinese",
       "selectionId": "v40:13ad6fd5f6c597b8210d",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 4,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-08",
+        "sourceMatchId": "558500"
       }
     },
     {
@@ -220,7 +222,12 @@
       "publicationKey": "2026-12-06|milan|parma",
       "selectionId": "v40:ab9147ede20f139c5caa",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -15114,6 +15121,6 @@
     ]
   },
   "editionDate": "2026-12-06",
-  "resultUpdatedAt": "2026-12-06T18:43:40.813478+00:00",
+  "resultUpdatedAt": "2026-12-06T20:39:46.473905+00:00",
   "editionLocked": true
 }
