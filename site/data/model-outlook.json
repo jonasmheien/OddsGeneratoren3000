@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T20:39:22.482235+00:00",
-  "expiresAt": "2026-12-07T20:39:22.482235+00:00",
+  "generatedAt": "2026-12-06T22:23:38.873512+00:00",
+  "expiresAt": "2026-12-07T22:23:38.873512+00:00",
   "picks": [
     {
       "fixtureKey": "2026-12-07|fiorentina|cagliari",
@@ -12,9 +12,9 @@
       "kickoff": "2026-12-07T19:45:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5388,
+      "probability": 0.5365,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T20:39:22.482235+00:00"
+      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
     },
     {
       "fixtureKey": "2026-12-07|viborgff|snderjyskefodbold",
@@ -28,7 +28,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5364,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T20:39:22.482235+00:00"
+      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
     },
     {
       "fixtureKey": "2026-12-07|hibernian|rangers",
@@ -42,21 +42,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5299,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T20:39:22.482235+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-07|veneziafc|sassuolo",
-      "publicationKey": "2026-12-07|veneziafc|sassuolo",
-      "matchId": "558506",
-      "home": "Venezia FC",
-      "away": "Sassuolo",
-      "league": "Serie A",
-      "kickoff": "2026-12-07T17:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5194,
-      "modelOnly": true,
-      "analysedAt": "2026-12-06T20:39:22.482235+00:00"
+      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
     },
     {
       "fixtureKey": "2026-12-07|alverca|moreirense",
@@ -68,9 +54,23 @@
       "kickoff": "2026-12-07T20:15:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5155,
+      "probability": 0.5179,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T20:39:22.482235+00:00"
+      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-07|veneziafc|sassuolo",
+      "publicationKey": "2026-12-07|veneziafc|sassuolo",
+      "matchId": "558506",
+      "home": "Venezia FC",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.514,
+      "modelOnly": true,
+      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
     }
   ]
 }

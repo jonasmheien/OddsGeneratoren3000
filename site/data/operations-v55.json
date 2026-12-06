@@ -1,7 +1,7 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-06T20:39:22.482235+00:00",
-  "checkedAt": "2026-12-06T22:13:02.803805+00:00",
+  "outlookGeneratedAt": "2026-12-06T22:23:38.873512+00:00",
+  "checkedAt": "2026-12-06T22:24:03.190105+00:00",
   "checkedHour": "2026-12-06T22:00:00+00:00",
   "targetDate": "2026-12-06",
   "reason": "no_fixtures",
@@ -33,7 +33,7 @@
     "oddsCreditsRemaining": 455,
     "budget": {
       "remaining": 455,
-      "checkedAt": "2026-12-06T20:39:22.482235+00:00",
+      "checkedAt": "2026-12-06T22:23:38.873512+00:00",
       "dailyCredits": {
         "core": 4,
         "requests": 3,
@@ -44,12 +44,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
+      "cacheHits": 1,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-06T20:39:22.482235+00:00",
-    "runId": "47698927713"
+    "checkedAt": "2026-12-06T22:23:38.873512+00:00",
+    "runId": "47709789546"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -108,7 +108,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -118,8 +118,8 @@
         "error": null
       }
     ],
-    "matchedFixtures": 1,
-    "checkedAt": "2026-12-06T22:12:59.425331+00:00",
+    "matchedFixtures": 0,
+    "checkedAt": "2026-12-06T22:23:59.761999+00:00",
     "unresolved": 23,
     "pending": 0
   }
