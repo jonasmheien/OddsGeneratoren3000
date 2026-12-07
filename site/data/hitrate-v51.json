@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-07T00:21:47.683396+00:00",
+  "generatedAt": "2026-12-07T21:46:54.608860+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 182,
     "wins": 63,
-    "losses": 92,
-    "settled": 155,
+    "losses": 93,
+    "settled": 156,
     "voids": 0,
-    "unverified": 23,
-    "pending": 4,
-    "hitRatePct": 40.6
+    "unverified": 25,
+    "pending": 1,
+    "hitRatePct": 40.4
   },
   "categories": {
     "safe": {
@@ -20,20 +20,20 @@
       "losses": 15,
       "settled": 50,
       "voids": 0,
-      "unverified": 14,
-      "pending": 2,
+      "unverified": 16,
+      "pending": 0,
       "hitRatePct": 70.0
     },
     "high": {
       "label": "High Risk",
       "total": 91,
       "wins": 17,
-      "losses": 63,
-      "settled": 80,
+      "losses": 64,
+      "settled": 81,
       "voids": 0,
       "unverified": 9,
-      "pending": 2,
-      "hitRatePct": 21.2
+      "pending": 1,
+      "hitRatePct": 21.0
     },
     "watch": {
       "label": "Interessante objekter",
@@ -57,19 +57,19 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 2,
+          "unverified": 2,
+          "pending": 0,
           "hitRatePct": null
         },
         "high": {
           "total": 2,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 2,
-          "hitRatePct": null
+          "pending": 1,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 0,
@@ -832,7 +832,7 @@
       "price": 1.43,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -847,7 +847,7 @@
       "price": 1.25,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -862,7 +862,14 @@
       "price": 3.2,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-09",
+        "sourceMatchId": "558506"
       }
     },
     {
@@ -877,7 +884,12 @@
       "price": 4.87,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 1
+        }
       }
     },
     {
@@ -4624,35 +4636,17 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 2,
         "error": null
       },
       {
         "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 0
+    "matchedFixtures": 2
   },
   "publicationPolicy": {
     "version": 53,
