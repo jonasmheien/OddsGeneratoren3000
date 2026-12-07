@@ -1,27 +1,27 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-06T22:23:38.873512+00:00",
-  "checkedAt": "2026-12-06T22:24:03.190105+00:00",
-  "checkedHour": "2026-12-06T22:00:00+00:00",
-  "targetDate": "2026-12-06",
-  "reason": "no_fixtures",
-  "editionDate": "2026-12-06",
-  "editionGeneratedAt": "2026-12-06T00:11:13.896824+00:00",
+  "outlookGeneratedAt": "2026-12-07T00:20:06.287576+00:00",
+  "checkedAt": "2026-12-07T00:21:56.266752+00:00",
+  "checkedHour": "2026-12-07T00:00:00+00:00",
+  "targetDate": "2026-12-07",
+  "reason": "ready",
+  "editionDate": "2026-12-07",
+  "editionGeneratedAt": "2026-12-07T00:20:06.287576+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-06",
-    "reason": "no_fixtures",
+    "targetDate": "2026-12-07",
+    "reason": "ready",
     "coverage": {
-      "upcoming": 0,
-      "withOdds": 0,
-      "withModel": 0
+      "upcoming": 8,
+      "withOdds": 4,
+      "withModel": 6
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "empty",
+      "odds": "ok",
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 41,
+        "read": 37,
         "matched": 4,
         "failedDates": []
       },
@@ -29,11 +29,14 @@
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [],
-    "oddsCreditsRemaining": 455,
+    "requestedLeagues": [
+      "soccer_italy_serie_a",
+      "soccer_denmark_superliga"
+    ],
+    "oddsCreditsRemaining": 447,
     "budget": {
-      "remaining": 455,
-      "checkedAt": "2026-12-06T22:23:38.873512+00:00",
+      "remaining": 447,
+      "checkedAt": "2026-12-07T00:20:06.287576+00:00",
       "dailyCredits": {
         "core": 4,
         "requests": 3,
@@ -48,8 +51,8 @@
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-06T22:23:38.873512+00:00",
-    "runId": "47709789546"
+    "checkedAt": "2026-12-07T00:20:06.287576+00:00",
+    "runId": "47721658734"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -116,11 +119,29 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-06T22:23:59.761999+00:00",
+    "checkedAt": "2026-12-07T00:21:47.683396+00:00",
     "unresolved": 23,
-    "pending": 0
+    "pending": 4
   }
 }

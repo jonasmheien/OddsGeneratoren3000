@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-06"
+      "lastHistoricalCheckDay": "2026-12-07"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -6568,6 +6568,94 @@
         "sourceMatchId": "558505"
       },
       "settledAt": "2026-12-06T22:12:59.425331+00:00"
+    },
+    {
+      "matchId": "558503",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.87,
+      "id": "4d5971a23de7c4b7716c9cff",
+      "selectionKey": "2026-12-07|fiorentina|cagliari|B",
+      "category": "high",
+      "editionDate": "2026-12-07",
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "publicationRevision": "b67f3c03e24ff4a1f5468fd4",
+      "sourceIds": [
+        "558503"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558506",
+      "home": "Venezia FC",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.2,
+      "id": "56279e45e147fa241e16682c",
+      "selectionKey": "2026-12-07|veneziafc|sassuolo|B",
+      "category": "high",
+      "editionDate": "2026-12-07",
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "publicationRevision": "b67f3c03e24ff4a1f5468fd4",
+      "sourceIds": [
+        "558506"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:b179b898dfd55412a2e75dfe42752adc",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.25,
+      "id": "6d3980d3edeee78846ff1e62",
+      "selectionKey": "2026-12-07|venezia|sassuolo|O15",
+      "category": "safe",
+      "editionDate": "2026-12-07",
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "publicationRevision": "b67f3c03e24ff4a1f5468fd4",
+      "sourceIds": [
+        "odds:b179b898dfd55412a2e75dfe42752adc"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:24c2603594ab41f2367cd0398e56e397",
+      "home": "Viborg FF",
+      "away": "SonderjyskE",
+      "league": "Superliga",
+      "kickoff": "2026-12-07T18:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.43,
+      "id": "88509bbb71b7c0f7fc5b34f1",
+      "selectionKey": "2026-12-07|viborgff|sonderjyske|H",
+      "category": "safe",
+      "editionDate": "2026-12-07",
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "publicationRevision": "b67f3c03e24ff4a1f5468fd4",
+      "sourceIds": [
+        "odds:24c2603594ab41f2367cd0398e56e397"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

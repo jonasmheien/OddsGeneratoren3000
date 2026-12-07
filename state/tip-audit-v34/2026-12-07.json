@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-07",
+  "revisions": [
+    {
+      "id": "b67f3c03e24ff4a1f5468fd4",
+      "editionGeneratedAt": "2026-12-07T00:20:06.287576+00:00",
+      "recordedAt": "2026-12-07T00:21:47.610Z",
+      "summary": {
+        "total": 4,
+        "qualified": 0,
+        "high": 2,
+        "safe": 2,
+        "watch": 0,
+        "withBothFive": 2,
+        "withFormModel": 2,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 4
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558503",
+            "home": "Fiorentina",
+            "away": "Cagliari",
+            "league": "Serie A",
+            "kickoff": "2026-12-07T19:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.87,
+            "probability": 0.3316,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-07T00:20:23Z",
+            "bookmakerCount": 24,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLDWD",
+              "awayLastFive": "LLWLL",
+              "modelSample": [
+                13,
+                13
+              ],
+              "formModelProbability": 0.3316,
+              "bookmakerImpliedProbability": 0.19426802583124297,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "558506",
+            "home": "Venezia FC",
+            "away": "Sassuolo",
+            "league": "Serie A",
+            "kickoff": "2026-12-07T17:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.2,
+            "probability": 0.3661,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-07T00:20:23Z",
+            "bookmakerCount": 24,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLWLL",
+              "awayLastFive": "DLLLL",
+              "modelSample": [
+                13,
+                13
+              ],
+              "formModelProbability": 0.3661,
+              "bookmakerImpliedProbability": 0.29780564263322884,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:b179b898dfd55412a2e75dfe42752adc",
+            "home": "Venezia",
+            "away": "Sassuolo",
+            "league": "Serie A",
+            "kickoff": "2026-12-07T17:30:00+00:00",
+            "market": "O15",
+            "label": "Over 1,5 mål",
+            "price": 1.25,
+            "probability": 0.752,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-07T00:19:28Z",
+            "bookmakerCount": 3,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "DLWLL",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:24c2603594ab41f2367cd0398e56e397",
+            "home": "Viborg FF",
+            "away": "SonderjyskE",
+            "league": "Superliga",
+            "kickoff": "2026-12-07T18:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.43,
+            "probability": 0.6507,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-07T00:20:27Z",
+            "bookmakerCount": 22,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "DLDLL",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.6507130716673609,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}

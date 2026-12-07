@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-06T22:12:59.425331+00:00",
+  "generatedAt": "2026-12-07T00:21:47.683396+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 178,
+    "total": 182,
     "wins": 63,
     "losses": 92,
     "settled": 155,
     "voids": 0,
     "unverified": 23,
-    "pending": 0,
+    "pending": 4,
     "hitRatePct": 40.6
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 64,
+      "total": 66,
       "wins": 35,
       "losses": 15,
       "settled": 50,
       "voids": 0,
       "unverified": 14,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 70.0
     },
     "high": {
       "label": "High Risk",
-      "total": 89,
+      "total": 91,
       "wins": 17,
       "losses": 63,
       "settled": 80,
       "voids": 0,
       "unverified": 9,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 21.2
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-07",
+      "categories": {
+        "safe": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-06",
       "categories": {
@@ -785,6 +820,66 @@
     }
   ],
   "tips": [
+    {
+      "id": "88509bbb71b7c0f7fc5b34f1",
+      "editionDate": "2026-12-07",
+      "category": "safe",
+      "home": "Viborg FF",
+      "away": "SonderjyskE",
+      "kickoff": "2026-12-07T18:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.43,
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "6d3980d3edeee78846ff1e62",
+      "editionDate": "2026-12-07",
+      "category": "safe",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.25,
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "56279e45e147fa241e16682c",
+      "editionDate": "2026-12-07",
+      "category": "high",
+      "home": "Venezia FC",
+      "away": "Sassuolo",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.2,
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "4d5971a23de7c4b7716c9cff",
+      "editionDate": "2026-12-07",
+      "category": "high",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "kickoff": "2026-12-07T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.87,
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "6f82ab23032e7e26f16a0b7b",
       "editionDate": "2026-12-06",
@@ -4529,7 +4624,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -4537,9 +4632,27 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,

@@ -1,20 +1,24 @@
 {
-  "generatedAt": "2026-12-06T22:23:38.873512+00:00",
-  "expiresAt": "2026-12-07T22:23:38.873512+00:00",
+  "generatedAt": "2026-12-07T00:20:06.287576+00:00",
+  "expiresAt": "2026-12-08T00:20:06.287576+00:00",
   "picks": [
     {
-      "fixtureKey": "2026-12-07|fiorentina|cagliari",
-      "publicationKey": "2026-12-07|fiorentina|cagliari",
-      "matchId": "558503",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "league": "Serie A",
-      "kickoff": "2026-12-07T19:45:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5365,
+      "predictionSources": [
+        "Vitibet"
+      ],
+      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570481",
+      "fixtureKey": "2026-12-07|sevilla|malaga",
+      "publicationKey": "2026-12-07|sevilla|malaga",
+      "matchId": "564769",
+      "home": "Sevilla FC",
+      "away": "Málaga",
+      "league": "Primera Division",
+      "kickoff": "2026-12-07T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.5188,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
+      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
     },
     {
       "fixtureKey": "2026-12-07|viborgff|snderjyskefodbold",
@@ -26,9 +30,9 @@
       "kickoff": "2026-12-07T18:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5364,
+      "probability": 0.537,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
+      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
     },
     {
       "fixtureKey": "2026-12-07|hibernian|rangers",
@@ -40,9 +44,9 @@
       "kickoff": "2026-12-07T20:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5299,
+      "probability": 0.5343,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
+      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
     },
     {
       "fixtureKey": "2026-12-07|alverca|moreirense",
@@ -54,23 +58,9 @@
       "kickoff": "2026-12-07T20:15:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5179,
+      "probability": 0.5187,
       "modelOnly": true,
-      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-07|veneziafc|sassuolo",
-      "publicationKey": "2026-12-07|veneziafc|sassuolo",
-      "matchId": "558506",
-      "home": "Venezia FC",
-      "away": "Sassuolo",
-      "league": "Serie A",
-      "kickoff": "2026-12-07T17:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.514,
-      "modelOnly": true,
-      "analysedAt": "2026-12-06T22:23:38.873512+00:00"
+      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
     }
   ]
 }
