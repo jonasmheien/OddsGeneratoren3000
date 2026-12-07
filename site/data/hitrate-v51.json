@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-07T21:46:54.608860+00:00",
+  "generatedAt": "2026-12-07T22:05:45.140854+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 182,
     "wins": 63,
-    "losses": 93,
-    "settled": 156,
+    "losses": 94,
+    "settled": 157,
     "voids": 0,
     "unverified": 25,
-    "pending": 1,
-    "hitRatePct": 40.4
+    "pending": 0,
+    "hitRatePct": 40.1
   },
   "categories": {
     "safe": {
@@ -28,12 +28,12 @@
       "label": "High Risk",
       "total": 91,
       "wins": 17,
-      "losses": 64,
-      "settled": 81,
+      "losses": 65,
+      "settled": 82,
       "voids": 0,
       "unverified": 9,
-      "pending": 1,
-      "hitRatePct": 21.0
+      "pending": 0,
+      "hitRatePct": 20.7
     },
     "watch": {
       "label": "Interessante objekter",
@@ -64,11 +64,11 @@
         "high": {
           "total": 2,
           "wins": 0,
-          "losses": 1,
-          "settled": 1,
+          "losses": 2,
+          "settled": 2,
           "voids": 0,
           "unverified": 0,
-          "pending": 1,
+          "pending": 0,
           "hitRatePct": 0.0
         },
         "watch": {
@@ -884,12 +884,14 @@
       "price": 4.87,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 1
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-09",
+        "sourceMatchId": "558503"
       }
     },
     {
@@ -4636,7 +4638,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 2,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -4646,7 +4648,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 2
+    "matchedFixtures": 1
   },
   "publicationPolicy": {
     "version": 53,
