@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -6671,6 +6671,314 @@
       ],
       "result": {
         "status": "unverified"
+      }
+    },
+    {
+      "matchId": "575420",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "U35",
+      "label": "Under 3,5 mål",
+      "price": 2.05,
+      "id": "0326371e082b5f102930fa39",
+      "selectionKey": "2026-12-08|manunited|rbleipzig|U35",
+      "category": "watch",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "575420"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "561994",
+      "home": "Swansea",
+      "away": "Bolton",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.5,
+      "id": "0f3c4d2f0ce6ea6fb3e7b114",
+      "selectionKey": "2026-12-08|swansea|bolton|B",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "561994"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:9aeb221243f84003c1857479e76c7c09",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.56,
+      "id": "1e5717f7faa27766f6138c48",
+      "selectionKey": "2026-12-08|aekathens|galatasaray|O25",
+      "category": "safe",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "odds:9aeb221243f84003c1857479e76c7c09"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:eb5f38fa6074b27a098b8c534dba4347",
+      "home": "Swansea City",
+      "away": "Bolton Wanderers",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.5,
+      "id": "547bb20eb4b97f3c893b30b2",
+      "selectionKey": "2026-12-08|swanseacity|bolton|B",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "odds:eb5f38fa6074b27a098b8c534dba4347"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:afc6d69dfe736e86d3cab235f91c2c27",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "U35",
+      "label": "Under 3,5 mål",
+      "price": 2.05,
+      "id": "6ba37d79014c35bb49a7c8a9",
+      "selectionKey": "2026-12-08|manchesterunited|rbleipzig|U35",
+      "category": "watch",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "odds:afc6d69dfe736e86d3cab235f91c2c27"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:c9c3058395e023c35505d79c505f7c23",
+      "home": "AS Roma",
+      "away": "Sporting Lisbon",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.49,
+      "id": "a1c93735f60b6d90b7ffe268",
+      "selectionKey": "2026-12-08|asroma|sportinglisbon|H",
+      "category": "safe",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "odds:c9c3058395e023c35505d79c505f7c23"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "575413",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 4.33,
+      "id": "a91aceea7b7e7c7a4b9989cf",
+      "selectionKey": "2026-12-08|villarreal|sabahfk|U25",
+      "category": "watch",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "575413"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "575414",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.35,
+      "id": "b5d9201da42a6a24ed07f3be",
+      "selectionKey": "2026-12-08|viking|feyenoord|O25",
+      "category": "safe",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "575414"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "575418",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.91,
+      "id": "ca843b311379eb52a696406a",
+      "selectionKey": "2026-12-08|napoli|clubbrugge|U25",
+      "category": "watch",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "575418"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "561995",
+      "home": "QPR",
+      "away": "Wolverhampton",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.2,
+      "id": "d3dd34dbdb96fcaddd1af2b7",
+      "selectionKey": "2026-12-08|qpr|wolverhampton|H",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "561995"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "561992",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.72,
+      "id": "d5c779482981bf36fc56b535",
+      "selectionKey": "2026-12-08|wrexham|charlton|B",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "561992"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:87632464088d5ba058a6778feb2dc1a7",
+      "home": "Bayern Munich",
+      "away": "Slavia Praha",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.14,
+      "id": "e100465916fe007b51790454",
+      "selectionKey": "2026-12-08|bayern|slaviapraha|H",
+      "category": "safe",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "odds:87632464088d5ba058a6778feb2dc1a7"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "561996",
+      "home": "Birmingham",
+      "away": "Watford",
+      "league": "Championship",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.46,
+      "id": "e6b0a95362b11349f5c238d2",
+      "selectionKey": "2026-12-08|birmingham|watford|H",
+      "category": "safe",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "561996"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "561990",
+      "home": "Blackburn",
+      "away": "Norwich",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.25,
+      "id": "ea458ed1ce54c6be784f959c",
+      "selectionKey": "2026-12-08|blackburn|norwich|H",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
+      "publicationRevision": "9909851faa3c76bd2eb5adde",
+      "sourceIds": [
+        "561990"
+      ],
+      "result": {
+        "status": "scheduled"
       }
     }
   ]

@@ -2,12 +2,12 @@
   "schemaVersion": 55,
   "attempts": {
     "core": {
-      "targetDate": "2026-12-07",
+      "targetDate": "2026-12-08",
       "reason": "ready",
       "coverage": {
-        "upcoming": 8,
-        "withOdds": 4,
-        "withModel": 6
+        "upcoming": 31,
+        "withOdds": 28,
+        "withModel": 28
       },
       "providers": {
         "fixtures": "ok",
@@ -15,8 +15,8 @@
         "sportmonks": "ok",
         "vitibet": {
           "state": "ok",
-          "read": 37,
-          "matched": 4,
+          "read": 41,
+          "matched": 7,
           "failedDates": []
         },
         "catalogAvailable": true,
@@ -24,13 +24,13 @@
         "failedOddsRequests": 0
       },
       "requestedLeagues": [
-        "soccer_italy_serie_a",
-        "soccer_denmark_superliga"
+        "soccer_uefa_champs_league",
+        "soccer_efl_champ"
       ],
-      "oddsCreditsRemaining": 447,
+      "oddsCreditsRemaining": 439,
       "budget": {
-        "remaining": 447,
-        "checkedAt": "2026-12-07T00:20:06.287576+00:00",
+        "remaining": 439,
+        "checkedAt": "2026-12-08T02:13:12.371577+00:00",
         "dailyCredits": {
           "core": 4,
           "requests": 3,
@@ -41,12 +41,12 @@
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 1,
+        "cacheHits": 0,
         "denied": [],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-07T00:20:06.287576+00:00",
-      "runId": "47721658734"
+      "checkedAt": "2026-12-08T02:13:12.371577+00:00",
+      "runId": "47968965769"
     },
     "preview": {
       "targetDate": "2026-12-06",

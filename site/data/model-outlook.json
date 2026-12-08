@@ -1,66 +1,34 @@
 {
-  "generatedAt": "2026-12-07T00:20:06.287576+00:00",
-  "expiresAt": "2026-12-08T00:20:06.287576+00:00",
+  "generatedAt": "2026-12-08T02:13:12.371577+00:00",
+  "expiresAt": "2026-12-09T02:13:12.371577+00:00",
   "picks": [
     {
-      "predictionSources": [
-        "Vitibet"
-      ],
-      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1570481",
-      "fixtureKey": "2026-12-07|sevilla|malaga",
-      "publicationKey": "2026-12-07|sevilla|malaga",
-      "matchId": "564769",
-      "home": "Sevilla FC",
-      "away": "Málaga",
-      "league": "Primera Division",
-      "kickoff": "2026-12-07T20:00:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.5188,
-      "modelOnly": true,
-      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-07|viborgff|snderjyskefodbold",
-      "publicationKey": "2026-12-07|viborgff|snderjyskefodbold",
-      "matchId": "sm-match:19713827",
-      "home": "Viborg FF",
-      "away": "Sønderjyske Fodbold",
-      "league": "Superliga",
-      "kickoff": "2026-12-07T18:00:00+00:00",
+      "fixtureKey": "2026-12-08|roma|sportingcp",
+      "publicationKey": "2026-12-08|roma|sportinglisbon",
+      "matchId": "575419",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.537,
+      "probability": 0.5678,
       "modelOnly": true,
-      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
+      "analysedAt": "2026-12-08T02:13:12.371577+00:00"
     },
     {
-      "fixtureKey": "2026-12-07|hibernian|rangers",
-      "publicationKey": "2026-12-07|hibernian|rangers",
-      "matchId": "sm-match:19722724",
-      "home": "Hibernian",
-      "away": "Rangers",
-      "league": "Scottish Premiership",
-      "kickoff": "2026-12-07T20:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5343,
+      "fixtureKey": "2026-12-08|paeaek|galatasaray",
+      "publicationKey": "2026-12-08|paeaek|galatasaray",
+      "matchId": "575421",
+      "home": "PAE AEK",
+      "away": "Galatasaray",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5471,
       "modelOnly": true,
-      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-07|alverca|moreirense",
-      "publicationKey": "2026-12-07|alverca|moreirense",
-      "matchId": "567367",
-      "home": "Alverca",
-      "away": "Moreirense",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-07T20:15:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5187,
-      "modelOnly": true,
-      "analysedAt": "2026-12-07T00:20:06.287576+00:00"
+      "analysedAt": "2026-12-08T02:13:12.371577+00:00"
     }
   ]
 }
