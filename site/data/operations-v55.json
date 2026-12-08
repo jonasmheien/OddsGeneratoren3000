@@ -1,19 +1,19 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-08T02:13:12.371577+00:00",
-  "checkedAt": "2026-12-08T03:57:57.350317+00:00",
-  "checkedHour": "2026-12-08T03:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-08T04:25:35.146585+00:00",
+  "checkedAt": "2026-12-08T04:26:48.470479+00:00",
+  "checkedHour": "2026-12-08T04:00:00+00:00",
   "targetDate": "2026-12-08",
-  "reason": "ready",
+  "reason": "quota_limited",
   "editionDate": "2026-12-08",
-  "editionGeneratedAt": "2026-12-08T02:13:12.371577+00:00",
+  "editionGeneratedAt": "2026-12-08T04:25:35.146585+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-08",
-    "reason": "ready",
+    "reason": "quota_limited",
     "coverage": {
-      "upcoming": 31,
-      "withOdds": 28,
-      "withModel": 28
+      "upcoming": 23,
+      "withOdds": 12,
+      "withModel": 20
     },
     "providers": {
       "fixtures": "ok",
@@ -33,13 +33,13 @@
       "soccer_uefa_champs_league",
       "soccer_efl_champ"
     ],
-    "oddsCreditsRemaining": 439,
+    "oddsCreditsRemaining": 437,
     "budget": {
-      "remaining": 439,
-      "checkedAt": "2026-12-08T02:13:12.371577+00:00",
+      "remaining": 437,
+      "checkedAt": "2026-12-08T04:25:35.146585+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
+        "core": 6,
+        "requests": 4,
         "extra": 4
       },
       "dailyLimits": {
@@ -47,12 +47,14 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
-      "denied": [],
+      "cacheHits": 1,
+      "denied": [
+        "core"
+      ],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-08T02:13:12.371577+00:00",
-    "runId": "47968965769"
+    "checkedAt": "2026-12-08T04:25:35.146585+00:00",
+    "runId": "47986417624"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -131,17 +133,11 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-08T03:57:50.689269+00:00",
+    "checkedAt": "2026-12-08T04:26:43.214926+00:00",
     "unresolved": 25,
-    "pending": 14
+    "pending": 18
   }
 }

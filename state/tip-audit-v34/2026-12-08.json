@@ -495,6 +495,401 @@
           }
         ]
       }
+    },
+    {
+      "id": "0209997104dbaf299cecc0c5",
+      "editionGeneratedAt": "2026-12-08T04:25:35.146585+00:00",
+      "recordedAt": "2026-12-08T04:26:43.117Z",
+      "summary": {
+        "total": 11,
+        "qualified": 0,
+        "high": 4,
+        "safe": 3,
+        "watch": 4,
+        "withBothFive": 8,
+        "withFormModel": 8,
+        "marketBased": 5,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 11
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "575416",
+            "home": "Aston Villa",
+            "away": "PSG",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.6,
+            "probability": 0.3184,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWDLD",
+              "awayLastFive": "WWDWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3184,
+              "bookmakerImpliedProbability": 0.2649915215045476,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:c37eddcccf96c6e365db48d92361243e",
+            "home": "Aston Villa",
+            "away": "Paris Saint Germain",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.6,
+            "probability": 0.3184,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWDLD",
+              "awayLastFive": "WWDWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3184,
+              "bookmakerImpliedProbability": 0.2649915215045476,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "575415",
+            "home": "Barça",
+            "away": "Man City",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.34,
+            "probability": 0.2877,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWWW",
+              "awayLastFive": "DWDDD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2474,
+              "bookmakerImpliedProbability": 0.28773851875808537,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:2f13c5da1a2d2a94e4ceb59feca66992",
+            "home": "Barcelona",
+            "away": "Manchester City",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.34,
+            "probability": 0.2877,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWWW",
+              "awayLastFive": "DWDDD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2474,
+              "bookmakerImpliedProbability": 0.28773851875808537,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:87632464088d5ba058a6778feb2dc1a7",
+            "home": "Bayern Munich",
+            "away": "Slavia Praha",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.14,
+            "probability": 0.8374,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.837413393364897,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:c9c3058395e023c35505d79c505f7c23",
+            "home": "AS Roma",
+            "away": "Sporting Lisbon",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.48,
+            "probability": 0.6474,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 23,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "LWDWW",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.6473900801386182,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:9aeb221243f84003c1857479e76c7c09",
+            "home": "AEK Athens",
+            "away": "Galatasaray",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.56,
+            "probability": 0.602,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-08T04:25:46Z",
+            "bookmakerCount": 9,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "DWWWW",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.6020408163265306,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "575420",
+            "home": "Man United",
+            "away": "RB Leipzig",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "U35",
+            "label": "Under 3,5 mål",
+            "price": 2.05,
+            "probability": 0.6159,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 13,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLLDL",
+              "awayLastFive": "LDWWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.6159,
+              "bookmakerImpliedProbability": 0.4675324675324676,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:afc6d69dfe736e86d3cab235f91c2c27",
+            "home": "Manchester United",
+            "away": "RB Leipzig",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "U35",
+            "label": "Under 3,5 mål",
+            "price": 2.05,
+            "probability": 0.6159,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:49Z",
+            "bookmakerCount": 13,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLLDL",
+              "awayLastFive": "LDWWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.6159,
+              "bookmakerImpliedProbability": 0.4675324675324676,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "575418",
+            "home": "Napoli",
+            "away": "Club Brugge",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 3.04,
+            "probability": 0.4665,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:30Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDDWD",
+              "awayLastFive": "LWWWL",
+              "modelSample": [
+                16,
+                5
+              ],
+              "formModelProbability": 0.4665,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "575413",
+            "home": "Villarreal",
+            "away": "Sabah FK",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-08T17:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 4.33,
+            "probability": 0.434,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-08T04:25:30Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWLW",
+              "awayLastFive": "LLLWL",
+              "modelSample": [
+                16,
+                5
+              ],
+              "formModelProbability": 0.434,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }

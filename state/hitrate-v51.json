@@ -4417,7 +4417,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "odds:beaee55c19760e22fdf6291286debb08",
@@ -4771,7 +4771,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-07"
+      "lastHistoricalCheckDay": "2026-12-08"
     },
     {
       "matchId": "odds:ac7d106a75439c4ad8a33b2668bd68df",
@@ -6976,6 +6976,94 @@
       "publicationRevision": "9909851faa3c76bd2eb5adde",
       "sourceIds": [
         "561990"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:2f13c5da1a2d2a94e4ceb59feca66992",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.34,
+      "id": "918fe1ffa4362767aceadf46",
+      "selectionKey": "2026-12-08|barcelona|mancity|B",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "publicationRevision": "0209997104dbaf299cecc0c5",
+      "sourceIds": [
+        "odds:2f13c5da1a2d2a94e4ceb59feca66992"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "575416",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.6,
+      "id": "c24a887ce61fa672de0e362f",
+      "selectionKey": "2026-12-08|astonvilla|psg|H",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "publicationRevision": "0209997104dbaf299cecc0c5",
+      "sourceIds": [
+        "575416"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "575415",
+      "home": "Barça",
+      "away": "Man City",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.34,
+      "id": "e27c22fd410a3b5b37129eae",
+      "selectionKey": "2026-12-08|barca|mancity|B",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "publicationRevision": "0209997104dbaf299cecc0c5",
+      "sourceIds": [
+        "575415"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:c37eddcccf96c6e365db48d92361243e",
+      "home": "Aston Villa",
+      "away": "Paris Saint Germain",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.6,
+      "id": "e98ff96326b18a62967372e4",
+      "selectionKey": "2026-12-08|astonvilla|parissaintgermain|H",
+      "category": "high",
+      "editionDate": "2026-12-08",
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "publicationRevision": "0209997104dbaf299cecc0c5",
+      "sourceIds": [
+        "odds:c37eddcccf96c6e365db48d92361243e"
       ],
       "result": {
         "status": "scheduled"

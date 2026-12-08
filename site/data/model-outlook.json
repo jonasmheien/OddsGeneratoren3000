@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-08T02:13:12.371577+00:00",
-  "expiresAt": "2026-12-09T02:13:12.371577+00:00",
+  "generatedAt": "2026-12-08T04:25:35.146585+00:00",
+  "expiresAt": "2026-12-09T04:25:35.146585+00:00",
   "picks": [
+    {
+      "predictionSources": [
+        "Vitibet"
+      ],
+      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1563316",
+      "fixtureKey": "2026-12-08|westbrom|cardiff",
+      "publicationKey": "2026-12-08|westbrom|cardiff",
+      "matchId": "561991",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.5388,
+      "modelOnly": true,
+      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+    },
     {
       "fixtureKey": "2026-12-08|roma|sportingcp",
       "publicationKey": "2026-12-08|roma|sportinglisbon",
@@ -14,7 +32,21 @@
       "label": "Over 2,5 mål",
       "probability": 0.5678,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T02:13:12.371577+00:00"
+      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-08|westham|middlesbrough",
+      "publicationKey": "2026-12-08|westham|middlesbrough",
+      "matchId": "561989",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "league": "Championship",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5591,
+      "modelOnly": true,
+      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
     },
     {
       "fixtureKey": "2026-12-08|paeaek|galatasaray",
@@ -28,7 +60,21 @@
       "label": "Over 2,5 mål",
       "probability": 0.5471,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T02:13:12.371577+00:00"
+      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-08|millwall|sheffieldutd",
+      "publicationKey": "2026-12-08|millwall|sheffieldutd",
+      "matchId": "561993",
+      "home": "Millwall",
+      "away": "Sheffield Utd",
+      "league": "Championship",
+      "kickoff": "2026-12-08T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5117,
+      "modelOnly": true,
+      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
     }
   ]
 }

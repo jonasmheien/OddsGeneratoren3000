@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-08T02:14:22.764339+00:00",
+  "generatedAt": "2026-12-08T04:26:43.214926+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 196,
+    "total": 200,
     "wins": 63,
     "losses": 94,
     "settled": 157,
     "voids": 0,
     "unverified": 25,
-    "pending": 14,
+    "pending": 18,
     "hitRatePct": 40.1
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 96,
+      "total": 100,
       "wins": 17,
       "losses": 65,
       "settled": 82,
       "voids": 0,
       "unverified": 9,
-      "pending": 5,
+      "pending": 9,
       "hitRatePct": 20.7
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 9,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 9,
           "hitRatePct": null
         },
         "watch": {
@@ -855,6 +855,66 @@
     }
   ],
   "tips": [
+    {
+      "id": "918fe1ffa4362767aceadf46",
+      "editionDate": "2026-12-08",
+      "category": "high",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.34,
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "e27c22fd410a3b5b37129eae",
+      "editionDate": "2026-12-08",
+      "category": "high",
+      "home": "Barça",
+      "away": "Man City",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.34,
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "c24a887ce61fa672de0e362f",
+      "editionDate": "2026-12-08",
+      "category": "high",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.6,
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "e98ff96326b18a62967372e4",
+      "editionDate": "2026-12-08",
+      "category": "high",
+      "home": "Aston Villa",
+      "away": "Paris Saint Germain",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.6,
+      "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "d5c779482981bf36fc56b535",
       "editionDate": "2026-12-08",
@@ -4894,12 +4954,6 @@
       },
       {
         "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
