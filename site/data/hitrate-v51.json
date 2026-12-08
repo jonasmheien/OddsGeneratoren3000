@@ -1,39 +1,39 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-08T21:40:22.060397+00:00",
+  "generatedAt": "2026-12-08T21:56:08.731396+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 200,
     "wins": 64,
-    "losses": 95,
-    "settled": 159,
+    "losses": 97,
+    "settled": 161,
     "voids": 0,
     "unverified": 25,
-    "pending": 16,
-    "hitRatePct": 40.3
+    "pending": 14,
+    "hitRatePct": 39.8
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 71,
       "wins": 36,
-      "losses": 15,
-      "settled": 51,
+      "losses": 16,
+      "settled": 52,
       "voids": 0,
       "unverified": 16,
-      "pending": 4,
-      "hitRatePct": 70.6
+      "pending": 3,
+      "hitRatePct": 69.2
     },
     "high": {
       "label": "High Risk",
       "total": 100,
       "wins": 17,
-      "losses": 65,
-      "settled": 82,
+      "losses": 66,
+      "settled": 83,
       "voids": 0,
       "unverified": 9,
-      "pending": 9,
-      "hitRatePct": 20.7
+      "pending": 8,
+      "hitRatePct": 20.5
     },
     "watch": {
       "label": "Interessante objekter",
@@ -54,22 +54,22 @@
         "safe": {
           "total": 5,
           "wins": 1,
-          "losses": 0,
-          "settled": 1,
+          "losses": 1,
+          "settled": 2,
           "voids": 0,
           "unverified": 0,
-          "pending": 4,
-          "hitRatePct": 100.0
+          "pending": 3,
+          "hitRatePct": 50.0
         },
         "high": {
           "total": 9,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 9,
-          "hitRatePct": null
+          "pending": 8,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 4,
@@ -867,12 +867,14 @@
       "price": 3.34,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
           "away": 1
-        }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049644"
       }
     },
     {
@@ -887,12 +889,7 @@
       "price": 3.34,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -907,12 +904,7 @@
       "price": 3.6,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -942,12 +934,7 @@
       "price": 4.72,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 2,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1006,12 +993,7 @@
       "price": 4.5,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 2
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1041,12 +1023,7 @@
       "price": 3.2,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 0,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1061,12 +1038,7 @@
       "price": 2.91,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1081,12 +1053,7 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1101,12 +1068,7 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1121,12 +1083,7 @@
       "price": 3.25,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 2,
-          "away": 2
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1141,12 +1098,7 @@
       "price": 1.46,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 3,
-          "away": 2
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1161,12 +1113,14 @@
       "price": 1.14,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 3,
           "away": 5
-        }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049643"
       }
     },
     {
@@ -1181,12 +1135,7 @@
       "price": 1.49,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 0,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -1204,7 +1153,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 3
         }
       }

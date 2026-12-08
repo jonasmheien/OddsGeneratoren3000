@@ -60,12 +60,7 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -127,12 +122,7 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     }
   ],
@@ -169,12 +159,14 @@
       "publicationKey": "2026-12-08|bayern|slaviapraha",
       "selectionId": "v40:a03a48721be74fe290a2",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 3,
           "away": 5
-        }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049643"
       }
     },
     {
@@ -209,12 +201,7 @@
       "publicationKey": "2026-12-08|asroma|sportinglisbon",
       "selectionId": "v40:968ef7de7e06be96dd4b",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 0,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -252,7 +239,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 3
         }
       }
@@ -291,12 +278,7 @@
       "publicationKey": "2026-12-08|astonvilla|psg",
       "selectionId": "v40:e93107b68488833c007e",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 0
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -366,12 +348,7 @@
       "publicationKey": "2026-12-08|barca|mancity",
       "selectionId": "v40:d70c7139319afa7db01e",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -406,12 +383,14 @@
       "publicationKey": "2026-12-08|barcelona|mancity",
       "selectionId": "v40:09abdfb471678c3ea050",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
           "away": 1
-        }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049644"
       }
     }
   ],
@@ -14695,12 +14674,7 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -14762,12 +14736,7 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -14797,12 +14766,7 @@
       "publicationKey": "2026-12-08|napoli|clubbrugge",
       "selectionId": "v40:4843a65095ab9edf3bf0",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 1
-        }
+        "status": "scheduled"
       }
     },
     {
@@ -15037,6 +15001,6 @@
     ]
   },
   "editionDate": "2026-12-08",
-  "resultUpdatedAt": "2026-12-08T21:40:22.060397+00:00",
+  "resultUpdatedAt": "2026-12-08T21:56:08.731396+00:00",
   "editionLocked": true
 }
