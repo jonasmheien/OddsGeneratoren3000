@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T04:25:35.146585+00:00",
-  "expiresAt": "2026-12-09T04:25:35.146585+00:00",
+  "generatedAt": "2026-12-08T06:07:57.417802+00:00",
+  "expiresAt": "2026-12-09T06:07:57.417802+00:00",
   "picks": [
     {
       "predictionSources": [
@@ -18,21 +18,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5388,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-08|roma|sportingcp",
-      "publicationKey": "2026-12-08|roma|sportinglisbon",
-      "matchId": "575419",
-      "home": "Roma",
-      "away": "Sporting CP",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5678,
-      "modelOnly": true,
-      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+      "analysedAt": "2026-12-08T06:07:57.417802+00:00"
     },
     {
       "fixtureKey": "2026-12-08|westham|middlesbrough",
@@ -46,7 +32,21 @@
       "label": "Over 2,5 mål",
       "probability": 0.5591,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+      "analysedAt": "2026-12-08T06:07:57.417802+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-08|roma|sportingcp",
+      "publicationKey": "2026-12-08|roma|sportinglisbon",
+      "matchId": "575419",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "league": "UEFA Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5507,
+      "modelOnly": true,
+      "analysedAt": "2026-12-08T06:07:57.417802+00:00"
     },
     {
       "fixtureKey": "2026-12-08|paeaek|galatasaray",
@@ -58,9 +58,9 @@
       "kickoff": "2026-12-08T20:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5471,
+      "probability": 0.5357,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+      "analysedAt": "2026-12-08T06:07:57.417802+00:00"
     },
     {
       "fixtureKey": "2026-12-08|millwall|sheffieldutd",
@@ -74,7 +74,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5117,
       "modelOnly": true,
-      "analysedAt": "2026-12-08T04:25:35.146585+00:00"
+      "analysedAt": "2026-12-08T06:07:57.417802+00:00"
     }
   ]
 }
