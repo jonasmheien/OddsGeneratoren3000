@@ -1,19 +1,19 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-08T06:07:57.417802+00:00",
-  "checkedAt": "2026-12-08T21:56:15.273557+00:00",
-  "checkedHour": "2026-12-08T21:00:00+00:00",
-  "targetDate": "2026-12-08",
+  "outlookGeneratedAt": "2026-12-08T23:37:28.877893+00:00",
+  "checkedAt": "2026-12-08T23:37:56.243344+00:00",
+  "checkedHour": "2026-12-08T23:00:00+00:00",
+  "targetDate": "2026-12-09",
   "reason": "quota_limited",
   "editionDate": "2026-12-08",
   "editionGeneratedAt": "2026-12-08T04:25:35.146585+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-08",
+    "targetDate": "2026-12-09",
     "reason": "quota_limited",
     "coverage": {
-      "upcoming": 17,
+      "upcoming": 14,
       "withOdds": 0,
-      "withModel": 17
+      "withModel": 13
     },
     "providers": {
       "fixtures": "ok",
@@ -21,8 +21,8 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 41,
-        "matched": 10,
+        "read": 19,
+        "matched": 3,
         "failedDates": []
       },
       "catalogAvailable": true,
@@ -36,7 +36,7 @@
     "oddsCreditsRemaining": 437,
     "budget": {
       "remaining": 437,
-      "checkedAt": "2026-12-08T06:07:57.417802+00:00",
+      "checkedAt": "2026-12-08T23:37:28.877893+00:00",
       "dailyCredits": {
         "core": 6,
         "requests": 4,
@@ -47,14 +47,14 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [
         "core"
       ],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-08T06:07:57.417802+00:00",
-    "runId": "47999646473"
+    "checkedAt": "2026-12-08T23:37:28.877893+00:00",
+    "runId": "48188369577"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -119,7 +119,7 @@
       {
         "provider": "UEFA",
         "state": "checked",
-        "matchedFixtures": 3,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -129,9 +129,9 @@
         "error": null
       }
     ],
-    "matchedFixtures": 14,
-    "checkedAt": "2026-12-08T21:56:08.731396+00:00",
-    "unresolved": 25,
-    "pending": 14
+    "matchedFixtures": 12,
+    "checkedAt": "2026-12-08T23:37:52.293581+00:00",
+    "unresolved": 38,
+    "pending": 0
   }
 }

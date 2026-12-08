@@ -6692,7 +6692,7 @@
         "575420"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6714,7 +6714,7 @@
         "561994"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6736,13 +6736,16 @@
         "odds:9aeb221243f84003c1857479e76c7c09"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 3,
           "away": 3
-        }
-      }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049650"
+      },
+      "settledAt": "2026-12-08T23:37:52.293581+00:00"
     },
     {
       "matchId": "odds:eb5f38fa6074b27a098b8c534dba4347",
@@ -6763,7 +6766,7 @@
         "odds:eb5f38fa6074b27a098b8c534dba4347"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6785,7 +6788,7 @@
         "odds:afc6d69dfe736e86d3cab235f91c2c27"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6807,7 +6810,7 @@
         "odds:c9c3058395e023c35505d79c505f7c23"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6889,7 +6892,7 @@
         "575418"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6911,7 +6914,7 @@
         "561995"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6933,7 +6936,7 @@
         "561992"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6985,7 +6988,7 @@
         "561996"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7007,7 +7010,7 @@
         "561990"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7059,7 +7062,7 @@
         "575416"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7081,7 +7084,7 @@
         "575415"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7103,7 +7106,7 @@
         "odds:c37eddcccf96c6e365db48d92361243e"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     }
   ]

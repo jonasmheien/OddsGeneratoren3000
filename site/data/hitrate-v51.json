@@ -1,28 +1,28 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-08T21:56:08.731396+00:00",
+  "generatedAt": "2026-12-08T23:37:52.293581+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 200,
-    "wins": 64,
+    "wins": 65,
     "losses": 97,
-    "settled": 161,
+    "settled": 162,
     "voids": 0,
-    "unverified": 25,
-    "pending": 14,
-    "hitRatePct": 39.8
+    "unverified": 38,
+    "pending": 0,
+    "hitRatePct": 40.1
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 71,
-      "wins": 36,
+      "wins": 37,
       "losses": 16,
-      "settled": 52,
+      "settled": 53,
       "voids": 0,
-      "unverified": 16,
-      "pending": 3,
-      "hitRatePct": 69.2
+      "unverified": 18,
+      "pending": 0,
+      "hitRatePct": 69.8
     },
     "high": {
       "label": "High Risk",
@@ -31,8 +31,8 @@
       "losses": 66,
       "settled": 83,
       "voids": 0,
-      "unverified": 9,
-      "pending": 8,
+      "unverified": 17,
+      "pending": 0,
       "hitRatePct": 20.5
     },
     "watch": {
@@ -42,8 +42,8 @@
       "losses": 15,
       "settled": 26,
       "voids": 0,
-      "unverified": 0,
-      "pending": 3,
+      "unverified": 3,
+      "pending": 0,
       "hitRatePct": 42.3
     }
   },
@@ -53,13 +53,13 @@
       "categories": {
         "safe": {
           "total": 5,
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "settled": 2,
+          "settled": 3,
           "voids": 0,
-          "unverified": 0,
-          "pending": 3,
-          "hitRatePct": 50.0
+          "unverified": 2,
+          "pending": 0,
+          "hitRatePct": 66.7
         },
         "high": {
           "total": 9,
@@ -67,8 +67,8 @@
           "losses": 1,
           "settled": 1,
           "voids": 0,
-          "unverified": 0,
-          "pending": 8,
+          "unverified": 8,
+          "pending": 0,
           "hitRatePct": 0.0
         },
         "watch": {
@@ -77,8 +77,8 @@
           "losses": 1,
           "settled": 1,
           "voids": 0,
-          "unverified": 0,
-          "pending": 3,
+          "unverified": 3,
+          "pending": 0,
           "hitRatePct": 0.0
         }
       }
@@ -889,7 +889,7 @@
       "price": 3.34,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -904,7 +904,7 @@
       "price": 3.6,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -919,7 +919,7 @@
       "price": 3.6,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -934,7 +934,7 @@
       "price": 4.72,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -993,7 +993,7 @@
       "price": 4.5,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1008,7 +1008,7 @@
       "price": 4.5,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1023,7 +1023,7 @@
       "price": 3.2,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1038,7 +1038,7 @@
       "price": 2.91,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1053,7 +1053,7 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1068,7 +1068,7 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1083,7 +1083,7 @@
       "price": 3.25,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1098,7 +1098,7 @@
       "price": 1.46,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1135,7 +1135,7 @@
       "price": 1.49,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1150,12 +1150,14 @@
       "price": 1.56,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 3,
           "away": 3
-        }
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-09&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049650"
       }
     },
     {
@@ -4982,7 +4984,7 @@
       {
         "provider": "UEFA",
         "state": "checked",
-        "matchedFixtures": 3,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -4992,7 +4994,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 14
+    "matchedFixtures": 12
   },
   "publicationPolicy": {
     "version": 53,
