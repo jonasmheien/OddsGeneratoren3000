@@ -1,28 +1,28 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-08T04:26:43.214926+00:00",
+  "generatedAt": "2026-12-08T20:18:47.406862+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 200,
-    "wins": 63,
-    "losses": 94,
-    "settled": 157,
+    "wins": 64,
+    "losses": 95,
+    "settled": 159,
     "voids": 0,
     "unverified": 25,
-    "pending": 18,
-    "hitRatePct": 40.1
+    "pending": 16,
+    "hitRatePct": 40.3
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 71,
-      "wins": 35,
+      "wins": 36,
       "losses": 15,
-      "settled": 50,
+      "settled": 51,
       "voids": 0,
       "unverified": 16,
-      "pending": 5,
-      "hitRatePct": 70.0
+      "pending": 4,
+      "hitRatePct": 70.6
     },
     "high": {
       "label": "High Risk",
@@ -39,12 +39,12 @@
       "label": "Interessante objekter",
       "total": 29,
       "wins": 11,
-      "losses": 14,
-      "settled": 25,
+      "losses": 15,
+      "settled": 26,
       "voids": 0,
       "unverified": 0,
-      "pending": 4,
-      "hitRatePct": 44.0
+      "pending": 3,
+      "hitRatePct": 42.3
     }
   },
   "days": [
@@ -53,13 +53,13 @@
       "categories": {
         "safe": {
           "total": 5,
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
-          "settled": 0,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
-          "hitRatePct": null
+          "pending": 4,
+          "hitRatePct": 100.0
         },
         "high": {
           "total": 9,
@@ -74,12 +74,12 @@
         "watch": {
           "total": 4,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 4,
-          "hitRatePct": null
+          "pending": 3,
+          "hitRatePct": 0.0
         }
       }
     },
@@ -867,7 +867,12 @@
       "price": 3.34,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -882,7 +887,12 @@
       "price": 3.34,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -897,7 +907,12 @@
       "price": 3.6,
       "firstPublishedAt": "2026-12-08T04:26:43.117000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -927,7 +942,12 @@
       "price": 4.72,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -942,7 +962,14 @@
       "price": 4.33,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575413"
       }
     },
     {
@@ -957,7 +984,14 @@
       "price": 1.35,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 3,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575414"
       }
     },
     {
@@ -972,7 +1006,12 @@
       "price": 4.5,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -1002,7 +1041,12 @@
       "price": 3.2,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1017,7 +1061,12 @@
       "price": 2.91,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -1032,7 +1081,12 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1047,7 +1101,12 @@
       "price": 2.05,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1062,7 +1121,12 @@
       "price": 3.25,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -1077,7 +1141,12 @@
       "price": 1.46,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -1092,7 +1161,12 @@
       "price": 1.14,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 1
+        }
       }
     },
     {
@@ -1107,7 +1181,12 @@
       "price": 1.49,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1122,7 +1201,12 @@
       "price": 1.56,
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -4943,7 +5027,13 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 13,
+        "error": null
+      },
+      {
+        "provider": "UEFA",
+        "state": "checked",
+        "matchedFixtures": 3,
         "error": null
       },
       {
@@ -4951,21 +5041,9 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
       }
     ],
-    "matchedFixtures": 0
+    "matchedFixtures": 16
   },
   "publicationPolicy": {
     "version": 53,

@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -122,7 +127,12 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -159,7 +169,12 @@
       "publicationKey": "2026-12-08|bayern|slaviapraha",
       "selectionId": "v40:a03a48721be74fe290a2",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 1
+        }
       }
     },
     {
@@ -194,7 +209,12 @@
       "publicationKey": "2026-12-08|asroma|sportinglisbon",
       "selectionId": "v40:968ef7de7e06be96dd4b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -229,7 +249,12 @@
       "publicationKey": "2026-12-08|aekathens|galatasaray",
       "selectionId": "v40:191504945bd4841f7fbb",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -266,7 +291,12 @@
       "publicationKey": "2026-12-08|astonvilla|psg",
       "selectionId": "v40:e93107b68488833c007e",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -336,7 +366,12 @@
       "publicationKey": "2026-12-08|barca|mancity",
       "selectionId": "v40:d70c7139319afa7db01e",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -371,7 +406,12 @@
       "publicationKey": "2026-12-08|barcelona|mancity",
       "selectionId": "v40:09abdfb471678c3ea050",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -14655,7 +14695,12 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -14717,7 +14762,12 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -14747,7 +14797,12 @@
       "publicationKey": "2026-12-08|napoli|clubbrugge",
       "selectionId": "v40:4843a65095ab9edf3bf0",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -14777,7 +14832,14 @@
       "publicationKey": "2026-12-08|villarreal|sabahfk",
       "selectionId": "v40:e764280671675c7dca4e",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575413"
       }
     }
   ],
@@ -14975,6 +15037,6 @@
     ]
   },
   "editionDate": "2026-12-08",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-08T20:18:47.406862+00:00",
   "editionLocked": true
 }
