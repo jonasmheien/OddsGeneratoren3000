@@ -60,7 +60,14 @@
       "publicationKey": "2026-12-09|stuttgart|lille",
       "selectionId": "v40:55957d51da85025e682e",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575322"
       }
     },
     {
@@ -122,7 +129,14 @@
       "publicationKey": "2026-12-09|dortmund|inter",
       "selectionId": "v40:f981e2c1bf46ab460b51",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575286"
       }
     },
     {
@@ -184,7 +198,14 @@
       "publicationKey": "2026-12-09|borussiadortmund|internazionale",
       "selectionId": "v40:07ffdc72c48b029a3b18",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575286"
       }
     }
   ],
@@ -221,7 +242,14 @@
       "publicationKey": "2026-12-09|realbetis|como",
       "selectionId": "v40:be9c0e0bf4b590b154e8",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 0
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-10&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049655"
       }
     },
     {
@@ -256,7 +284,14 @@
       "publicationKey": "2026-12-09|southampton|burnley",
       "selectionId": "v40:b3ae10440e6e888c5500",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "561997"
       }
     },
     {
@@ -326,7 +361,14 @@
       "publicationKey": "2026-12-09|arsenal|realmadrid",
       "selectionId": "v40:e2296cf4ce211cc1c067",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 2,
+          "away": 4
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575280"
       }
     }
   ],
@@ -390,7 +432,14 @@
       "publicationKey": "2026-12-09|stuttgart|lille",
       "selectionId": "v40:55957d51da85025e682e",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575322"
       }
     },
     {
@@ -452,7 +501,14 @@
       "publicationKey": "2026-12-09|dortmund|inter",
       "selectionId": "v40:f981e2c1bf46ab460b51",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575286"
       }
     },
     {
@@ -514,7 +570,14 @@
       "publicationKey": "2026-12-09|borussiadortmund|internazionale",
       "selectionId": "v40:07ffdc72c48b029a3b18",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575286"
       }
     },
     {
@@ -549,7 +612,14 @@
       "publicationKey": "2026-12-09|realbetis|como1907",
       "selectionId": "v40:a2d1765f163e785ffcdc",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 0,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575422"
       }
     },
     {
@@ -584,7 +654,14 @@
       "publicationKey": "2026-12-09|lask|fenerbahce",
       "selectionId": "v40:b4feb3d2452d17eb3b55",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=1&seasonYear=2027&fromDate=2026-12-08&toDate=2026-12-10&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2049659"
       }
     }
   ],
@@ -9203,7 +9280,14 @@
       "publicationKey": "2026-12-09|slbratislava|shaktar",
       "selectionId": "v40:948d93fd16ab268d1e89",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575423"
       }
     },
     {
@@ -9233,7 +9317,14 @@
       "publicationKey": "2026-12-09|rclens|bodglimt",
       "selectionId": "v40:0dfe64394df8e4131d7f",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575315"
       }
     },
     {
@@ -9263,7 +9354,14 @@
       "publicationKey": "2026-12-09|liverpool|porto",
       "selectionId": "v40:c40ad100b2cf737b86ef",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-02&dateTo=2026-12-11",
+        "sourceMatchId": "575295"
       }
     }
   ],
@@ -9546,6 +9644,6 @@
     ]
   },
   "editionDate": "2026-12-09",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-09T23:22:32.588003+00:00",
   "editionLocked": true
 }
