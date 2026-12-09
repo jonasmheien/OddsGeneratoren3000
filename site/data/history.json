@@ -3,10 +3,28 @@
     "date": "2026-12-08",
     "picks": [
       {
+        "status": "won",
+        "matchId": "575420",
+        "market": "U35",
+        "price": 2.05
+      },
+      {
+        "status": "won",
+        "matchId": "odds:afc6d69dfe736e86d3cab235f91c2c27",
+        "market": "U35",
+        "price": 2.05
+      },
+      {
         "status": "lost",
         "matchId": "odds:87632464088d5ba058a6778feb2dc1a7",
         "market": "H",
         "price": 1.14
+      },
+      {
+        "status": "lost",
+        "matchId": "odds:c9c3058395e023c35505d79c505f7c23",
+        "market": "H",
+        "price": 1.48
       },
       {
         "status": "won",
@@ -16,9 +34,27 @@
       },
       {
         "status": "lost",
+        "matchId": "575416",
+        "market": "H",
+        "price": 3.6
+      },
+      {
+        "status": "lost",
+        "matchId": "575415",
+        "market": "B",
+        "price": 3.34
+      },
+      {
+        "status": "lost",
         "matchId": "odds:2f13c5da1a2d2a94e4ceb59feca66992",
         "market": "B",
         "price": 3.34
+      },
+      {
+        "status": "lost",
+        "matchId": "575418",
+        "market": "U25",
+        "price": 3.04
       },
       {
         "status": "lost",

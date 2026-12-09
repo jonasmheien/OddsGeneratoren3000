@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-08"
+      "lastHistoricalCheckDay": "2026-12-09"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -6692,8 +6692,16 @@
         "575420"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "561994",
@@ -6714,8 +6722,16 @@
         "561994"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "561994"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "odds:9aeb221243f84003c1857479e76c7c09",
@@ -6788,8 +6804,16 @@
         "odds:afc6d69dfe736e86d3cab235f91c2c27"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "odds:c9c3058395e023c35505d79c505f7c23",
@@ -6810,8 +6834,16 @@
         "odds:c9c3058395e023c35505d79c505f7c23"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575419"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "575413",
@@ -6892,8 +6924,16 @@
         "575418"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575418"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "561995",
@@ -6914,8 +6954,16 @@
         "561995"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "561995"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "561992",
@@ -6936,8 +6984,16 @@
         "561992"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "561992"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "odds:87632464088d5ba058a6778feb2dc1a7",
@@ -6988,8 +7044,16 @@
         "561996"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "561996"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "561990",
@@ -7010,8 +7074,16 @@
         "561990"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "561990"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "odds:2f13c5da1a2d2a94e4ceb59feca66992",
@@ -7062,8 +7134,16 @@
         "575416"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575416"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "575415",
@@ -7084,8 +7164,16 @@
         "575415"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575415"
+      },
+      "settledAt": "2026-12-09T01:07:18.515619+00:00"
     },
     {
       "matchId": "odds:c37eddcccf96c6e365db48d92361243e",

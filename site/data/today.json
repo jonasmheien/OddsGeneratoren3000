@@ -60,7 +60,14 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
       }
     },
     {
@@ -122,7 +129,14 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
       }
     }
   ],
@@ -201,7 +215,14 @@
       "publicationKey": "2026-12-08|asroma|sportinglisbon",
       "selectionId": "v40:968ef7de7e06be96dd4b",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575419"
       }
     },
     {
@@ -280,7 +301,14 @@
       "publicationKey": "2026-12-08|astonvilla|psg",
       "selectionId": "v40:e93107b68488833c007e",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575416"
       }
     },
     {
@@ -350,7 +378,14 @@
       "publicationKey": "2026-12-08|barca|mancity",
       "selectionId": "v40:d70c7139319afa7db01e",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575415"
       }
     },
     {
@@ -14676,7 +14711,14 @@
       "publicationKey": "2026-12-08|manunited|rbleipzig",
       "selectionId": "v40:86d7b06acc3dbd297918",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
       }
     },
     {
@@ -14738,7 +14780,14 @@
       "publicationKey": "2026-12-08|manchesterunited|rbleipzig",
       "selectionId": "v40:673f61ad85565489582b",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575420"
       }
     },
     {
@@ -14768,7 +14817,14 @@
       "publicationKey": "2026-12-08|napoli|clubbrugge",
       "selectionId": "v40:4843a65095ab9edf3bf0",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
+        "sourceMatchId": "575418"
       }
     },
     {
@@ -15003,6 +15059,6 @@
     ]
   },
   "editionDate": "2026-12-08",
-  "resultUpdatedAt": "2026-12-08T23:37:52.293581+00:00",
+  "resultUpdatedAt": "2026-12-09T01:07:18.515619+00:00",
   "editionLocked": true
 }
