@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-09T01:19:22.472695+00:00",
-  "expiresAt": "2026-12-10T01:19:22.472695+00:00",
+  "generatedAt": "2026-12-09T03:47:58.416012+00:00",
+  "expiresAt": "2026-12-10T03:47:58.416012+00:00",
   "picks": [
-    {
-      "predictionSources": [
-        "Vitibet"
-      ],
-      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1563322",
-      "fixtureKey": "2026-12-09|southampton|burnley",
-      "publicationKey": "2026-12-09|southampton|burnley",
-      "matchId": "561997",
-      "home": "Southampton",
-      "away": "Burnley",
-      "league": "Championship",
-      "kickoff": "2026-12-09T20:00:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.5301,
-      "modelOnly": true,
-      "analysedAt": "2026-12-09T01:19:22.472695+00:00"
-    },
     {
       "fixtureKey": "2026-12-09|psv|atleti",
       "publicationKey": "2026-12-09|psv|atleti",
@@ -28,11 +10,53 @@
       "away": "Atleti",
       "league": "UEFA Champions League",
       "kickoff": "2026-12-09T20:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5285,
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5809,
       "modelOnly": true,
-      "analysedAt": "2026-12-09T01:19:22.472695+00:00"
+      "analysedAt": "2026-12-09T03:47:58.416012+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-09|lincolncity|stoke",
+      "publicationKey": "2026-12-09|lincolncity|stoke",
+      "matchId": "561999",
+      "home": "Lincoln City",
+      "away": "Stoke",
+      "league": "Championship",
+      "kickoff": "2026-12-09T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5798,
+      "modelOnly": true,
+      "analysedAt": "2026-12-09T03:47:58.416012+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-09|derbycounty|bristolcity",
+      "publicationKey": "2026-12-09|derbycounty|bristolcity",
+      "matchId": "562000",
+      "home": "Derby County",
+      "away": "Bristol City",
+      "league": "Championship",
+      "kickoff": "2026-12-09T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5771,
+      "modelOnly": true,
+      "analysedAt": "2026-12-09T03:47:58.416012+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-09|prestonne|portsmouth",
+      "publicationKey": "2026-12-09|prestonne|portsmouth",
+      "matchId": "561998",
+      "home": "Preston NE",
+      "away": "Portsmouth",
+      "league": "Championship",
+      "kickoff": "2026-12-09T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.561,
+      "modelOnly": true,
+      "analysedAt": "2026-12-09T03:47:58.416012+00:00"
     },
     {
       "fixtureKey": "2026-12-09|rayovallecano|athletic",

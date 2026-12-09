@@ -1,28 +1,28 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-09T01:19:22.472695+00:00",
-  "checkedAt": "2026-12-09T01:20:45.424396+00:00",
-  "checkedHour": "2026-12-09T01:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-09T03:47:58.416012+00:00",
+  "checkedAt": "2026-12-09T03:48:29.899272+00:00",
+  "checkedHour": "2026-12-09T03:00:00+00:00",
   "targetDate": "2026-12-09",
-  "reason": "ready",
+  "reason": "quota_limited",
   "editionDate": "2026-12-09",
   "editionGeneratedAt": "2026-12-09T01:19:22.472695+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-09",
-    "reason": "ready",
+    "reason": "quota_limited",
     "coverage": {
-      "upcoming": 24,
-      "withOdds": 22,
-      "withModel": 18
+      "upcoming": 14,
+      "withOdds": 0,
+      "withModel": 13
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "ok",
+      "odds": "empty",
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 18,
-        "matched": 4,
+        "read": 17,
+        "matched": 3,
         "failedDates": []
       },
       "catalogAvailable": true,
@@ -31,13 +31,12 @@
     },
     "requestedLeagues": [
       "soccer_uefa_champs_league",
-      "soccer_efl_champ",
-      "soccer_spain_segunda_division"
+      "soccer_efl_champ"
     ],
     "oddsCreditsRemaining": 427,
     "budget": {
       "remaining": 427,
-      "checkedAt": "2026-12-09T01:19:22.472695+00:00",
+      "checkedAt": "2026-12-09T03:47:58.416012+00:00",
       "dailyCredits": {
         "core": 6,
         "requests": 4,
@@ -49,11 +48,13 @@
         "extra": 4
       },
       "cacheHits": 1,
-      "denied": [],
+      "denied": [
+        "core"
+      ],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-09T01:19:22.472695+00:00",
-    "runId": "48203769262"
+    "checkedAt": "2026-12-09T03:47:58.416012+00:00",
+    "runId": "48223557743"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -138,16 +139,10 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-09T01:20:38.995500+00:00",
+    "checkedAt": "2026-12-09T03:48:22.855021+00:00",
     "unresolved": 27,
     "pending": 12
   }
