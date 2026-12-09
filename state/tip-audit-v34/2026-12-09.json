@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-09",
+  "revisions": [
+    {
+      "id": "8f2aca35c27de6e72e66ce94",
+      "editionGeneratedAt": "2026-12-09T01:19:22.472695+00:00",
+      "recordedAt": "2026-12-09T01:20:38.902Z",
+      "summary": {
+        "total": 12,
+        "qualified": 0,
+        "high": 5,
+        "safe": 4,
+        "watch": 3,
+        "withBothFive": 10,
+        "withFormModel": 10,
+        "marketBased": 4,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 12
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "575322",
+            "home": "Stuttgart",
+            "away": "Lille",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.66,
+            "probability": 0.4227,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-09T01:18:45Z",
+            "bookmakerCount": 2,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDLDW",
+              "awayLastFive": "DLWLW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5591,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "575286",
+            "home": "Dortmund",
+            "away": "Inter",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.79,
+            "probability": 0.3699,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-09T01:18:45Z",
+            "bookmakerCount": 2,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLDWW",
+              "awayLastFive": "DWWDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4853,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:035ff956c73ea2a9700fef5aaa880268",
+            "home": "Borussia Dortmund",
+            "away": "Inter Milan",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.79,
+            "probability": 0.3699,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-09T01:18:45Z",
+            "bookmakerCount": 2,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLDWW",
+              "awayLastFive": "DWWDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4853,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "575422",
+            "home": "Real Betis",
+            "away": "Como 1907",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T17:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.55,
+            "probability": 0.4729,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-09T01:19:33Z",
+            "bookmakerCount": 7,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLWDW",
+              "awayLastFive": "LWWWL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4729,
+              "bookmakerImpliedProbability": 0.3734643734643735,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:1acb765b628f5ee04071df556d5fe842",
+            "home": "LASK",
+            "away": "Fenerbahce",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.8,
+            "probability": 0.4066,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-09T01:19:44Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWWWL",
+              "awayLastFive": "WDWLL",
+              "modelSample": [
+                14,
+                13
+              ],
+              "formModelProbability": 0.4066,
+              "bookmakerImpliedProbability": 0.33953040860348543,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:8742d72bd33f03a724809542a766f7d4",
+            "home": "Real Betis",
+            "away": "Como",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T17:45:00+00:00",
+            "market": "O15",
+            "label": "Over 1,5 mål",
+            "price": 1.15,
+            "probability": 0.8142,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-09T01:19:33Z",
+            "bookmakerCount": 4,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "561997",
+            "home": "Southampton",
+            "away": "Burnley",
+            "league": "Championship",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.53,
+            "probability": 0.6087,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-09T01:19:43Z",
+            "bookmakerCount": 8,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWDWL",
+              "awayLastFive": "DWLDL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5244,
+              "bookmakerImpliedProbability": 0.6086956521739131,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:4b57693f7dc96b6d9400cf9146d085e5",
+            "home": "CD Castellón",
+            "away": "SD Eibar",
+            "league": "La Liga 2",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.58,
+            "probability": 0.587,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-09T01:19:42Z",
+            "bookmakerCount": 20,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.5869944052095754,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "575280",
+            "home": "Arsenal",
+            "away": "Real Madrid",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.58,
+            "probability": 0.6,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-09T01:19:33Z",
+            "bookmakerCount": 5,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDDDD",
+              "awayLastFive": "DWLWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5095,
+              "bookmakerImpliedProbability": 0.6,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "575423",
+            "home": "Sl. Bratislava",
+            "away": "Shaktar",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T17:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.24,
+            "probability": 0.5732,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-09T01:19:42Z",
+            "bookmakerCount": 11,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLLLL",
+              "awayLastFive": "LLLWD",
+              "modelSample": [
+                5,
+                5
+              ],
+              "formModelProbability": 0.5732,
+              "bookmakerImpliedProbability": 0.42118863049095606,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "575315",
+            "home": "RC Lens",
+            "away": "Bodø/Glimt",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.86,
+            "probability": 0.4778,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-09T01:18:45Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLDL",
+              "awayLastFive": "WDLWL",
+              "modelSample": [
+                16,
+                5
+              ],
+              "formModelProbability": 0.4778,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "575295",
+            "home": "Liverpool",
+            "away": "Porto",
+            "league": "UEFA Champions League",
+            "kickoff": "2026-12-09T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.58,
+            "probability": 0.4725,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-09T01:18:45Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWDWW",
+              "awayLastFive": "DWWWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4725,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
