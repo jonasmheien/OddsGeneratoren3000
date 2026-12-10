@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-10T03:15:05.183210+00:00",
-  "checkedAt": "2026-12-10T03:16:09.845138+00:00",
-  "checkedHour": "2026-12-10T03:00:00+00:00",
+  "checkedAt": "2026-12-10T05:27:12.539211+00:00",
+  "checkedHour": "2026-12-10T05:00:00+00:00",
   "targetDate": "2026-12-10",
   "reason": "ready",
   "editionDate": "2026-12-10",
@@ -106,13 +106,13 @@
     "runId": "47575045637"
   },
   "results": {
-    "state": "degraded",
+    "state": "checked",
     "sources": [
       {
         "provider": "football-data.org",
-        "state": "unavailable",
+        "state": "checked",
         "matchedFixtures": 0,
-        "error": "HTTPError"
+        "error": null
       },
       {
         "provider": "UEFA",
@@ -146,7 +146,7 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-10T03:16:03.518249+00:00",
+    "checkedAt": "2026-12-10T05:27:03.191270+00:00",
     "unresolved": 28,
     "pending": 10
   }
