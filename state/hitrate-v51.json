@@ -5275,7 +5275,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-09"
+      "lastHistoricalCheckDay": "2026-12-10"
     },
     {
       "matchId": "555088",
@@ -5328,7 +5328,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-09"
+      "lastHistoricalCheckDay": "2026-12-10"
     },
     {
       "matchId": "561952",
@@ -7550,6 +7550,226 @@
         "sourceMatchId": "575322"
       },
       "settledAt": "2026-12-09T23:22:32.588003+00:00"
+    },
+    {
+      "matchId": "odds:2e5ea90c709ce99730ba75eede871274",
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.38,
+      "id": "008673fcaebb5e22461c9078",
+      "selectionKey": "2026-12-10|marseille|celtavigo|H",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:2e5ea90c709ce99730ba75eede871274"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:e0d66b08ece6e41c8f1ee2690db3947f",
+      "home": "FC Thun",
+      "away": "Gent",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.6,
+      "id": "15bc9ea069ab2f4f70d8d5b1",
+      "selectionKey": "2026-12-10|fcthun|gent|H",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:e0d66b08ece6e41c8f1ee2690db3947f"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:916533f9980236a56456f6d2c6fe7b83",
+      "home": "Hajduk Split",
+      "away": "FC Nordsjaelland",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.3,
+      "id": "3974c46ffacd160e17a9caf1",
+      "selectionKey": "2026-12-10|hajduksplit|fcnordsjaelland|H",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:916533f9980236a56456f6d2c6fe7b83"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:ff290d105ac20027e8c132d11dda88b3",
+      "home": "SC Freiburg",
+      "away": "Panathinaikos FC",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.35,
+      "id": "7fea4562b8ee3830e8d27b47",
+      "selectionKey": "2026-12-10|scfreiburg|panathinaikosfc|B",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:ff290d105ac20027e8c132d11dda88b3"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:3c293caf5f59afaaa0c7c75137297798",
+      "home": "FC Kairat",
+      "away": "Universitatea Craiova",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T15:30:00+00:00",
+      "market": "U35",
+      "label": "Under 3,5 mål",
+      "price": 1.26,
+      "id": "851050d61d11cf8a60e56f0d",
+      "selectionKey": "2026-12-10|fckairat|universitateacraiova|U35",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:3c293caf5f59afaaa0c7c75137297798"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:d62405187df08a62c8248b1e99618f92",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzeň",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.26,
+      "id": "8aeac96818c347ef7b1f8007",
+      "selectionKey": "2026-12-10|bournemouth|viktoriaplzen|H",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:d62405187df08a62c8248b1e99618f92"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:d7f2662c36686eba478012abd04ebb5d",
+      "home": "Lincoln Red Imps FC",
+      "away": "FC Midtjylland",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.29,
+      "id": "9243bff9c228e76d6ed144da",
+      "selectionKey": "2026-12-10|lincolnredimpsfc|fcmidtjylland|B",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:d7f2662c36686eba478012abd04ebb5d"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:41c7087b2fc732932a7f4fb1fbe9c949",
+      "home": "Lyon",
+      "away": "Union Saint-Gilloise",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.33,
+      "id": "b7fcce88795a60a588677ccf",
+      "selectionKey": "2026-12-10|lyon|unionsaintgilloise|H",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:41c7087b2fc732932a7f4fb1fbe9c949"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:0a39ca511dc2a00eddcfdbdef9235655",
+      "home": "Hapoel Be'er Sheva",
+      "away": "Juventus",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.26,
+      "id": "bcf94ce39e2c0cf52a176b9e",
+      "selectionKey": "2026-12-10|hapoelbeersheva|juventus|B",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:0a39ca511dc2a00eddcfdbdef9235655"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:e318db33dadbd04eb494dc55eb3b9765",
+      "home": "Getafe",
+      "away": "Inter Club d'Escaldes",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.18,
+      "id": "c9d1e1d250235b5e1d5e1b8a",
+      "selectionKey": "2026-12-10|getafe|interclubdescaldes|H",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
+      "publicationRevision": "d3539e6599d65cbe7d2b5622",
+      "sourceIds": [
+        "odds:e318db33dadbd04eb494dc55eb3b9765"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }
