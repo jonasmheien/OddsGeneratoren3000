@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-10T03:16:03.518249+00:00",
+  "generatedAt": "2026-12-10T05:44:42.736037+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 222,
+    "total": 227,
     "wins": 71,
     "losses": 113,
     "settled": 184,
     "voids": 0,
     "unverified": 28,
-    "pending": 10,
+    "pending": 15,
     "hitRatePct": 38.6
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 80,
+      "total": 83,
       "wins": 38,
       "losses": 20,
       "settled": 58,
       "voids": 0,
       "unverified": 17,
-      "pending": 5,
+      "pending": 8,
       "hitRatePct": 65.5
     },
     "high": {
       "label": "High Risk",
-      "total": 110,
+      "total": 112,
       "wins": 20,
       "losses": 74,
       "settled": 94,
       "voids": 0,
       "unverified": 11,
-      "pending": 5,
+      "pending": 7,
       "hitRatePct": 21.3
     },
     "watch": {
@@ -52,23 +52,23 @@
       "date": "2026-12-10",
       "categories": {
         "safe": {
-          "total": 5,
+          "total": 8,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 8,
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 7,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 7,
           "hitRatePct": null
         },
         "watch": {
@@ -925,6 +925,81 @@
     }
   ],
   "tips": [
+    {
+      "id": "1acc4250541e096c31c922f2",
+      "editionDate": "2026-12-10",
+      "category": "safe",
+      "home": "Trabzonspor",
+      "away": "FK Jablonec",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.41,
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "e31ad24b8bd7a217a663f830",
+      "editionDate": "2026-12-10",
+      "category": "high",
+      "home": "SK Brann",
+      "away": "SC Braga",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.2,
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "f2380e590e110264aaeb0779",
+      "editionDate": "2026-12-10",
+      "category": "safe",
+      "home": "Riga FC",
+      "away": "Atalanta BC",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.47,
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "e3479be15e5b43671263a7f3",
+      "editionDate": "2026-12-10",
+      "category": "high",
+      "home": "Mjällby AIF",
+      "away": "Pafos FC",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.48,
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "6aecd7cd1f986ac74d580314",
+      "editionDate": "2026-12-10",
+      "category": "safe",
+      "home": "Hearts",
+      "away": "FK Borac Banja Luka",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.45,
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "7fea4562b8ee3830e8d27b47",
       "editionDate": "2026-12-10",
@@ -5527,34 +5602,16 @@
     }
   ],
   "resultFeed": {
-    "state": "degraded",
+    "state": "checked",
     "sources": [
       {
         "provider": "football-data.org",
-        "state": "unavailable",
+        "state": "checked",
         "matchedFixtures": 0,
-        "error": "HTTPError"
+        "error": null
       },
       {
         "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null

@@ -7770,6 +7770,116 @@
       "result": {
         "status": "scheduled"
       }
+    },
+    {
+      "matchId": "odds:161d35ff6d6df7a6b38137769b10291a",
+      "home": "Trabzonspor",
+      "away": "FK Jablonec",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.41,
+      "id": "1acc4250541e096c31c922f2",
+      "selectionKey": "2026-12-10|trabzonspor|fkjablonec|H",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "publicationRevision": "f19fbf51d9158b5bd820f658",
+      "sourceIds": [
+        "odds:161d35ff6d6df7a6b38137769b10291a"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:01a9f8664d7b121d0754ff42b160d224",
+      "home": "Hearts",
+      "away": "FK Borac Banja Luka",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.45,
+      "id": "6aecd7cd1f986ac74d580314",
+      "selectionKey": "2026-12-10|hearts|fkboracbanjaluka|H",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "publicationRevision": "f19fbf51d9158b5bd820f658",
+      "sourceIds": [
+        "odds:01a9f8664d7b121d0754ff42b160d224"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:b7d81ec1a9b52d428c59941a59e294de",
+      "home": "SK Brann",
+      "away": "SC Braga",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.2,
+      "id": "e31ad24b8bd7a217a663f830",
+      "selectionKey": "2026-12-10|skbrann|scbraga|U25",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "publicationRevision": "f19fbf51d9158b5bd820f658",
+      "sourceIds": [
+        "odds:b7d81ec1a9b52d428c59941a59e294de"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:487f146cdc481d4c4c0c0673d4d419a1",
+      "home": "Mjällby AIF",
+      "away": "Pafos FC",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.48,
+      "id": "e3479be15e5b43671263a7f3",
+      "selectionKey": "2026-12-10|mjallbyaif|pafosfc|H",
+      "category": "high",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "publicationRevision": "f19fbf51d9158b5bd820f658",
+      "sourceIds": [
+        "odds:487f146cdc481d4c4c0c0673d4d419a1"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:23d7ab98be2847a627ca6657665ce228",
+      "home": "Riga FC",
+      "away": "Atalanta BC",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.47,
+      "id": "f2380e590e110264aaeb0779",
+      "selectionKey": "2026-12-10|rigafc|atalantabc|B",
+      "category": "safe",
+      "editionDate": "2026-12-10",
+      "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
+      "publicationRevision": "f19fbf51d9158b5bd820f658",
+      "sourceIds": [
+        "odds:23d7ab98be2847a627ca6657665ce228"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

@@ -14,13 +14,13 @@
       "label": "Borteseier",
       "marketType": "winner",
       "category": "high",
-      "price": 4.35,
+      "price": 4.37,
       "bookmakers": 15,
       "oddsSource": "The Odds API · bookmaker-median",
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "probability": 0.3924,
-      "modelEdge": 0.0654,
-      "score": 6.54,
+      "modelEdge": 0.0704,
+      "score": 7.04,
       "probabilitySource": "uncalibrated_sensitivity_v20",
       "evidenceLevel": "konservativt_scenario_ikke_validert",
       "formHome": "DDWWWLLWDWWW",
@@ -31,16 +31,16 @@
       ],
       "rationale": [
         "Statistisk scenario: 24.5 % etter usikkerhetsjustering",
-        "Beregnet verdi i scenarioet: +6.5 % (ikke historisk validert)",
-        "Nullpunkt i odds: 4.08 · pris: 4.35",
+        "Beregnet verdi i scenarioet: +7.0 % (ikke historisk validert)",
+        "Nullpunkt i odds: 4.08 · pris: 4.37",
         "Historiske resultater per lag: minst 8",
         "Pris fra 15 bookmaker(e); siste oppdatering kontrolleres"
       ],
       "externalSupport": 0,
       "conservativeProbability": 0.2449,
       "rawProbability": 0.3924,
-      "marketReferenceProbability": 0.2169,
-      "conservativeEdge": 0.0654,
+      "marketReferenceProbability": 0.217,
+      "conservativeEdge": 0.0704,
       "breakEvenOdds": 4.08,
       "scenarioPenalty": 0.0694,
       "valueEvidence": "foreløpig_estimat_ikke_validert",
@@ -74,11 +74,11 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 1.18,
+      "price": 1.19,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7969,
+      "probability": 0.7955,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
@@ -101,76 +101,6 @@
       }
     },
     {
-      "matchId": "odds:d62405187df08a62c8248b1e99618f92",
-      "home": "Bournemouth",
-      "away": "Viktoria Plzeň",
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "league": "UEFA Europa League",
-      "market": "H",
-      "marketType": "match_result",
-      "label": "Hjemmeseier",
-      "price": 1.26,
-      "bookmakers": 20,
-      "oddsUpdatedAt": "2026-12-10T03:15:09Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7559,
-      "category": "safe",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Markedsbasert kandidat: omtrent 76 % etter bookmaker-marginkorreksjon.",
-        "Pris fra 20 bookmakere. Ikke dokumentert spillverdi."
-      ],
-      "fixtureKey": "2026-12-10|bournemouth|viktoriaplzen",
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "home"
-      },
-      "publicationKey": "2026-12-10|bournemouth|viktoriaplzen",
-      "selectionId": "v40:779370dd5d9797f46c64",
-      "result": {
-        "status": "scheduled"
-      }
-    },
-    {
-      "matchId": "odds:0a39ca511dc2a00eddcfdbdef9235655",
-      "home": "Hapoel Be'er Sheva",
-      "away": "Juventus",
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "league": "UEFA Europa League",
-      "market": "B",
-      "marketType": "match_result",
-      "label": "Borteseier",
-      "price": 1.26,
-      "bookmakers": 20,
-      "oddsUpdatedAt": "2026-12-10T03:15:09Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7507,
-      "category": "safe",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Markedsbasert kandidat: omtrent 75 % etter bookmaker-marginkorreksjon.",
-        "Pris fra 20 bookmakere. Ikke dokumentert spillverdi."
-      ],
-      "fixtureKey": "2026-12-10|hapoelbeersheva|juventus",
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "away"
-      },
-      "publicationKey": "2026-12-10|hapoelbeersheva|juventus",
-      "selectionId": "v40:acbd06b65b34d0200f9e",
-      "result": {
-        "status": "scheduled"
-      }
-    },
-    {
       "matchId": "odds:d7f2662c36686eba478012abd04ebb5d",
       "home": "Lincoln Red Imps FC",
       "away": "FC Midtjylland",
@@ -179,11 +109,11 @@
       "market": "B",
       "marketType": "match_result",
       "label": "Borteseier",
-      "price": 1.29,
+      "price": 1.27,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.735,
+      "probability": 0.743,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
@@ -206,36 +136,106 @@
       }
     },
     {
-      "matchId": "odds:3c293caf5f59afaaa0c7c75137297798",
-      "home": "FC Kairat",
-      "away": "Universitatea Craiova",
-      "kickoff": "2026-12-10T15:30:00+00:00",
+      "matchId": "odds:161d35ff6d6df7a6b38137769b10291a",
+      "home": "Trabzonspor",
+      "away": "FK Jablonec",
+      "kickoff": "2026-12-10T17:45:00+00:00",
       "league": "UEFA Conference League",
-      "market": "U35",
-      "marketType": "total_goals",
-      "label": "Under 3,5 mål",
-      "price": 1.26,
-      "bookmakers": 3,
-      "oddsUpdatedAt": "2026-12-10T03:15:00Z",
+      "market": "H",
+      "marketType": "match_result",
+      "label": "Hjemmeseier",
+      "price": 1.41,
+      "bookmakers": 15,
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.751,
+      "probability": 0.6739,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Markedsbasert kandidat: omtrent 75 % etter bookmaker-marginkorreksjon.",
-        "Pris fra 3 bookmakere. Ikke dokumentert spillverdi."
+        "Markedsbasert kandidat: omtrent 67 % etter bookmaker-marginkorreksjon.",
+        "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
       ],
-      "fixtureKey": "2026-12-10|fckairat|universitateacraiova",
+      "fixtureKey": "2026-12-10|trabzonspor|fkjablonec",
       "marketIdentity": {
-        "family": "total_goals",
+        "family": "match_result",
         "period": "full_time",
-        "line": 3.5,
+        "line": null,
         "subject": null,
-        "outcome": "under"
+        "outcome": "home"
       },
-      "publicationKey": "2026-12-10|fckairat|universitateacraiova",
-      "selectionId": "v40:58c7dfc0ca8efb108f5c",
+      "publicationKey": "2026-12-10|trabzonspor|fkjablonec",
+      "selectionId": "v40:6c22293a746550c9b4fc",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:01a9f8664d7b121d0754ff42b160d224",
+      "home": "Hearts",
+      "away": "FK Borac Banja Luka",
+      "kickoff": "2026-12-10T20:00:00+00:00",
+      "league": "UEFA Conference League",
+      "market": "H",
+      "marketType": "match_result",
+      "label": "Hjemmeseier",
+      "price": 1.45,
+      "bookmakers": 15,
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.6529,
+      "category": "safe",
+      "qualificationTier": "market",
+      "_candidateType": "market",
+      "rationale": [
+        "Markedsbasert kandidat: omtrent 65 % etter bookmaker-marginkorreksjon.",
+        "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
+      ],
+      "fixtureKey": "2026-12-10|hearts|fkboracbanjaluka",
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "home"
+      },
+      "publicationKey": "2026-12-10|hearts|fkboracbanjaluka",
+      "selectionId": "v40:60b23964cd1c87ca8423",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:23d7ab98be2847a627ca6657665ce228",
+      "home": "Riga FC",
+      "away": "Atalanta BC",
+      "kickoff": "2026-12-10T17:45:00+00:00",
+      "league": "UEFA Conference League",
+      "market": "B",
+      "marketType": "match_result",
+      "label": "Borteseier",
+      "price": 1.47,
+      "bookmakers": 15,
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.6441,
+      "category": "safe",
+      "qualificationTier": "market",
+      "_candidateType": "market",
+      "rationale": [
+        "Markedsbasert kandidat: omtrent 64 % etter bookmaker-marginkorreksjon.",
+        "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
+      ],
+      "fixtureKey": "2026-12-10|rigafc|atalantabc",
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "away"
+      },
+      "publicationKey": "2026-12-10|rigafc|atalantabc",
+      "selectionId": "v40:c367b604d0e2743a6af3",
       "result": {
         "status": "scheduled"
       }
@@ -255,13 +255,13 @@
       "label": "Borteseier",
       "marketType": "winner",
       "category": "high",
-      "price": 4.35,
+      "price": 4.37,
       "bookmakers": 15,
       "oddsSource": "The Odds API · bookmaker-median",
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "probability": 0.3924,
-      "modelEdge": 0.0654,
-      "score": 6.54,
+      "modelEdge": 0.0704,
+      "score": 7.04,
       "probabilitySource": "uncalibrated_sensitivity_v20",
       "evidenceLevel": "konservativt_scenario_ikke_validert",
       "formHome": "DDWWWLLWDWWW",
@@ -272,16 +272,16 @@
       ],
       "rationale": [
         "Statistisk scenario: 24.5 % etter usikkerhetsjustering",
-        "Beregnet verdi i scenarioet: +6.5 % (ikke historisk validert)",
-        "Nullpunkt i odds: 4.08 · pris: 4.35",
+        "Beregnet verdi i scenarioet: +7.0 % (ikke historisk validert)",
+        "Nullpunkt i odds: 4.08 · pris: 4.37",
         "Historiske resultater per lag: minst 8",
         "Pris fra 15 bookmaker(e); siste oppdatering kontrolleres"
       ],
       "externalSupport": 0,
       "conservativeProbability": 0.2449,
       "rawProbability": 0.3924,
-      "marketReferenceProbability": 0.2169,
-      "conservativeEdge": 0.0654,
+      "marketReferenceProbability": 0.217,
+      "conservativeEdge": 0.0704,
       "breakEvenOdds": 4.08,
       "scenarioPenalty": 0.0694,
       "valueEvidence": "foreløpig_estimat_ikke_validert",
@@ -315,7 +315,7 @@
       "label": "Hjemmeseier",
       "price": 3.6,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
       "probability": 0.3136,
       "category": "high",
@@ -348,16 +348,16 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 2.3,
+      "price": 2.35,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.4114,
+      "probability": 0.4035,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 41 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 40 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
       "fixtureKey": "2026-12-10|hajduksplit|fcnordsjaelland",
@@ -375,27 +375,27 @@
       }
     },
     {
-      "matchId": "odds:41c7087b2fc732932a7f4fb1fbe9c949",
-      "home": "Lyon",
-      "away": "Union Saint-Gilloise",
+      "matchId": "odds:487f146cdc481d4c4c0c0673d4d419a1",
+      "home": "Mjällby AIF",
+      "away": "Pafos FC",
       "kickoff": "2026-12-10T20:00:00+00:00",
-      "league": "UEFA Europa League",
+      "league": "UEFA Conference League",
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 2.33,
-      "bookmakers": 20,
-      "oddsUpdatedAt": "2026-12-10T03:15:09Z",
+      "price": 2.48,
+      "bookmakers": 15,
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.4043,
+      "probability": 0.3828,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 40 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 38 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
-      "fixtureKey": "2026-12-10|lyon|unionsaintgilloise",
+      "fixtureKey": "2026-12-10|mjallbyaif|pafosfc",
       "marketIdentity": {
         "family": "match_result",
         "period": "full_time",
@@ -403,56 +403,56 @@
         "subject": null,
         "outcome": "home"
       },
-      "publicationKey": "2026-12-10|lyon|unionsaintgilloise",
-      "selectionId": "v40:f7e0fe36e091ea812621",
+      "publicationKey": "2026-12-10|mjallbyaif|pafosfc",
+      "selectionId": "v40:e9c24faea300dfa07ba3",
       "result": {
         "status": "scheduled"
       }
     },
     {
-      "matchId": "odds:2e5ea90c709ce99730ba75eede871274",
-      "home": "Marseille",
-      "away": "Celta Vigo",
+      "matchId": "odds:b7d81ec1a9b52d428c59941a59e294de",
+      "home": "SK Brann",
+      "away": "SC Braga",
       "kickoff": "2026-12-10T17:45:00+00:00",
-      "league": "UEFA Europa League",
-      "market": "H",
-      "marketType": "match_result",
-      "label": "Hjemmeseier",
-      "price": 2.38,
-      "bookmakers": 20,
-      "oddsUpdatedAt": "2026-12-10T03:15:09Z",
+      "league": "UEFA Conference League",
+      "market": "U25",
+      "marketType": "total_goals",
+      "label": "Under 2,5 mål",
+      "price": 2.2,
+      "bookmakers": 8,
+      "oddsUpdatedAt": "2026-12-10T05:43:37Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.4008,
+      "probability": 0.4256,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 40 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 43 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
-      "fixtureKey": "2026-12-10|marseille|celtavigo",
+      "fixtureKey": "2026-12-10|skbrann|scbraga",
       "marketIdentity": {
-        "family": "match_result",
+        "family": "total_goals",
         "period": "full_time",
-        "line": null,
+        "line": 2.5,
         "subject": null,
-        "outcome": "home"
+        "outcome": "under"
       },
-      "publicationKey": "2026-12-10|marseille|celtavigo",
-      "selectionId": "v40:bf8c006b2178974e96d8",
+      "publicationKey": "2026-12-10|skbrann|scbraga",
+      "selectionId": "v40:3ee00863777abd8057e1",
       "result": {
         "status": "scheduled"
       }
     }
   ],
   "coverage": {
-    "upcomingMatches": 36,
-    "matchedOdds": 36,
-    "withModel": 3,
-    "oddsWithVerifiedForm": 3,
+    "upcomingMatches": 18,
+    "matchedOdds": 18,
+    "withModel": 2,
+    "oddsWithVerifiedForm": 2,
     "nationalWithModel": 0,
-    "externalPredictions": 11,
-    "webPredictions": 11,
+    "externalPredictions": 7,
+    "webPredictions": 7,
     "manualPredictions": 0,
     "apiPredictions": 0,
     "safeFound": 5,
@@ -511,13 +511,13 @@
     "minimumConservativeScenarioEdge": 0.02,
     "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
   },
-  "generatedAt": "2026-12-10T03:15:05.183210+00:00",
+  "generatedAt": "2026-12-10T05:43:45.452267+00:00",
   "localDate": "2026-12-10",
   "dataStatus": {
     "fixtures": "ok",
     "odds": "ok",
     "teamFormRequests": 0,
-    "fixtureCount": 2583,
+    "fixtureCount": 2565,
     "sportmonks": {
       "state": "ok",
       "matches": 134,
@@ -542,8 +542,8 @@
       "failedSports": 0
     },
     "internationalSportsSelected": [],
-    "oddsCreditsRemaining": 421,
-    "oddsBudgetLimited": false,
+    "oddsCreditsRemaining": 419,
+    "oddsBudgetLimited": true,
     "requestedLeagues": [
       "soccer_uefa_europa_conference_league",
       "soccer_uefa_europa_league"
@@ -552,16 +552,17 @@
       "h2h",
       "totals"
     ],
-    "extraEventsLoaded": 1,
-    "successfulOddsRequests": 2,
+    "extraMarketsSkippedQuota": true,
+    "extraEventsLoaded": 0,
+    "successfulOddsRequests": 1,
     "failedOddsRequests": 0,
-    "oddsEventCount": 36,
+    "oddsEventCount": 18,
     "oddsBudget": {
-      "remaining": 421,
-      "checkedAt": "2026-12-10T03:15:05.183210+00:00",
+      "remaining": 419,
+      "checkedAt": "2026-12-10T05:43:45.452267+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
+        "core": 6,
+        "requests": 4,
         "extra": 2
       },
       "dailyLimits": {
@@ -569,16 +570,18 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
-      "denied": [],
+      "cacheHits": 1,
+      "denied": [
+        "core"
+      ],
       "uncertainCredits": 0
     },
     "oddsFixtureSource": "The Odds API (bookmaker listings)",
-    "oddsFirstFixtures": 36,
+    "oddsFirstFixtures": 18,
     "officialFormBridge": {
-      "historyFixturesAvailable": 1022,
-      "matchedOddsTeams": 16,
-      "oddsFixturesWithBothTeamsMatched": 2
+      "historyFixturesAvailable": 1019,
+      "matchedOddsTeams": 7,
+      "oddsFixturesWithBothTeamsMatched": 1
     },
     "additionalFormBridge": {
       "mode": "cached",
@@ -586,15 +589,15 @@
       "completedFixtures": 1375,
       "lastAttempt": "2026-12-07T00:20:06.287576+00:00",
       "errors": [],
-      "teamsLinked": 17,
-      "fixturesTouched": 15,
+      "teamsLinked": 10,
+      "fixturesTouched": 8,
       "historyMatches": 1375
     },
     "externalPredictionsStatus": "not_configured",
     "vitibet": {
       "state": "ok",
-      "read": 33,
-      "matched": 11,
+      "read": 34,
+      "matched": 7,
       "failedDates": []
     },
     "coverageByLeague": {
@@ -603,18 +606,12 @@
         "withOdds": 18,
         "withModel": 2,
         "eligible": 1
-      },
-      "ODDS-EL": {
-        "upcoming": 18,
-        "withOdds": 18,
-        "withModel": 1,
-        "eligible": 0
       }
     },
     "analysisReadiness": {
-      "upcoming": 36,
-      "matchedOdds": 36,
-      "withModel": 3,
+      "upcoming": 18,
+      "matchedOdds": 18,
+      "withModel": 2,
       "recommended": 1,
       "safe": 5,
       "highRisk": 5,
@@ -663,78 +660,36 @@
           "price": 3.1,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "nordicbet"
         },
         "B": {
           "price": 2.38,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betsson"
         },
         "U": {
           "price": 3.15,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betclic_fr"
         },
         "O25": {
-          "price": 2.08,
+          "price": 2.12,
           "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "leovegas_se"
-        },
-        "U25": {
-          "price": 1.72,
-          "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
-        },
-        "BTTS": {
-          "price": 1.78,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:14:59Z",
+          "books": 9,
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "onexbet"
         },
-        "BTTSN": {
-          "price": 1.96,
+        "U25": {
+          "price": 1.68,
           "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "matchbook"
-        },
-        "O15": {
-          "price": 1.35,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:15:00Z",
-          "sampleBook": "coolbet"
-        },
-        "O35": {
-          "price": 3.8,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:15:00Z",
-          "sampleBook": "coolbet"
-        },
-        "U15": {
-          "price": 3.13,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:15:00Z",
-          "sampleBook": "coolbet"
-        },
-        "U35": {
-          "price": 1.26,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:15:00Z",
-          "sampleBook": "pinnacle"
+          "books": 9,
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "betsson"
         }
       },
       "predictions": []
@@ -921,52 +876,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 1.5,
+          "price": 1.47,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "sport888"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "H": {
-          "price": 5.86,
+          "price": 6.35,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betonlineag"
         },
         "U": {
-          "price": 4.46,
+          "price": 4.58,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "pinnacle"
         },
         "O35": {
-          "price": 2.31,
+          "price": 2.29,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.62,
+          "price": 1.63,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "onexbet"
         },
         "O25": {
-          "price": 1.54,
+          "price": 1.52,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.46,
+          "price": 2.48,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -976,10 +931,10 @@
           "entry": "web",
           "market": "B",
           "probabilities": {
-            "B": 0.56
+            "B": 0.61
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636467",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1167,39 +1122,39 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.85,
+          "price": 1.92,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "williamhill"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betonlineag"
         },
         "B": {
-          "price": 3.96,
+          "price": 3.9,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "leovegas_se"
         },
         "U": {
-          "price": 3.78,
+          "price": 3.65,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "O25": {
-          "price": 1.68,
+          "price": 1.73,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "books": 8,
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "marathonbet"
         },
         "U25": {
-          "price": 2.12,
+          "price": 2.09,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "books": 8,
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "unibet_nl"
         }
       },
       "predictions": [
@@ -1211,7 +1166,7 @@
             "H": 0.56
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636407",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1254,36 +1209,36 @@
           "price": 6.25,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "coolbet"
         },
         "B": {
           "price": 1.49,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 4.55,
+          "price": 4.56,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betonlineag"
         },
         "O25": {
-          "price": 1.58,
+          "price": 1.61,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.32,
+          "price": 2.28,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "nordicbet"
         }
       },
       "predictions": [
@@ -1295,7 +1250,7 @@
             "B": 0.67
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636425",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1481,52 +1436,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 1.29,
+          "price": 1.27,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "pinnacle"
-        },
-        "H": {
-          "price": 9.7,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
-        },
-        "U": {
-          "price": 5.67,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "onexbet"
         },
+        "H": {
+          "price": 10.0,
+          "source": "The Odds API · bookmaker-median",
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "sport888"
+        },
+        "U": {
+          "price": 5.8,
+          "source": "The Odds API · bookmaker-median",
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "unibet_nl"
+        },
         "O35": {
-          "price": 2.06,
+          "price": 2.05,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-10T05:43:34Z",
+          "sampleBook": "leovegas_se"
         },
         "U35": {
           "price": 1.75,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "leovegas_se"
         },
         "O25": {
           "price": 1.4,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.85,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -1539,7 +1494,7 @@
             "B": 0.76
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636443",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1725,52 +1680,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 7.1,
+          "price": 6.8,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "marathonbet"
         },
         "H": {
-          "price": 1.4,
+          "price": 1.41,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "williamhill"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "nordicbet"
         },
         "U": {
-          "price": 5.0,
+          "price": 5.1,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "coolbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betclic_fr"
         },
         "O35": {
           "price": 2.25,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.63,
+          "price": 1.65,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "leovegas_se"
+          "lastUpdated": "2026-12-10T05:43:34Z",
+          "sampleBook": "onexbet"
         },
         "O25": {
           "price": 1.5,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.51,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -1783,7 +1738,7 @@
             "H": 0.58
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636477",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1825,39 +1780,39 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.18,
+          "price": 1.19,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "williamhill"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "onexbet"
         },
         "B": {
-          "price": 14.75,
+          "price": 14.73,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betonlineag"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
           "price": 6.75,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "coolbet"
         },
         "O25": {
           "price": 1.69,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.17,
+          "price": 2.12,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "nordicbet"
         }
       },
       "predictions": [
@@ -1869,7 +1824,7 @@
             "H": 0.85
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636417",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -1909,39 +1864,39 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 4.15,
+          "price": 4.1,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betonlineag"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betsson"
         },
         "B": {
-          "price": 1.83,
+          "price": 1.84,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "williamhill"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
           "price": 3.66,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "marathonbet"
         },
         "O25": {
-          "price": 1.7,
+          "price": 1.72,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "nordicbet"
         },
         "U25": {
-          "price": 2.09,
+          "price": 2.08,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "nordicbet"
         }
       },
       "predictions": []
@@ -2315,38 +2270,38 @@
       },
       "odds": {
         "B": {
-          "price": 4.35,
+          "price": 4.37,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "H": {
-          "price": 1.78,
+          "price": 1.8,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 3.73,
+          "price": 3.7,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betclic_fr"
         },
         "O25": {
           "price": 1.78,
           "source": "The Odds API · bookmaker-median",
           "books": 9,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "marathonbet"
         },
         "U25": {
           "price": 2.01,
           "source": "The Odds API · bookmaker-median",
           "books": 9,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betonlineag"
         }
       },
@@ -2359,7 +2314,7 @@
             "H": 0.58
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636409",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
+          "observedAt": "2026-12-10T05:43:45.452267+00:00"
         }
       ]
     },
@@ -2404,1385 +2359,36 @@
           "price": 1.8,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "marathonbet"
         },
         "H": {
           "price": 4.2,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "coolbet"
         },
         "U": {
           "price": 3.8,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "marathonbet"
         },
         "O25": {
           "price": 1.63,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.2,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:29b7977e60b22e9a6f53559a55d5c4e9",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "AZ Alkmaar",
-      "away": "SK Sturm Graz",
-      "homeAliases": [
-        "AZ Alkmaar"
-      ],
-      "awayAliases": [
-        "SK Sturm Graz"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.42,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "B": {
-          "price": 6.68,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "U": {
-          "price": 4.97,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "O25": {
-          "price": 1.48,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 2.63,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.18,
-          "source": "The Odds API · bookmaker-median",
-          "books": 8,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "leovegas_se"
-        },
-        "U35": {
-          "price": 1.69,
-          "source": "The Odds API · bookmaker-median",
-          "books": 8,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "onexbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:62756acb4634f1b47e135cca1ca7f96e",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Anderlecht",
-      "away": "TSG Hoffenheim",
-      "homeAliases": [
-        "Anderlecht"
-      ],
-      "awayAliases": [
-        "TSG Hoffenheim"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "WWDWLWWWDWLLW",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "fdc:B1:match:aab78e575a1b2d81f25a",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:B1:match:aab78e575a1b2d81f25a",
-          "competition": "B1",
-          "competitionCode": "FDC-B1",
-          "kickoffUtc": "2026-11-29T12:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": "fdc:B1:team:antwerp",
-            "name": "antwerp"
-          },
-          "awayTeam": {
-            "id": "fdc:B1:team:anderlecht",
-            "name": "anderlecht"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:B1:team:anderlecht",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "antwerp",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:B1:match:160ab49f084ce88890a5",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:B1:match:160ab49f084ce88890a5",
-          "competition": "B1",
-          "competitionCode": "FDC-B1",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:B1:team:anderlecht",
-            "name": "anderlecht"
-          },
-          "awayTeam": {
-            "id": "fdc:B1:team:oud heverlee leuven",
-            "name": "oud heverlee leuven"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:B1:team:anderlecht",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "oud heverlee leuven",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:B1:match:d29670304029517b0cc7",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:B1:match:d29670304029517b0cc7",
-          "competition": "B1",
-          "competitionCode": "FDC-B1",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:B1:team:club brugge",
-            "name": "club brugge"
-          },
-          "awayTeam": {
-            "id": "fdc:B1:team:anderlecht",
-            "name": "anderlecht"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:B1:team:anderlecht",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "club brugge",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:B1:match:2c2d5e84c8cf622d4a28",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:B1:match:2c2d5e84c8cf622d4a28",
-          "competition": "B1",
-          "competitionCode": "FDC-B1",
-          "kickoffUtc": "2026-10-31T12:00:00Z",
-          "localDate": "2026-10-31",
-          "homeTeam": {
-            "id": "fdc:B1:team:anderlecht",
-            "name": "anderlecht"
-          },
-          "awayTeam": {
-            "id": "fdc:B1:team:westerlo",
-            "name": "westerlo"
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:B1:team:anderlecht",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "westerlo",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:B1:match:d7f61c0837c7f44ddd79",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:B1:match:d7f61c0837c7f44ddd79",
-          "competition": "B1",
-          "competitionCode": "FDC-B1",
-          "kickoffUtc": "2026-10-25T12:00:00Z",
-          "localDate": "2026-10-25",
-          "homeTeam": {
-            "id": "fdc:B1:team:gent",
-            "name": "gent"
-          },
-          "awayTeam": {
-            "id": "fdc:B1:team:anderlecht",
-            "name": "anderlecht"
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:B1:team:anderlecht",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 4,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "gent",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 13,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 2.62,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "B": {
-          "price": 2.51,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betonlineag"
-        },
-        "U": {
-          "price": 3.68,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "O25": {
-          "price": 1.48,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 2.63,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.29,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "U35": {
-          "price": 1.64,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:2e5ea90c709ce99730ba75eede871274",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Marseille",
-      "away": "Celta Vigo",
-      "homeAliases": [
-        "Marseille"
-      ],
-      "awayAliases": [
-        "Celta Vigo"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": [
-            "team_match_uncertain"
-          ]
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 2.92,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "H": {
-          "price": 2.38,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "U": {
-          "price": 3.5,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "O25": {
-          "price": 1.81,
-          "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "U25": {
-          "price": 1.99,
-          "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:b6223a8630a2bb549b8b0b92db3a673d",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Omonoia FC",
-      "away": "Celtic",
-      "homeAliases": [
-        "Omonoia FC"
-      ],
-      "awayAliases": [
-        "Celtic"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "WLWWLDWWWLWWWWWW",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "fdc:SC0:match:55448b4d62024c8d5841",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:SC0:match:55448b4d62024c8d5841",
-          "competition": "SC0",
-          "competitionCode": "FDC-SC0",
-          "kickoffUtc": "2026-12-02T12:00:00Z",
-          "localDate": "2026-12-02",
-          "homeTeam": {
-            "id": "fdc:SC0:team:dundee",
-            "name": "dundee"
-          },
-          "awayTeam": {
-            "id": "fdc:SC0:team:celtic",
-            "name": "celtic"
-          },
-          "homeGoals": 1,
-          "awayGoals": 3,
-          "analyzedTeamId": "fdc:SC0:team:celtic",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "dundee",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:SC0:match:b7e6367af21245fafde4",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:SC0:match:b7e6367af21245fafde4",
-          "competition": "SC0",
-          "competitionCode": "FDC-SC0",
-          "kickoffUtc": "2026-11-29T12:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": "fdc:SC0:team:hearts",
-            "name": "hearts"
-          },
-          "awayTeam": {
-            "id": "fdc:SC0:team:celtic",
-            "name": "celtic"
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:SC0:team:celtic",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "hearts",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:SC0:match:14c7b52f4c0859e29fef",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:SC0:match:14c7b52f4c0859e29fef",
-          "competition": "SC0",
-          "competitionCode": "FDC-SC0",
-          "kickoffUtc": "2026-11-21T12:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": "fdc:SC0:team:celtic",
-            "name": "celtic"
-          },
-          "awayTeam": {
-            "id": "fdc:SC0:team:st mirren",
-            "name": "st mirren"
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:SC0:team:celtic",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "st mirren",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:SC0:match:b4334361b61812a6c3c3",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:SC0:match:b4334361b61812a6c3c3",
-          "competition": "SC0",
-          "competitionCode": "FDC-SC0",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:SC0:team:celtic",
-            "name": "celtic"
-          },
-          "awayTeam": {
-            "id": "fdc:SC0:team:kilmarnock",
-            "name": "kilmarnock"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:SC0:team:celtic",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "kilmarnock",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:SC0:match:067f0eab295647b386da",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:SC0:match:067f0eab295647b386da",
-          "competition": "SC0",
-          "competitionCode": "FDC-SC0",
-          "kickoffUtc": "2026-11-01T12:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": "fdc:SC0:team:falkirk",
-            "name": "falkirk"
-          },
-          "awayTeam": {
-            "id": "fdc:SC0:team:celtic",
-            "name": "celtic"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:SC0:team:celtic",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "falkirk",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 16,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 2.17,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betonlineag"
-        },
-        "H": {
-          "price": 3.1,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "U": {
-          "price": 3.68,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O25": {
-          "price": 1.57,
-          "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.33,
-          "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.38,
-          "source": "The Odds API · bookmaker-median",
-          "books": 5,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "leovegas_se"
-        },
-        "U35": {
-          "price": 1.57,
-          "source": "The Odds API · bookmaker-median",
-          "books": 5,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:7a3ee787c3b9e721e3198a75f1c73f6c",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Jagiellonia Białystok",
-      "away": "Crystal Palace",
-      "homeAliases": [
-        "Jagiellonia Białystok"
-      ],
-      "awayAliases": [
-        "Crystal Palace"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "DLLLLLLLWDLWLL",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "560679",
-          "source": "football-data.org",
-          "sourceMatchId": "560679",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-05T15:00:00Z",
-          "localDate": "2026-12-05",
-          "homeTeam": {
-            "id": 58,
-            "name": "Aston Villa FC"
-          },
-          "awayTeam": {
-            "id": 354,
-            "name": "Crystal Palace FC"
-          },
-          "homeGoals": 3,
-          "awayGoals": 3,
-          "analyzedTeamId": 354,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "Aston Villa FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560665",
-          "source": "football-data.org",
-          "sourceMatchId": "560665",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-02T19:30:00Z",
-          "localDate": "2026-12-02",
-          "homeTeam": {
-            "id": 61,
-            "name": "Chelsea FC"
-          },
-          "awayTeam": {
-            "id": 354,
-            "name": "Crystal Palace FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": 354,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Chelsea FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560661",
-          "source": "football-data.org",
-          "sourceMatchId": "560661",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-29T14:05:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 354,
-            "name": "Crystal Palace FC"
-          },
-          "awayTeam": {
-            "id": 322,
-            "name": "Hull City AFC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "analyzedTeamId": 354,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Hull City AFC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560650",
-          "source": "football-data.org",
-          "sourceMatchId": "560650",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-21T15:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 1076,
-            "name": "Coventry City FC"
-          },
-          "awayTeam": {
-            "id": 354,
-            "name": "Crystal Palace FC"
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "analyzedTeamId": 354,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Coventry City FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560635",
-          "source": "football-data.org",
-          "sourceMatchId": "560635",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-08T14:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 354,
-            "name": "Crystal Palace FC"
-          },
-          "awayTeam": {
-            "id": 64,
-            "name": "Liverpool FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 3,
-          "analyzedTeamId": 354,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Liverpool FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 1.68,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "H": {
-          "price": 4.61,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "U": {
-          "price": 4.2,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O25": {
-          "price": 1.55,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.38,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.35,
-          "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_se"
-        },
-        "U35": {
-          "price": 1.6,
-          "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:8db8757f07e81f9737b3023f4f23a6c7",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Rennes",
-      "away": "Dinamo Zagreb",
-      "homeAliases": [
-        "Rennes"
-      ],
-      "awayAliases": [
-        "Dinamo Zagreb"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 4.29,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "H": {
-          "price": 1.77,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betonlineag"
-        },
-        "U": {
-          "price": 3.96,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "onexbet"
-        },
-        "O25": {
-          "price": 1.66,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        },
-        "U25": {
-          "price": 2.23,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_se"
-        }
-      },
-      "predictions": [
-        {
-          "source": "Vitibet",
-          "entry": "web",
-          "market": "H",
-          "probabilities": {
-            "H": 0.58
-          },
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636323",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
-        }
-      ]
-    },
-    {
-      "id": "odds:edbdd61fe8779811320eb3fccbaa7c04",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "FC Ararat-Armenia",
-      "away": "NEC Nijmegen",
-      "homeAliases": [
-        "FC Ararat-Armenia"
-      ],
-      "awayAliases": [
-        "NEC Nijmegen"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 6.15,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "B": {
-          "price": 1.44,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "U": {
-          "price": 5.25,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "O25": {
-          "price": 1.42,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 2.87,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.0,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "codere_it"
-        },
-        "U35": {
-          "price": 1.79,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        }
-      },
-      "predictions": [
-        {
-          "source": "Vitibet",
-          "entry": "web",
-          "market": "B",
-          "probabilities": {
-            "B": 0.56
-          },
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636216",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
-        }
-      ]
-    },
-    {
-      "id": "odds:0a39ca511dc2a00eddcfdbdef9235655",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Hapoel Be'er Sheva",
-      "away": "Juventus",
-      "homeAliases": [
-        "Hapoel Be'er Sheva"
-      ],
-      "awayAliases": [
-        "Juventus"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "WLWDWLWLDWLDWW",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "558500",
-          "source": "football-data.org",
-          "sourceMatchId": "558500",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-12-06T17:00:00Z",
-          "localDate": "2026-12-06",
-          "homeTeam": {
-            "id": 109,
-            "name": "Juventus FC"
-          },
-          "awayTeam": {
-            "id": 115,
-            "name": "Udinese Calcio"
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "analyzedTeamId": 109,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Udinese Calcio",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558511",
-          "source": "football-data.org",
-          "sourceMatchId": "558511",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-29T19:45:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 7397,
-            "name": "Como 1907"
-          },
-          "awayTeam": {
-            "id": 109,
-            "name": "Juventus FC"
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "analyzedTeamId": 109,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Como 1907",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558521",
-          "source": "football-data.org",
-          "sourceMatchId": "558521",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-22T11:30:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": 109,
-            "name": "Juventus FC"
-          },
-          "awayTeam": {
-            "id": 454,
-            "name": "Venezia FC"
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "analyzedTeamId": 109,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Venezia FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558529",
-          "source": "football-data.org",
-          "sourceMatchId": "558529",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-08T19:45:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 99,
-            "name": "ACF Fiorentina"
-          },
-          "awayTeam": {
-            "id": 109,
-            "name": "Juventus FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 2,
-          "analyzedTeamId": 109,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "ACF Fiorentina",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558547",
-          "source": "football-data.org",
-          "sourceMatchId": "558547",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-01T19:45:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": 109,
-            "name": "Juventus FC"
-          },
-          "awayTeam": {
-            "id": 113,
-            "name": "SSC Napoli"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": 109,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "SSC Napoli",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 9.65,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "codere_it"
-        },
-        "B": {
-          "price": 1.26,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "U": {
-          "price": 6.25,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O25": {
-          "price": 1.44,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 2.77,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 2.04,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "codere_it"
-        },
-        "U35": {
-          "price": 1.77,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:d53edd76832cb10e01dc73412241d3f4",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "NK Celje",
-      "away": "Olympiakos Piraeus",
-      "homeAliases": [
-        "NK Celje"
-      ],
-      "awayAliases": [
-        "Olympiakos Piraeus"
-      ],
-      "kickoff": "2026-12-10T17:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "",
-      "formMatchesHome": [],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 5.97,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "B": {
-          "price": 1.53,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "williamhill"
-        },
-        "U": {
-          "price": 4.4,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "O25": {
-          "price": 1.65,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.22,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "onexbet"
         }
       },
       "predictions": []
@@ -3823,52 +2429,52 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 3.3,
+          "price": 3.25,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "B": {
-          "price": 2.12,
+          "price": 2.14,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betonlineag"
         },
         "U": {
-          "price": 3.59,
+          "price": 3.55,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betclic_fr"
         },
         "O25": {
           "price": 1.57,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "unibet_nl"
         },
         "U25": {
-          "price": 2.28,
+          "price": 2.36,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "betsson"
         },
         "O35": {
-          "price": 2.42,
+          "price": 2.35,
           "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
+          "books": 1,
+          "lastUpdated": "2026-12-10T05:42:52Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.58,
+          "price": 1.55,
           "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
+          "books": 1,
+          "lastUpdated": "2026-12-10T05:42:52Z",
           "sampleBook": "marathonbet"
         }
       },
@@ -4058,52 +2664,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 6.42,
+          "price": 6.34,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "H": {
           "price": 1.48,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betclic_fr"
         },
         "U": {
           "price": 4.55,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betsson"
         },
         "O25": {
           "price": 1.59,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:14:59Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "marathonbet"
         },
         "U25": {
           "price": 2.39,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-10T03:14:59Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "marathonbet"
         },
         "O35": {
           "price": 2.34,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "leovegas_se"
         },
         "U35": {
           "price": 1.56,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "leovegas_se"
         }
       },
@@ -4294,49 +2900,49 @@
           "price": 2.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "pinnacle"
         },
         "H": {
           "price": 3.45,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "nordicbet"
         },
         "U": {
           "price": 3.85,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betsson"
         },
         "O35": {
           "price": 2.26,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "leovegas_se"
         },
         "U35": {
           "price": 1.62,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "onexbet"
         },
         "O25": {
           "price": 1.5,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.51,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -4524,38 +3130,38 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 3.05,
+          "price": 3.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "marathonbet"
         },
         "H": {
-          "price": 2.3,
+          "price": 2.35,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "onexbet"
         },
         "U": {
-          "price": 3.4,
+          "price": 3.38,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betonlineag"
         },
         "O25": {
           "price": 1.76,
           "source": "The Odds API · bookmaker-median",
           "books": 9,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "marathonbet"
         },
         "U25": {
           "price": 2.02,
           "source": "The Odds API · bookmaker-median",
           "books": 9,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -4933,35 +3539,35 @@
           "price": 3.6,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "pinnacle"
         },
         "B": {
-          "price": 1.95,
+          "price": 1.97,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "sport888"
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 3.75,
+          "price": 3.73,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betclic_fr"
         },
         "O25": {
           "price": 1.69,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betonlineag"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.12,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "nordicbet"
         }
       },
@@ -5149,52 +3755,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 6.45,
+          "price": 6.5,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betonlineag"
-        },
-        "H": {
-          "price": 1.44,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "sport888"
-        },
-        "U": {
-          "price": 4.72,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
-        },
-        "O35": {
-          "price": 2.19,
-          "source": "The Odds API · bookmaker-median",
-          "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "marathonbet"
         },
-        "U35": {
-          "price": 1.66,
+        "H": {
+          "price": 1.45,
           "source": "The Odds API · bookmaker-median",
-          "books": 5,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "nordicbet"
+        },
+        "U": {
+          "price": 4.7,
+          "source": "The Odds API · bookmaker-median",
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "betclic_fr"
+        },
+        "O35": {
+          "price": 2.25,
+          "source": "The Odds API · bookmaker-median",
+          "books": 4,
+          "lastUpdated": "2026-12-10T05:43:34Z",
           "sampleBook": "leovegas_se"
         },
+        "U35": {
+          "price": 1.62,
+          "source": "The Odds API · bookmaker-median",
+          "books": 4,
+          "lastUpdated": "2026-12-10T05:43:34Z",
+          "sampleBook": "unibet_nl"
+        },
         "O25": {
-          "price": 1.5,
+          "price": 1.53,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.51,
+          "price": 2.42,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-10T03:14:23Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         }
       },
@@ -5236,52 +3842,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 4.53,
+          "price": 4.5,
           "source": "The Odds API · bookmaker-median",
-          "books": 14,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "unibet_nl"
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "coolbet"
         },
         "H": {
           "price": 1.75,
           "source": "The Odds API · bookmaker-median",
-          "books": 14,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 3.69,
+          "price": 3.65,
           "source": "The Odds API · bookmaker-median",
-          "books": 14,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "onexbet"
+          "books": 15,
+          "lastUpdated": "2026-12-10T05:43:44Z",
+          "sampleBook": "nordicbet"
         },
         "O25": {
-          "price": 1.76,
+          "price": 1.79,
           "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "betsson"
+          "books": 8,
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "onexbet"
         },
         "U25": {
-          "price": 2.02,
+          "price": 2.01,
           "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "books": 8,
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "betsson"
         },
         "O35": {
           "price": 2.77,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-10T03:14:54Z",
+          "lastUpdated": "2026-12-10T05:42:52Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
           "price": 1.41,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-10T03:14:54Z",
+          "lastUpdated": "2026-12-10T05:42:52Z",
           "sampleBook": "marathonbet"
         }
       },
@@ -5328,2291 +3934,36 @@
           "price": 2.48,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "onexbet"
         },
         "B": {
           "price": 2.88,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "sport888"
         },
         "U": {
           "price": 3.3,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:44Z",
           "sampleBook": "betsson"
         },
         "O25": {
-          "price": 1.88,
+          "price": 1.92,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-10T03:15:01Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-10T05:43:37Z",
+          "sampleBook": "betsson"
         },
         "U25": {
           "price": 1.9,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-10T03:15:01Z",
+          "lastUpdated": "2026-12-10T05:43:37Z",
           "sampleBook": "coolbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:53e8fe5cddc0274fa5b093aa1c31b239",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "AC Milan",
-      "away": "Sunderland",
-      "homeAliases": [
-        "AC Milan"
-      ],
-      "awayAliases": [
-        "Sunderland"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "WWWWWLWWDWDDWW",
-      "formAway": "WLLDWLDLLLLDWL",
-      "formMatchesHome": [
-        {
-          "matchId": "558505",
-          "source": "football-data.org",
-          "sourceMatchId": "558505",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-12-06T19:45:00Z",
-          "localDate": "2026-12-06",
-          "homeTeam": {
-            "id": 98,
-            "name": "AC Milan"
-          },
-          "awayTeam": {
-            "id": 112,
-            "name": "Parma Calcio 1913"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 98,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Parma Calcio 1913",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558510",
-          "source": "football-data.org",
-          "sourceMatchId": "558510",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-30T19:45:00Z",
-          "localDate": "2026-11-30",
-          "homeTeam": {
-            "id": 104,
-            "name": "Cagliari Calcio"
-          },
-          "awayTeam": {
-            "id": 98,
-            "name": "AC Milan"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": 98,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Cagliari Calcio",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558523",
-          "source": "football-data.org",
-          "sourceMatchId": "558523",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-22T17:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": 98,
-            "name": "AC Milan"
-          },
-          "awayTeam": {
-            "id": 470,
-            "name": "Frosinone Calcio"
-          },
-          "homeGoals": 5,
-          "awayGoals": 1,
-          "analyzedTeamId": 98,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 5,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Frosinone Calcio",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558536",
-          "source": "football-data.org",
-          "sourceMatchId": "558536",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-11-08T14:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 107,
-            "name": "Genoa CFC"
-          },
-          "awayTeam": {
-            "id": 98,
-            "name": "AC Milan"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": 98,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Genoa CFC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "558548",
-          "source": "football-data.org",
-          "sourceMatchId": "558548",
-          "competition": "Serie A",
-          "competitionCode": "SA",
-          "kickoffUtc": "2026-10-31T19:45:00Z",
-          "localDate": "2026-10-31",
-          "homeTeam": {
-            "id": 98,
-            "name": "AC Milan"
-          },
-          "awayTeam": {
-            "id": 108,
-            "name": "FC Internazionale Milano"
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "analyzedTeamId": 98,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "FC Internazionale Milano",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [
-        {
-          "matchId": "560675",
-          "source": "football-data.org",
-          "sourceMatchId": "560675",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-06T14:00:00Z",
-          "localDate": "2026-12-06",
-          "homeTeam": {
-            "id": 67,
-            "name": "Newcastle United FC"
-          },
-          "awayTeam": {
-            "id": 71,
-            "name": "Sunderland AFC"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": 71,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Newcastle United FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560663",
-          "source": "football-data.org",
-          "sourceMatchId": "560663",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-02T19:30:00Z",
-          "localDate": "2026-12-02",
-          "homeTeam": {
-            "id": 64,
-            "name": "Liverpool FC"
-          },
-          "awayTeam": {
-            "id": 71,
-            "name": "Sunderland AFC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": 71,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Liverpool FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560660",
-          "source": "football-data.org",
-          "sourceMatchId": "560660",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-29T14:05:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 71,
-            "name": "Sunderland AFC"
-          },
-          "awayTeam": {
-            "id": 73,
-            "name": "Tottenham Hotspur FC"
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "analyzedTeamId": 71,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Tottenham Hotspur FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560644",
-          "source": "football-data.org",
-          "sourceMatchId": "560644",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-21T15:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 58,
-            "name": "Aston Villa FC"
-          },
-          "awayTeam": {
-            "id": 71,
-            "name": "Sunderland AFC"
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "analyzedTeamId": 71,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "Aston Villa FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560636",
-          "source": "football-data.org",
-          "sourceMatchId": "560636",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-08T14:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 71,
-            "name": "Sunderland AFC"
-          },
-          "awayTeam": {
-            "id": 61,
-            "name": "Chelsea FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 71,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Chelsea FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": {
-        "probabilities": {
-          "H": 0.5686,
-          "U": 0.2402,
-          "B": 0.1912,
-          "O25": 0.4709,
-          "U25": 0.5291,
-          "O35": 0.2548,
-          "BTTS": 0.4729,
-          "O15": 0.7248,
-          "U15": 0.2752,
-          "U35": 0.7447,
-          "BTTSN": 0.5271,
-          "THO05": 0.8155,
-          "THU05": 0.1845,
-          "THO15": 0.5036,
-          "THU15": 0.4964,
-          "THO25": 0.2401,
-          "THU25": 0.7599,
-          "TAO05": 0.581,
-          "TAU05": 0.419,
-          "TAO15": 0.2166,
-          "TAU15": 0.7834,
-          "TAO25": 0.058,
-          "TAU25": 0.942,
-          "H1O05": 0.7593,
-          "H1O15": 0.4165,
-          "H1U15": 0.5835
-        },
-        "expectedGoals": [
-          1.69,
-          0.87
-        ],
-        "sample": [
-          14,
-          14
-        ],
-        "quality": "basic",
-        "effectiveSample": [
-          9.75,
-          9.92
-        ],
-        "modelMethod": "strength_adjusted_v21",
-        "historyWindowDays": 180
-      },
-      "odds": {
-        "H": {
-          "price": 1.78,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "coolbet"
-        },
-        "B": {
-          "price": 4.5,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "U": {
-          "price": 3.75,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "O25": {
-          "price": 1.93,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        },
-        "U25": {
-          "price": 1.88,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        }
-      },
-      "predictions": [
-        {
-          "source": "Vitibet",
-          "entry": "web",
-          "market": "H",
-          "probabilities": {
-            "H": 0.52
-          },
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636209",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
-        }
-      ]
-    },
-    {
-      "id": "odds:125a811d4892638eccd0ef01051664c9",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Bayer Leverkusen",
-      "away": "Besiktas JK",
-      "homeAliases": [
-        "Bayer Leverkusen"
-      ],
-      "awayAliases": [
-        "Besiktas JK"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "DWWDWLWLWWWLW",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "fdc:T1:match:7ad9aff2383453fec00a",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:T1:match:7ad9aff2383453fec00a",
-          "competition": "T1",
-          "competitionCode": "FDC-T1",
-          "kickoffUtc": "2026-11-30T12:00:00Z",
-          "localDate": "2026-11-30",
-          "homeTeam": {
-            "id": "fdc:T1:team:besiktas",
-            "name": "besiktas"
-          },
-          "awayTeam": {
-            "id": "fdc:T1:team:galatasaray",
-            "name": "galatasaray"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:T1:team:besiktas",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "galatasaray",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:T1:match:7350fa2012d87b234457",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:T1:match:7350fa2012d87b234457",
-          "competition": "T1",
-          "competitionCode": "FDC-T1",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:T1:team:konyaspor",
-            "name": "konyaspor"
-          },
-          "awayTeam": {
-            "id": "fdc:T1:team:besiktas",
-            "name": "besiktas"
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "analyzedTeamId": "fdc:T1:team:besiktas",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "konyaspor",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:T1:match:1d6334a200f93bf7bea2",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:T1:match:1d6334a200f93bf7bea2",
-          "competition": "T1",
-          "competitionCode": "FDC-T1",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:T1:team:besiktas",
-            "name": "besiktas"
-          },
-          "awayTeam": {
-            "id": "fdc:T1:team:genclerbirligi",
-            "name": "genclerbirligi"
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:T1:team:besiktas",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "genclerbirligi",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:T1:match:ba2bbca078494fe712b6",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:T1:match:ba2bbca078494fe712b6",
-          "competition": "T1",
-          "competitionCode": "FDC-T1",
-          "kickoffUtc": "2026-11-01T12:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": "fdc:T1:team:kasimpasa",
-            "name": "kasimpasa"
-          },
-          "awayTeam": {
-            "id": "fdc:T1:team:besiktas",
-            "name": "besiktas"
-          },
-          "homeGoals": 2,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:T1:team:besiktas",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Borte",
-          "opponent": "kasimpasa",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:T1:match:0f59ed2c0d07d8205279",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:T1:match:0f59ed2c0d07d8205279",
-          "competition": "T1",
-          "competitionCode": "FDC-T1",
-          "kickoffUtc": "2026-10-26T12:00:00Z",
-          "localDate": "2026-10-26",
-          "homeTeam": {
-            "id": "fdc:T1:team:besiktas",
-            "name": "besiktas"
-          },
-          "awayTeam": {
-            "id": "fdc:T1:team:buyuksehyr",
-            "name": "buyuksehyr"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:T1:team:besiktas",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "buyuksehyr",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": [
-            "team_match_uncertain"
-          ]
-        },
-        "away": {
-          "verified": 13,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.47,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "B": {
-          "price": 5.9,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "U": {
-          "price": 4.85,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "O35": {
-          "price": 1.98,
-          "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "coolbet"
-        },
-        "U35": {
-          "price": 1.84,
-          "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "O25": {
-          "price": 1.39,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.96,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:1d860010d70f018a5ea87b50f00d44de",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Benfica",
-      "away": "OFI Crete",
-      "homeAliases": [
-        "Benfica"
-      ],
-      "awayAliases": [
-        "OFI Crete"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "WLDWWLLDWWLW",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "fdc:G1:match:897c7553fd4b1dee2443",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:G1:match:897c7553fd4b1dee2443",
-          "competition": "G1",
-          "competitionCode": "FDC-G1",
-          "kickoffUtc": "2026-11-29T12:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": "fdc:G1:team:ofi crete",
-            "name": "ofi crete"
-          },
-          "awayTeam": {
-            "id": "fdc:G1:team:levadeiakos",
-            "name": "levadeiakos"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:G1:team:ofi crete",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "levadeiakos",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:G1:match:190be5f6e73bfca4c158",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:G1:match:190be5f6e73bfca4c158",
-          "competition": "G1",
-          "competitionCode": "FDC-G1",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:G1:team:panathinaikos",
-            "name": "panathinaikos"
-          },
-          "awayTeam": {
-            "id": "fdc:G1:team:ofi crete",
-            "name": "ofi crete"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:G1:team:ofi crete",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "panathinaikos",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:G1:match:d3d2b014a9d6e695b412",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:G1:match:d3d2b014a9d6e695b412",
-          "competition": "G1",
-          "competitionCode": "FDC-G1",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:G1:team:ofi crete",
-            "name": "ofi crete"
-          },
-          "awayTeam": {
-            "id": "fdc:G1:team:atromitos",
-            "name": "atromitos"
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:G1:team:ofi crete",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "atromitos",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:G1:match:50353c799f863106bd72",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:G1:match:50353c799f863106bd72",
-          "competition": "G1",
-          "competitionCode": "FDC-G1",
-          "kickoffUtc": "2026-11-01T12:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": "fdc:G1:team:panetolikos",
-            "name": "panetolikos"
-          },
-          "awayTeam": {
-            "id": "fdc:G1:team:ofi crete",
-            "name": "ofi crete"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:G1:team:ofi crete",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "panetolikos",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:G1:match:84434138fbecdf7ec5e6",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:G1:match:84434138fbecdf7ec5e6",
-          "competition": "G1",
-          "competitionCode": "FDC-G1",
-          "kickoffUtc": "2026-10-25T12:00:00Z",
-          "localDate": "2026-10-25",
-          "homeTeam": {
-            "id": "fdc:G1:team:ofi crete",
-            "name": "ofi crete"
-          },
-          "awayTeam": {
-            "id": "fdc:G1:team:paok",
-            "name": "paok"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:G1:team:ofi crete",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "paok",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 12,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.12,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "williamhill"
-        },
-        "B": {
-          "price": 16.5,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "U": {
-          "price": 9.55,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "O35": {
-          "price": 1.65,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_se"
-        },
-        "U35": {
-          "price": 2.25,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        },
-        "O25": {
-          "price": 1.25,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 3.97,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:d62405187df08a62c8248b1e99618f92",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Bournemouth",
-      "away": "Viktoria Plzeň",
-      "homeAliases": [
-        "Bournemouth"
-      ],
-      "awayAliases": [
-        "Viktoria Plzeň"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "LDWWWWWWLLDDDL",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "560678",
-          "source": "football-data.org",
-          "sourceMatchId": "560678",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-05T15:00:00Z",
-          "localDate": "2026-12-05",
-          "homeTeam": {
-            "id": 1044,
-            "name": "AFC Bournemouth"
-          },
-          "awayTeam": {
-            "id": 322,
-            "name": "Hull City AFC"
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "analyzedTeamId": 1044,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Hull City AFC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560671",
-          "source": "football-data.org",
-          "sourceMatchId": "560671",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-12-02T20:15:00Z",
-          "localDate": "2026-12-02",
-          "homeTeam": {
-            "id": 1044,
-            "name": "AFC Bournemouth"
-          },
-          "awayTeam": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC"
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "analyzedTeamId": 1044,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "Brighton & Hove Albion FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560657",
-          "source": "football-data.org",
-          "sourceMatchId": "560657",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-29T14:05:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 63,
-            "name": "Fulham FC"
-          },
-          "awayTeam": {
-            "id": 1044,
-            "name": "AFC Bournemouth"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": 1044,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Fulham FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560647",
-          "source": "football-data.org",
-          "sourceMatchId": "560647",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-21T15:00:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 1044,
-            "name": "AFC Bournemouth"
-          },
-          "awayTeam": {
-            "id": 351,
-            "name": "Nottingham Forest FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": 1044,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Nottingham Forest FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "560637",
-          "source": "football-data.org",
-          "sourceMatchId": "560637",
-          "competition": "Premier League",
-          "competitionCode": "PL",
-          "kickoffUtc": "2026-11-08T14:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 349,
-            "name": "Ipswich Town FC"
-          },
-          "awayTeam": {
-            "id": 1044,
-            "name": "AFC Bournemouth"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": 1044,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Ipswich Town FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.26,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "B": {
-          "price": 10.12,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "U": {
-          "price": 6.35,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "O35": {
-          "price": 1.96,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "coolbet"
-        },
-        "U35": {
-          "price": 1.85,
-          "source": "The Odds API · bookmaker-median",
-          "books": 10,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "O25": {
-          "price": 1.37,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 3.06,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:6c9201a6b009c1ef18018ccbaf9c8e58",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Lech Poznań",
-      "away": "Ferencváros TC",
-      "homeAliases": [
-        "Lech Poznań"
-      ],
-      "awayAliases": [
-        "Ferencváros TC"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "LWDWWWWWLWWWWWD",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "fdc:POL:match:ae0264bcbc0ff23eb06b",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:POL:match:ae0264bcbc0ff23eb06b",
-          "competition": "POL",
-          "competitionCode": "FDC-POL",
-          "kickoffUtc": "2026-11-29T12:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": "fdc:POL:team:lech poznan",
-            "name": "lech poznan"
-          },
-          "awayTeam": {
-            "id": "fdc:POL:team:pogon szczecin",
-            "name": "pogon szczecin"
-          },
-          "homeGoals": 0,
-          "awayGoals": 3,
-          "analyzedTeamId": "fdc:POL:team:lech poznan",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "pogon szczecin",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:POL:match:0fb390fc75de23e2ee52",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:POL:match:0fb390fc75de23e2ee52",
-          "competition": "POL",
-          "competitionCode": "FDC-POL",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:POL:team:gks katowice",
-            "name": "gks katowice"
-          },
-          "awayTeam": {
-            "id": "fdc:POL:team:lech poznan",
-            "name": "lech poznan"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:POL:team:lech poznan",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "gks katowice",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:POL:match:fd11bc236cd3252e027f",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:POL:match:fd11bc236cd3252e027f",
-          "competition": "POL",
-          "competitionCode": "FDC-POL",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:POL:team:lech poznan",
-            "name": "lech poznan"
-          },
-          "awayTeam": {
-            "id": "fdc:POL:team:zaglebie",
-            "name": "zaglebie"
-          },
-          "homeGoals": 2,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:POL:team:lech poznan",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "zaglebie",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:POL:match:fab425b2a68352b4c731",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:POL:match:fab425b2a68352b4c731",
-          "competition": "POL",
-          "competitionCode": "FDC-POL",
-          "kickoffUtc": "2026-10-31T12:00:00Z",
-          "localDate": "2026-10-31",
-          "homeTeam": {
-            "id": "fdc:POL:team:lech poznan",
-            "name": "lech poznan"
-          },
-          "awayTeam": {
-            "id": "fdc:POL:team:wisla",
-            "name": "wisla"
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:POL:team:lech poznan",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "wisla",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:POL:match:e79eec53f58c0104ce5e",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:POL:match:e79eec53f58c0104ce5e",
-          "competition": "POL",
-          "competitionCode": "FDC-POL",
-          "kickoffUtc": "2026-10-25T12:00:00Z",
-          "localDate": "2026-10-25",
-          "homeTeam": {
-            "id": "fdc:POL:team:legia warszawa",
-            "name": "legia warszawa"
-          },
-          "awayTeam": {
-            "id": "fdc:POL:team:lech poznan",
-            "name": "lech poznan"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:POL:team:lech poznan",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "legia warszawa",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 15,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 2.48,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "H": {
-          "price": 2.75,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "U": {
-          "price": 3.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O25": {
-          "price": 1.71,
-          "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 2.12,
-          "source": "The Odds API · bookmaker-median",
-          "books": 11,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:6e75fd0183488ce2a880e4f6d750f38a",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "PFC Levski Sofia",
-      "away": "Lillestrom",
-      "homeAliases": [
-        "PFC Levski Sofia"
-      ],
-      "awayAliases": [
-        "Lillestrom"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "WWWWWWDLWWLDLLLW",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "fdc:NOR:match:5613e718f45b785b45ac",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:NOR:match:5613e718f45b785b45ac",
-          "competition": "NOR",
-          "competitionCode": "FDC-NOR",
-          "kickoffUtc": "2026-11-30T12:00:00Z",
-          "localDate": "2026-11-30",
-          "homeTeam": {
-            "id": "fdc:NOR:team:lillestrom",
-            "name": "lillestrom"
-          },
-          "awayTeam": {
-            "id": "fdc:NOR:team:hamkam",
-            "name": "hamkam"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:NOR:team:lillestrom",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "hamkam",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:NOR:match:bb3445d48fd9681d0ce9",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:NOR:match:bb3445d48fd9681d0ce9",
-          "competition": "NOR",
-          "competitionCode": "FDC-NOR",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:NOR:team:sarpsborg 08",
-            "name": "sarpsborg 08"
-          },
-          "awayTeam": {
-            "id": "fdc:NOR:team:lillestrom",
-            "name": "lillestrom"
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:NOR:team:lillestrom",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "sarpsborg 08",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:NOR:match:d8ae6906a12db2c5063d",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:NOR:match:d8ae6906a12db2c5063d",
-          "competition": "NOR",
-          "competitionCode": "FDC-NOR",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:NOR:team:lillestrom",
-            "name": "lillestrom"
-          },
-          "awayTeam": {
-            "id": "fdc:NOR:team:aalesund",
-            "name": "aalesund"
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:NOR:team:lillestrom",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "aalesund",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:NOR:match:673d31e848e2c91095ff",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:NOR:match:673d31e848e2c91095ff",
-          "competition": "NOR",
-          "competitionCode": "FDC-NOR",
-          "kickoffUtc": "2026-11-01T12:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": "fdc:NOR:team:start",
-            "name": "start"
-          },
-          "awayTeam": {
-            "id": "fdc:NOR:team:lillestrom",
-            "name": "lillestrom"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:NOR:team:lillestrom",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "start",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:NOR:match:f3db4a11a16c984462be",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:NOR:match:f3db4a11a16c984462be",
-          "competition": "NOR",
-          "competitionCode": "FDC-NOR",
-          "kickoffUtc": "2026-10-25T12:00:00Z",
-          "localDate": "2026-10-25",
-          "homeTeam": {
-            "id": "fdc:NOR:team:lillestrom",
-            "name": "lillestrom"
-          },
-          "awayTeam": {
-            "id": "fdc:NOR:team:brann",
-            "name": "brann"
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "analyzedTeamId": "fdc:NOR:team:lillestrom",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "brann",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        },
-        "away": {
-          "verified": 16,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 4.7,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "H": {
-          "price": 1.73,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "coolbet"
-        },
-        "U": {
-          "price": 3.83,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "O25": {
-          "price": 1.85,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 1.97,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:41c7087b2fc732932a7f4fb1fbe9c949",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Lyon",
-      "away": "Union Saint-Gilloise",
-      "homeAliases": [
-        "Lyon"
-      ],
-      "awayAliases": [
-        "Union Saint-Gilloise"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "WLWLWLWLWDWDW",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "559603",
-          "source": "football-data.org",
-          "sourceMatchId": "559603",
-          "competition": "Ligue 1",
-          "competitionCode": "FL1",
-          "kickoffUtc": "2026-12-06T14:00:00Z",
-          "localDate": "2026-12-06",
-          "homeTeam": {
-            "id": 531,
-            "name": "ES Troyes AC"
-          },
-          "awayTeam": {
-            "id": 523,
-            "name": "Olympique Lyonnais"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": 523,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "ES Troyes AC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "559615",
-          "source": "football-data.org",
-          "sourceMatchId": "559615",
-          "competition": "Ligue 1",
-          "competitionCode": "FL1",
-          "kickoffUtc": "2026-11-29T19:45:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 523,
-            "name": "Olympique Lyonnais"
-          },
-          "awayTeam": {
-            "id": 548,
-            "name": "AS Monaco FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 3,
-          "analyzedTeamId": 523,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "AS Monaco FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "559624",
-          "source": "football-data.org",
-          "sourceMatchId": "559624",
-          "competition": "Ligue 1",
-          "competitionCode": "FL1",
-          "kickoffUtc": "2026-11-21T19:45:00Z",
-          "localDate": "2026-11-21",
-          "homeTeam": {
-            "id": 521,
-            "name": "Lille OSC"
-          },
-          "awayTeam": {
-            "id": 523,
-            "name": "Olympique Lyonnais"
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "analyzedTeamId": 523,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "Lille OSC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "559632",
-          "source": "football-data.org",
-          "sourceMatchId": "559632",
-          "competition": "Ligue 1",
-          "competitionCode": "FL1",
-          "kickoffUtc": "2026-11-08T16:15:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 512,
-            "name": "Stade Brestois 29"
-          },
-          "awayTeam": {
-            "id": 523,
-            "name": "Olympique Lyonnais"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": 523,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Stade Brestois 29",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "559640",
-          "source": "football-data.org",
-          "sourceMatchId": "559640",
-          "competition": "Ligue 1",
-          "competitionCode": "FL1",
-          "kickoffUtc": "2026-11-01T16:15:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": 523,
-            "name": "Olympique Lyonnais"
-          },
-          "awayTeam": {
-            "id": 532,
-            "name": "Angers SCO"
-          },
-          "homeGoals": 2,
-          "awayGoals": 0,
-          "analyzedTeamId": 523,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Angers SCO",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 13,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 2.33,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "coolbet"
-        },
-        "B": {
-          "price": 2.92,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betclic_fr"
-        },
-        "U": {
-          "price": 3.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O25": {
-          "price": 1.85,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "U25": {
-          "price": 1.97,
-          "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:e0e928315b7daa85f25d40219a120598",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Real Sociedad",
-      "away": "Torreense",
-      "homeAliases": [
-        "Real Sociedad"
-      ],
-      "awayAliases": [
-        "Torreense"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "LLLLWLWWWWLWDWLL",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "564776",
-          "source": "football-data.org",
-          "sourceMatchId": "564776",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "kickoffUtc": "2026-12-05T17:30:00Z",
-          "localDate": "2026-12-05",
-          "homeTeam": {
-            "id": 94,
-            "name": "Villarreal CF"
-          },
-          "awayTeam": {
-            "id": 92,
-            "name": "Real Sociedad de Fútbol"
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "analyzedTeamId": 92,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Villarreal CF",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "564855",
-          "source": "football-data.org",
-          "sourceMatchId": "564855",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "kickoffUtc": "2026-12-02T18:00:00Z",
-          "localDate": "2026-12-02",
-          "homeTeam": {
-            "id": 92,
-            "name": "Real Sociedad de Fútbol"
-          },
-          "awayTeam": {
-            "id": 86,
-            "name": "Real Madrid CF"
-          },
-          "homeGoals": 0,
-          "awayGoals": 4,
-          "analyzedTeamId": 92,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 4,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Real Madrid CF",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "564764",
-          "source": "football-data.org",
-          "sourceMatchId": "564764",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "kickoffUtc": "2026-11-29T20:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": 92,
-            "name": "Real Sociedad de Fútbol"
-          },
-          "awayTeam": {
-            "id": 559,
-            "name": "Sevilla FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "analyzedTeamId": 92,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 4,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "Sevilla FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "564750",
-          "source": "football-data.org",
-          "sourceMatchId": "564750",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "kickoffUtc": "2026-11-22T15:15:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": 5335,
-            "name": "Real Racing Club de Santander"
-          },
-          "awayTeam": {
-            "id": 92,
-            "name": "Real Sociedad de Fútbol"
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "analyzedTeamId": 92,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "Real Racing Club de Santander",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "564743",
-          "source": "football-data.org",
-          "sourceMatchId": "564743",
-          "competition": "Primera Division",
-          "competitionCode": "PD",
-          "kickoffUtc": "2026-11-08T15:15:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 92,
-            "name": "Real Sociedad de Fútbol"
-          },
-          "awayTeam": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 92,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 0,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Rayo Vallecano de Madrid",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 16,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.13,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "pinnacle"
-        },
-        "B": {
-          "price": 17.0,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "codere_it"
-        },
-        "U": {
-          "price": 9.0,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O35": {
-          "price": 1.76,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "marathonbet"
-        },
-        "U35": {
-          "price": 2.05,
-          "source": "The Odds API · bookmaker-median",
-          "books": 9,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "leovegas_se"
-        },
-        "O25": {
-          "price": 1.29,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 3.56,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        }
-      },
-      "predictions": [
-        {
-          "source": "Vitibet",
-          "entry": "web",
-          "market": "H",
-          "probabilities": {
-            "H": 0.74
-          },
-          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636322",
-          "observedAt": "2026-12-10T03:15:05.183210+00:00"
-        }
-      ]
-    },
-    {
-      "id": "odds:ab3c975c1f43f7ba6b479dc06b2d2394",
-      "league": "UEFA Europa League",
-      "leagueCode": "ODDS-EL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Salzburg",
-      "away": "Sparta Prague",
-      "homeAliases": [
-        "Salzburg"
-      ],
-      "awayAliases": [
-        "Sparta Prague"
-      ],
-      "kickoff": "2026-12-10T20:00:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "DLWWWWDWDWWWDW",
-      "formAway": "",
-      "formMatchesHome": [
-        {
-          "matchId": "fdc:AUT:match:1bba97c7bfafcb016894",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:AUT:match:1bba97c7bfafcb016894",
-          "competition": "AUT",
-          "competitionCode": "FDC-AUT",
-          "kickoffUtc": "2026-11-29T12:00:00Z",
-          "localDate": "2026-11-29",
-          "homeTeam": {
-            "id": "fdc:AUT:team:salzburg",
-            "name": "salzburg"
-          },
-          "awayTeam": {
-            "id": "fdc:AUT:team:lask",
-            "name": "lask"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:AUT:team:salzburg",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "lask",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:AUT:match:0b7fc9bb28d9867fd187",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:AUT:match:0b7fc9bb28d9867fd187",
-          "competition": "AUT",
-          "competitionCode": "FDC-AUT",
-          "kickoffUtc": "2026-11-22T12:00:00Z",
-          "localDate": "2026-11-22",
-          "homeTeam": {
-            "id": "fdc:AUT:team:austria vienna",
-            "name": "austria vienna"
-          },
-          "awayTeam": {
-            "id": "fdc:AUT:team:salzburg",
-            "name": "salzburg"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": "fdc:AUT:team:salzburg",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "austria vienna",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:AUT:match:55df29c524ba9adf4069",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:AUT:match:55df29c524ba9adf4069",
-          "competition": "AUT",
-          "competitionCode": "FDC-AUT",
-          "kickoffUtc": "2026-11-08T12:00:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": "fdc:AUT:team:sturm graz",
-            "name": "sturm graz"
-          },
-          "awayTeam": {
-            "id": "fdc:AUT:team:salzburg",
-            "name": "salzburg"
-          },
-          "homeGoals": 3,
-          "awayGoals": 4,
-          "analyzedTeamId": "fdc:AUT:team:salzburg",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 4,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "sturm graz",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:AUT:match:f201e15a3cb3e2e2c6c2",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:AUT:match:f201e15a3cb3e2e2c6c2",
-          "competition": "AUT",
-          "competitionCode": "FDC-AUT",
-          "kickoffUtc": "2026-11-01T12:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": "fdc:AUT:team:salzburg",
-            "name": "salzburg"
-          },
-          "awayTeam": {
-            "id": "fdc:AUT:team:a lustenau",
-            "name": "a lustenau"
-          },
-          "homeGoals": 5,
-          "awayGoals": 1,
-          "analyzedTeamId": "fdc:AUT:team:salzburg",
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 5,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "a lustenau",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "fdc:AUT:match:684526fb419caa9bdbc7",
-          "source": "football-data.co.uk",
-          "sourceMatchId": "fdc:AUT:match:684526fb419caa9bdbc7",
-          "competition": "AUT",
-          "competitionCode": "FDC-AUT",
-          "kickoffUtc": "2026-10-25T12:00:00Z",
-          "localDate": "2026-10-25",
-          "homeTeam": {
-            "id": "fdc:AUT:team:lask",
-            "name": "lask"
-          },
-          "awayTeam": {
-            "id": "fdc:AUT:team:salzburg",
-            "name": "salzburg"
-          },
-          "homeGoals": 1,
-          "awayGoals": 3,
-          "analyzedTeamId": "fdc:AUT:team:salzburg",
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 3,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Borte",
-          "opponent": "lask",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formMatchesAway": [],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        },
-        "away": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "H": {
-          "price": 1.98,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betsson"
-        },
-        "B": {
-          "price": 3.42,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "betonlineag"
-        },
-        "U": {
-          "price": 3.9,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "winamax_de"
-        },
-        "O35": {
-          "price": 2.28,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_se"
-        },
-        "U35": {
-          "price": 1.62,
-          "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-10T03:15:09Z",
-          "sampleBook": "unibet_nl"
-        },
-        "O25": {
-          "price": 1.52,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.49,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-10T03:14:59Z",
-          "sampleBook": "betsson"
         }
       },
       "predictions": []
@@ -7944,36 +4295,36 @@
       },
       "model": {
         "probabilities": {
-          "H": 0.4437,
+          "H": 0.4436,
           "U": 0.2793,
-          "B": 0.2769,
-          "O25": 0.4007,
-          "U25": 0.5993,
+          "B": 0.2771,
+          "O25": 0.4008,
+          "U25": 0.5992,
           "O35": 0.1982,
-          "BTTS": 0.4552,
-          "O15": 0.6645,
-          "U15": 0.3355,
-          "U35": 0.8034,
-          "BTTSN": 0.5448,
+          "BTTS": 0.4553,
+          "O15": 0.6668,
+          "U15": 0.3332,
+          "U35": 0.8014,
+          "BTTSN": 0.5447,
           "THO05": 0.7302,
           "THU05": 0.2698,
           "THO15": 0.3767,
           "THU15": 0.6233,
           "THO25": 0.1452,
           "THU25": 0.8548,
-          "TAO05": 0.6209,
-          "TAU05": 0.3791,
-          "TAO15": 0.2532,
-          "TAU15": 0.7468,
-          "TAO25": 0.0749,
-          "TAU25": 0.9251,
+          "TAO05": 0.6247,
+          "TAU05": 0.3753,
+          "TAO15": 0.2569,
+          "TAU15": 0.7431,
+          "TAO25": 0.0767,
+          "TAU25": 0.9233,
           "H1O05": 0.6764,
           "H1O15": 0.3113,
           "H1U15": 0.6887
         },
         "expectedGoals": [
           1.31,
-          0.97
+          0.98
         ],
         "sample": [
           12,
@@ -8317,36 +4668,36 @@
       },
       "model": {
         "probabilities": {
-          "H": 0.3651,
+          "H": 0.3635,
           "U": 0.2542,
-          "B": 0.3807,
-          "O25": 0.5238,
-          "U25": 0.4762,
-          "O35": 0.3018,
-          "BTTS": 0.5623,
-          "O15": 0.7638,
-          "U15": 0.2362,
-          "U35": 0.6986,
-          "BTTSN": 0.4377,
+          "B": 0.3823,
+          "O25": 0.5241,
+          "U25": 0.4759,
+          "O35": 0.302,
+          "BTTS": 0.5625,
+          "O15": 0.7655,
+          "U15": 0.2345,
+          "U35": 0.6964,
+          "BTTSN": 0.4375,
           "THO05": 0.7459,
           "THU05": 0.2541,
           "THO15": 0.3978,
           "THU15": 0.6022,
           "THO25": 0.1593,
           "THU25": 0.8407,
-          "TAO05": 0.7534,
-          "TAU05": 0.2466,
-          "TAO15": 0.4082,
-          "TAU15": 0.5918,
-          "TAO25": 0.1665,
-          "TAU25": 0.8335,
+          "TAO05": 0.7559,
+          "TAU05": 0.2441,
+          "TAO15": 0.4116,
+          "TAU15": 0.5884,
+          "TAO25": 0.1689,
+          "TAU25": 0.8311,
           "H1O05": 0.6863,
           "H1O15": 0.3226,
           "H1U15": 0.6774
         },
         "expectedGoals": [
           1.37,
-          1.4
+          1.41
         ],
         "sample": [
           13,
@@ -8690,17 +5041,17 @@
       },
       "model": {
         "probabilities": {
-          "H": 0.3301,
-          "U": 0.2396,
-          "B": 0.4303,
-          "O25": 0.5849,
-          "U25": 0.4151,
-          "O35": 0.361,
-          "BTTS": 0.6069,
+          "H": 0.3304,
+          "U": 0.2398,
+          "B": 0.4299,
+          "O25": 0.5844,
+          "U25": 0.4156,
+          "O35": 0.3604,
+          "BTTS": 0.6066,
           "O15": 0.8053,
           "U15": 0.1947,
           "U35": 0.6405,
-          "BTTSN": 0.3931,
+          "BTTSN": 0.3934,
           "THO05": 0.7534,
           "THU05": 0.2466,
           "THO15": 0.4082,
@@ -9063,23 +5414,23 @@
       },
       "model": {
         "probabilities": {
-          "H": 0.3721,
-          "U": 0.2534,
-          "B": 0.3745,
-          "O25": 0.528,
-          "U25": 0.472,
-          "O35": 0.3057,
-          "BTTS": 0.5656,
-          "O15": 0.7672,
-          "U15": 0.2328,
-          "U35": 0.6942,
-          "BTTSN": 0.4344,
-          "THO05": 0.7509,
-          "THU05": 0.2491,
-          "THO15": 0.4047,
-          "THU15": 0.5953,
-          "THO25": 0.1641,
-          "THU25": 0.8359,
+          "H": 0.3738,
+          "U": 0.253,
+          "B": 0.3733,
+          "O25": 0.5299,
+          "U25": 0.4701,
+          "O35": 0.3074,
+          "BTTS": 0.5671,
+          "O15": 0.7689,
+          "U15": 0.2311,
+          "U35": 0.6919,
+          "BTTSN": 0.4329,
+          "THO05": 0.7534,
+          "THU05": 0.2466,
+          "THO15": 0.4082,
+          "THU15": 0.5918,
+          "THO25": 0.1665,
+          "THU25": 0.8335,
           "TAO05": 0.7534,
           "TAU05": 0.2466,
           "TAO15": 0.4082,
@@ -9091,7 +5442,7 @@
           "H1U15": 0.6639
         },
         "expectedGoals": [
-          1.39,
+          1.4,
           1.4
         ],
         "sample": [
@@ -9436,17 +5787,17 @@
       },
       "model": {
         "probabilities": {
-          "H": 0.3705,
-          "U": 0.262,
-          "B": 0.3675,
-          "O25": 0.4896,
-          "U25": 0.5104,
-          "O35": 0.271,
-          "BTTS": 0.5356,
+          "H": 0.3696,
+          "U": 0.2623,
+          "B": 0.3681,
+          "O25": 0.4884,
+          "U25": 0.5116,
+          "O35": 0.27,
+          "BTTS": 0.5346,
           "O15": 0.7384,
           "U15": 0.2616,
           "U35": 0.7295,
-          "BTTSN": 0.4644,
+          "BTTSN": 0.4654,
           "THO05": 0.7329,
           "THU05": 0.2671,
           "THO15": 0.3802,
@@ -9860,66 +6211,43 @@
     "tips": [],
     "watchlist": [
       {
-        "matchId": "odds:53e8fe5cddc0274fa5b093aa1c31b239",
-        "home": "AC Milan",
-        "away": "Sunderland",
-        "league": "UEFA Europa League",
+        "matchId": "odds:487f146cdc481d4c4c0c0673d4d419a1",
+        "home": "Mjällby AIF",
+        "away": "Pafos FC",
+        "league": "UEFA Conference League",
         "kickoff": "2026-12-10T20:00:00+00:00",
         "market": "O25",
         "label": "Over 2,5 mål",
         "marketType": "goals",
-        "price": 1.93,
-        "bookmakers": 13,
-        "oddsUpdatedAt": "2026-12-10T03:15:09Z",
-        "probability": 0.4709,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 13 bookmakere",
-          "Eget, ikke-kalibrert modellanslag: 47 %"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 14
-      },
-      {
-        "matchId": "odds:53e8fe5cddc0274fa5b093aa1c31b239",
-        "home": "AC Milan",
-        "away": "Sunderland",
-        "league": "UEFA Europa League",
-        "kickoff": "2026-12-10T20:00:00+00:00",
-        "market": "U25",
-        "label": "Under 2,5 mål",
-        "marketType": "goals",
-        "price": 1.88,
-        "bookmakers": 13,
-        "oddsUpdatedAt": "2026-12-10T03:15:09Z",
-        "probability": 0.5291,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 13 bookmakere",
-          "Eget, ikke-kalibrert modellanslag: 53 %"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 14
-      },
-      {
-        "matchId": "odds:6e75fd0183488ce2a880e4f6d750f38a",
-        "home": "PFC Levski Sofia",
-        "away": "Lillestrom",
-        "league": "UEFA Europa League",
-        "kickoff": "2026-12-10T20:00:00+00:00",
-        "market": "O25",
-        "label": "Over 2,5 mål",
-        "marketType": "goals",
-        "price": 1.85,
-        "bookmakers": 13,
-        "oddsUpdatedAt": "2026-12-10T03:15:09Z",
+        "price": 1.92,
+        "bookmakers": 10,
+        "oddsUpdatedAt": "2026-12-10T05:43:37Z",
         "probability": null,
         "verified": false,
         "rationale": [
           "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 13 bookmakere"
+          "Pris fra 10 bookmakere"
+        ],
+        "source": "The Odds API",
+        "sampleSize": 0
+      },
+      {
+        "matchId": "odds:487f146cdc481d4c4c0c0673d4d419a1",
+        "home": "Mjällby AIF",
+        "away": "Pafos FC",
+        "league": "UEFA Conference League",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "market": "U25",
+        "label": "Under 2,5 mål",
+        "marketType": "goals",
+        "price": 1.9,
+        "bookmakers": 10,
+        "oddsUpdatedAt": "2026-12-10T05:43:37Z",
+        "probability": null,
+        "verified": false,
+        "rationale": [
+          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
+          "Pris fra 10 bookmakere"
         ],
         "source": "The Odds API",
         "sampleSize": 0
@@ -9930,17 +6258,17 @@
         "away": "Universitatea Craiova",
         "league": "UEFA Conference League",
         "kickoff": "2026-12-10T15:30:00+00:00",
-        "market": "BTTS",
-        "label": "Begge lag scorer",
-        "marketType": "btts",
-        "price": 1.78,
-        "bookmakers": 3,
-        "oddsUpdatedAt": "2026-12-10T03:14:59Z",
+        "market": "O25",
+        "label": "Over 2,5 mål",
+        "marketType": "goals",
+        "price": 2.12,
+        "bookmakers": 9,
+        "oddsUpdatedAt": "2026-12-10T05:43:37Z",
         "probability": null,
         "verified": false,
         "rationale": [
           "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 3 bookmakere"
+          "Pris fra 9 bookmakere"
         ],
         "source": "The Odds API",
         "sampleSize": 0
@@ -9950,10 +6278,10 @@
       "Hjørnespark": 0,
       "Kort": 0,
       "Målscorer": 0,
-      "Mål": 150,
+      "Mål": 70,
       "Lagmål": 0,
       "1. omgang": 0,
-      "Begge lag scorer": 2
+      "Begge lag scorer": 0
     },
     "marketFamilies": [
       {
@@ -9974,7 +6302,7 @@
       {
         "key": "goals",
         "label": "Mål",
-        "availableQuotes": 150
+        "availableQuotes": 70
       },
       {
         "key": "team_goals",
@@ -9989,7 +6317,7 @@
       {
         "key": "btts",
         "label": "Begge lag scorer",
-        "availableQuotes": 2
+        "availableQuotes": 0
       }
     ],
     "issues": [],
@@ -10105,7 +6433,7 @@
       "label": "Hjemmeseier",
       "price": 3.6,
       "probability": 0.3136,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:44Z",
       "bookmakers": 15,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -10121,7 +6449,7 @@
       "label": "Under 2,5 mål",
       "price": 2.01,
       "probability": 0.5545,
-      "oddsUpdatedAt": "2026-12-10T03:15:01Z",
+      "oddsUpdatedAt": "2026-12-10T05:43:37Z",
       "bookmakers": 9,
       "status": "observation",
       "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
@@ -10129,13 +6457,13 @@
   ],
   "modelVersion": "2.0-foundation",
   "qualityAudit": {
-    "screened": 224,
+    "screened": 106,
     "qualified": 1,
     "topLimit": 5,
     "observations": 2,
     "rejections": {
-      "manglende_kamphistorikk": 209,
-      "for_lav_konservativ_verdi": 14
+      "manglende_kamphistorikk": 96,
+      "for_lav_konservativ_verdi": 9
     },
     "calibrated": false,
     "method": "Eksplisitt sensitivitetsscenario, markedsforankring og usikkerhetstrekk; ikke validert som konfidensintervall",
@@ -10163,8 +6491,9 @@
       "watch": "For få konfliktfrie, kildebaserte kandidater."
     },
     "rejected": {
-      "same_fixture_or_correlated_outcome": 9,
-      "category_full": 51
+      "same_fixture_or_correlated_outcome": 7,
+      "category_full": 14,
+      "previously_published_selection": 5
     },
     "trace": [
       {
@@ -10195,20 +6524,6 @@
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-10|bournemouth|viktoriaplzen",
-        "selectionId": "v40:779370dd5d9797f46c64",
-        "market": "H",
-        "group": "safe",
-        "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-10|hapoelbeersheva|juventus",
-        "selectionId": "v40:acbd06b65b34d0200f9e",
-        "market": "B",
-        "group": "safe",
-        "reason": "selected"
-      },
-      {
         "fixture": "2026-12-10|lincolnredimpsfc|fcmidtjylland",
         "selectionId": "v40:f288c6b7c7b37d4729a7",
         "market": "B",
@@ -10216,17 +6531,37 @@
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-10|fckairat|universitateacraiova",
-        "selectionId": "v40:58c7dfc0ca8efb108f5c",
-        "market": "U35",
+        "fixture": "2026-12-10|trabzonspor|fkjablonec",
+        "selectionId": "v40:6c22293a746550c9b4fc",
+        "market": "H",
         "group": "safe",
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-10|fckairat|universitateacraiova",
-        "market": "O15",
+        "fixture": "2026-12-10|hearts|fkboracbanjaluka",
+        "selectionId": "v40:60b23964cd1c87ca8423",
+        "market": "H",
+        "group": "safe",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-10|rigafc|atalantabc",
+        "selectionId": "v40:c367b604d0e2743a6af3",
+        "market": "B",
+        "group": "safe",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-10|rigafc|atalantabc",
+        "market": "U35",
         "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "U35"
+        "selectedMarket": "B"
+      },
+      {
+        "fixture": "2026-12-10|hearts|fkboracbanjaluka",
+        "market": "U35",
+        "reason": "same_fixture_or_correlated_outcome",
+        "selectedMarket": "H"
       },
       {
         "fixture": "2026-12-10|hajduksplit|fcnordsjaelland",
@@ -10236,59 +6571,71 @@
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-10|lyon|unionsaintgilloise",
-        "selectionId": "v40:f7e0fe36e091ea812621",
-        "market": "H",
-        "group": "high",
-        "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-10|marseille|celtavigo",
-        "selectionId": "v40:bf8c006b2178974e96d8",
-        "market": "H",
-        "group": "high",
-        "reason": "selected"
-      },
-      {
         "fixture": "2026-12-10|fckairat|universitateacraiova",
         "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "U35"
       },
       {
-        "fixture": "2026-12-10|marseille|celtavigo",
+        "fixture": "2026-12-10|mjallbyaif|pafosfc",
+        "selectionId": "v40:e9c24faea300dfa07ba3",
+        "market": "H",
+        "group": "high",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-10|skbrann|scbraga",
+        "selectionId": "v40:3ee00863777abd8057e1",
+        "market": "U25",
+        "group": "high",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-10|mjallbyaif|pafosfc",
         "market": "B",
         "reason": "same_fixture_or_correlated_outcome",
         "selectedMarket": "H"
       },
       {
-        "fixture": "2026-12-10|lyon|unionsaintgilloise",
-        "market": "B",
+        "fixture": "2026-12-10|trabzonspor|fkjablonec",
+        "market": "O35",
         "reason": "same_fixture_or_correlated_outcome",
         "selectedMarket": "H"
       },
       {
         "fixture": "2026-12-10|hajduksplit|fcnordsjaelland",
         "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "H"
+      },
+      {
+        "fixture": "2026-12-10|rigafc|atalantabc",
+        "market": "O35",
+        "reason": "same_fixture_or_correlated_outcome",
+        "selectedMarket": "B"
       },
       {
         "fixture": "2026-12-10|fckairat|universitateacraiova",
         "market": "H",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "U35"
+      },
+      {
+        "fixture": "2026-12-10|skbrann|scbraga",
+        "market": "H",
+        "reason": "same_fixture_or_correlated_outcome",
+        "selectedMarket": "U25"
       },
       {
         "fixture": "2026-12-10|scfreiburg|panathinaikosfc",
         "market": "U25",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "B"
       },
       {
         "fixture": "2026-12-10|fcthun|gent",
         "market": "H",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "H"
       }
     ]
