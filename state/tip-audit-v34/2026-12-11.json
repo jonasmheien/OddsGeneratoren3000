@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-11",
+  "revisions": [
+    {
+      "id": "ea07ada20e3486d960cdd34c",
+      "editionGeneratedAt": "2026-12-11T05:56:52.170461+00:00",
+      "recordedAt": "2026-12-11T05:57:13.911Z",
+      "summary": {
+        "total": 2,
+        "qualified": 0,
+        "high": 2,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 2,
+        "withFormModel": 2,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 2
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "559602",
+            "home": "Auxerre",
+            "away": "Toulouse",
+            "league": "Ligue 1",
+            "kickoff": "2026-12-11T19:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 4,
+            "probability": 0.3635,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-11T05:57:09Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLDLL",
+              "awayLastFive": "LWDWL",
+              "modelSample": [
+                13,
+                13
+              ],
+              "formModelProbability": 0.3635,
+              "bookmakerImpliedProbability": 0.23566878980891726,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562006",
+            "home": "Bolton",
+            "away": "Wrexham",
+            "league": "Championship",
+            "kickoff": "2026-12-11T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.66,
+            "probability": 0.4052,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-11T05:57:09Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWLD",
+              "awayLastFive": "WDWDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4052,
+              "bookmakerImpliedProbability": 0.3479450425266163,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
+    }
+  ]
+}

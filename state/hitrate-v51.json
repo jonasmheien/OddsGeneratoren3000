@@ -7921,6 +7921,50 @@
       "result": {
         "status": "unverified"
       }
+    },
+    {
+      "matchId": "562006",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "league": "Championship",
+      "kickoff": "2026-12-11T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.66,
+      "id": "7b8261ae597707687790873b",
+      "selectionKey": "2026-12-11|bolton|wrexham|H",
+      "category": "high",
+      "editionDate": "2026-12-11",
+      "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
+      "publicationRevision": "ea07ada20e3486d960cdd34c",
+      "sourceIds": [
+        "562006"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "559602",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4,
+      "id": "f314d95cbc7e194540a7a2a4",
+      "selectionKey": "2026-12-11|auxerre|toulouse|H",
+      "category": "high",
+      "editionDate": "2026-12-11",
+      "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
+      "publicationRevision": "ea07ada20e3486d960cdd34c",
+      "sourceIds": [
+        "559602"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

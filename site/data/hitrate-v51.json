@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-11T01:27:00.568548+00:00",
+  "generatedAt": "2026-12-11T05:57:14.005180+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 227,
+    "total": 229,
     "wins": 72,
     "losses": 117,
     "settled": 189,
     "voids": 0,
     "unverified": 38,
-    "pending": 0,
+    "pending": 2,
     "hitRatePct": 38.1
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 112,
+      "total": 114,
       "wins": 20,
       "losses": 77,
       "settled": 97,
       "voids": 0,
       "unverified": 15,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 20.6
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-11",
+      "categories": {
+        "safe": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-10",
       "categories": {
@@ -925,6 +960,36 @@
     }
   ],
   "tips": [
+    {
+      "id": "7b8261ae597707687790873b",
+      "editionDate": "2026-12-11",
+      "category": "high",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "kickoff": "2026-12-11T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.66,
+      "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "f314d95cbc7e194540a7a2a4",
+      "editionDate": "2026-12-11",
+      "category": "high",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4,
+      "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "1acc4250541e096c31c922f2",
       "editionDate": "2026-12-10",
@@ -5648,35 +5713,17 @@
       {
         "provider": "UEFA",
         "state": "checked",
-        "matchedFixtures": 5,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
       {
         "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 5
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
