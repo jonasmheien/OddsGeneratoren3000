@@ -371,7 +371,14 @@
       "publicationKey": "2026-12-10|hajduksplit|fcnordsjaelland",
       "selectionId": "v40:7d32bc3a0fba26ec7b06",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 4
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050393"
       }
     },
     {
@@ -6641,6 +6648,6 @@
     ]
   },
   "editionDate": "2026-12-10",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-11T01:27:00.568548+00:00",
   "editionLocked": true
 }

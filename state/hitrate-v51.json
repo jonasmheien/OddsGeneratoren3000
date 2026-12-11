@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "565852",
@@ -1998,7 +1998,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2114,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2137,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "560639",
@@ -2191,7 +2191,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2276,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-10"
+      "lastHistoricalCheckDay": "2026-12-11"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -7570,8 +7570,16 @@
         "odds:2e5ea90c709ce99730ba75eede871274"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050153"
+      },
+      "settledAt": "2026-12-11T01:27:00.568548+00:00"
     },
     {
       "matchId": "odds:e0d66b08ece6e41c8f1ee2690db3947f",
@@ -7592,7 +7600,7 @@
         "odds:e0d66b08ece6e41c8f1ee2690db3947f"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7614,8 +7622,16 @@
         "odds:916533f9980236a56456f6d2c6fe7b83"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 4
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050393"
+      },
+      "settledAt": "2026-12-11T01:27:00.568548+00:00"
     },
     {
       "matchId": "odds:ff290d105ac20027e8c132d11dda88b3",
@@ -7636,7 +7652,7 @@
         "odds:ff290d105ac20027e8c132d11dda88b3"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7658,7 +7674,7 @@
         "odds:3c293caf5f59afaaa0c7c75137297798"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7680,8 +7696,16 @@
         "odds:d62405187df08a62c8248b1e99618f92"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 3
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050158"
+      },
+      "settledAt": "2026-12-11T01:27:00.568548+00:00"
     },
     {
       "matchId": "odds:d7f2662c36686eba478012abd04ebb5d",
@@ -7702,7 +7726,7 @@
         "odds:d7f2662c36686eba478012abd04ebb5d"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7724,8 +7748,16 @@
         "odds:41c7087b2fc732932a7f4fb1fbe9c949"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050150"
+      },
+      "settledAt": "2026-12-11T01:27:00.568548+00:00"
     },
     {
       "matchId": "odds:0a39ca511dc2a00eddcfdbdef9235655",
@@ -7746,8 +7778,16 @@
         "odds:0a39ca511dc2a00eddcfdbdef9235655"
       ],
       "result": {
-        "status": "scheduled"
-      }
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 5
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050162"
+      },
+      "settledAt": "2026-12-11T01:27:00.568548+00:00"
     },
     {
       "matchId": "odds:e318db33dadbd04eb494dc55eb3b9765",
@@ -7768,7 +7808,7 @@
         "odds:e318db33dadbd04eb494dc55eb3b9765"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7790,7 +7830,7 @@
         "odds:161d35ff6d6df7a6b38137769b10291a"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7812,7 +7852,7 @@
         "odds:01a9f8664d7b121d0754ff42b160d224"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7834,7 +7874,7 @@
         "odds:b7d81ec1a9b52d428c59941a59e294de"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7856,7 +7896,7 @@
         "odds:487f146cdc481d4c4c0c0673d4d419a1"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7878,7 +7918,7 @@
         "odds:23d7ab98be2847a627ca6657665ce228"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     }
   ]

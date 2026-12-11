@@ -1,39 +1,39 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-10T05:44:42.736037+00:00",
+  "generatedAt": "2026-12-11T01:27:00.568548+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 227,
-    "wins": 71,
-    "losses": 113,
-    "settled": 184,
+    "wins": 72,
+    "losses": 117,
+    "settled": 189,
     "voids": 0,
-    "unverified": 28,
-    "pending": 15,
-    "hitRatePct": 38.6
+    "unverified": 38,
+    "pending": 0,
+    "hitRatePct": 38.1
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 83,
-      "wins": 38,
-      "losses": 20,
-      "settled": 58,
+      "wins": 39,
+      "losses": 21,
+      "settled": 60,
       "voids": 0,
-      "unverified": 17,
-      "pending": 8,
-      "hitRatePct": 65.5
+      "unverified": 23,
+      "pending": 0,
+      "hitRatePct": 65.0
     },
     "high": {
       "label": "High Risk",
       "total": 112,
       "wins": 20,
-      "losses": 74,
-      "settled": 94,
+      "losses": 77,
+      "settled": 97,
       "voids": 0,
-      "unverified": 11,
-      "pending": 7,
-      "hitRatePct": 21.3
+      "unverified": 15,
+      "pending": 0,
+      "hitRatePct": 20.6
     },
     "watch": {
       "label": "Interessante objekter",
@@ -53,23 +53,23 @@
       "categories": {
         "safe": {
           "total": 8,
-          "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "wins": 1,
+          "losses": 1,
+          "settled": 2,
           "voids": 0,
-          "unverified": 0,
-          "pending": 8,
-          "hitRatePct": null
+          "unverified": 6,
+          "pending": 0,
+          "hitRatePct": 50.0
         },
         "high": {
           "total": 7,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 3,
+          "settled": 3,
           "voids": 0,
-          "unverified": 0,
-          "pending": 7,
-          "hitRatePct": null
+          "unverified": 4,
+          "pending": 0,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 0,
@@ -937,7 +937,7 @@
       "price": 1.41,
       "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -952,7 +952,7 @@
       "price": 2.2,
       "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -967,7 +967,7 @@
       "price": 1.47,
       "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -982,7 +982,7 @@
       "price": 2.48,
       "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -997,7 +997,7 @@
       "price": 1.45,
       "firstPublishedAt": "2026-12-10T05:44:42.638000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1012,7 +1012,7 @@
       "price": 4.35,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1027,7 +1027,14 @@
       "price": 2.38,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050153"
       }
     },
     {
@@ -1042,7 +1049,14 @@
       "price": 2.33,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050150"
       }
     },
     {
@@ -1057,7 +1071,7 @@
       "price": 1.29,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1072,7 +1086,14 @@
       "price": 1.26,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 5
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050162"
       }
     },
     {
@@ -1087,7 +1108,14 @@
       "price": 2.3,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 4
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050393"
       }
     },
     {
@@ -1102,7 +1130,7 @@
       "price": 1.18,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1117,7 +1145,7 @@
       "price": 3.6,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1132,7 +1160,7 @@
       "price": 1.26,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1147,7 +1175,14 @@
       "price": 1.26,
       "firstPublishedAt": "2026-12-10T03:16:03.406000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 3
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=14&seasonYear=2027&fromDate=2026-12-10&toDate=2026-12-11&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050158"
       }
     },
     {
@@ -5613,6 +5648,18 @@
       {
         "provider": "UEFA",
         "state": "checked",
+        "matchedFixtures": 5,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
@@ -5621,9 +5668,15 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
-    "matchedFixtures": 0
+    "matchedFixtures": 5
   },
   "publicationPolicy": {
     "version": 53,
