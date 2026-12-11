@@ -9,15 +9,10 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from final_selection_v40 import dt
-from result_sources_v51 import selection_key
+from final_selection_v40 import dt, fixture_club
+from result_sources_v51 import selection_key, fixture_identity
 
 MAIN_GROUPS = ('safe', 'high', 'watch')
-
-
-def fixture_identity(pick):
-    key = selection_key(pick)
-    return key.rsplit('|', 1)[0] if key else None
 
 
 def display_category(group, pick, groups=None):

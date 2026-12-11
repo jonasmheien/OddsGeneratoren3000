@@ -9,7 +9,7 @@ from copy import deepcopy
 from datetime import timedelta
 from urllib.parse import urlencode
 
-from final_selection_v40 import club, dt, OSLO
+from final_selection_v40 import club, dt, OSLO, fixture_club
 from form_bridge_v27 import canonical_name
 from national_form_v48 import team_identity
 from nations_league_fixtures import CALENDAR_URL, MATCH_LIMIT
@@ -85,6 +85,8 @@ def result_team_key(name, is_national=False):
 def fixture_identity(pick):
     kickoff = dt(pick.get('kickoff'))
     home, away = (team_key(pick.get(side), national(pick)) for side in ('home', 'away'))
+    if not national(pick):
+        home, away = fixture_club(home), fixture_club(away)
     if not kickoff or not home or not away or home == away:
         return None
     return f'{kickoff.astimezone(OSLO).date()}|{home}|{away}'

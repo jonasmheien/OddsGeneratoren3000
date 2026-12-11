@@ -73,7 +73,7 @@
       };
       const rows=raw.filter(valid).slice(0,5);
       const heading=`<div class="tf-form-side"><strong>${esc(team)}</strong><span>${esc(role)}</span></div>`;
-      const label='<div class="tf-form-scope">Siste 5 kamper, alle arenaer</div>';
+      const label='';
       if(rows.length){
         const content=rows.map(r=>{
           const dt=new Intl.DateTimeFormat('nb-NO',{timeZone:'Europe/Oslo',day:'2-digit',month:'2-digit',year:'numeric'}).format(new Date(r.kickoffUtc));
@@ -84,13 +84,13 @@
             `<div class="tf-form-match-result"><span>${esc(r.homeTeam.name)} <b>${r.homeGoals}–${r.awayGoals}</b> ${esc(r.awayTeam.name)}</span>`+
             `<span class="tf-form-badge tf-form-${outcome}" title="${outcome==='W'?'Seier':outcome==='D'?'Uavgjort':'Tap'}">${verdict[outcome]}</span></div></div>`;
         }).join('');
-        const caveat=rows.length<5?`<p class="tf-form-limited">${rows.length} verifiserbare kamper er tilgjengelige i denne utgaven.</p>`:'';
+        const caveat=rows.length<5?`<p class="tf-form-limited">Viser ${rows.length} bekreftede kamper.</p>`:'';
         return `<div class="tf-form-report">${heading}${label}<div class="tf-form-results">${content}</div>${caveat}</div>`;
       }
       // New-format records without complete metadata must never fall back to
       // unverified score badges. Only historical snapshots can show legacy WDL.
       if(Array.isArray(records)){
-        return `<div class="tf-form-report">${heading}${label}<p class="tf-form-limited">Ingen verifiserbare kampdetaljer tilgjengelig for dette laget i dagens datagrunnlag.</p></div>`;
+        return `<div class="tf-form-report">${heading}${label}<p class="tf-form-limited">Kampdata mangler.</p></div>`;
       }
       // Older published editions contain only W/D/L strings, no actual match
       // details. Label the legacy sequence honestly instead of inventing them.
@@ -98,9 +98,9 @@
       if(legacy.length){
         const badges=legacy.map(v=>`<span class="tf-form-badge tf-form-${v}" title="${v==='W'?'Seier':v==='D'?'Uavgjort':'Tap'}">${verdict[v]}</span>`).join('');
         return `<div class="tf-form-report">${heading}${label}<div class="tf-form-badges">${badges}</div>`+
-          '<p class="tf-form-limited">Eldre utgave: kampdetaljer kan ikke verifiseres. Kun registrert formrekkefølge.</p></div>';
+          '<p class="tf-form-limited">Eldre formhistorikk. Kampdetaljer mangler.</p></div>';
       }
-      return `<div class="tf-form-report">${heading}${label}<p class="tf-form-limited">Ingen registrert kampform med verifiserbare kampdetaljer.</p></div>`;
+      return `<div class="tf-form-report">${heading}${label}<p class="tf-form-limited">Kampdata mangler.</p></div>`;
     };
 
     // Do not misrepresent bookmaker-implied percentages as independent models.
@@ -154,11 +154,11 @@
       <summary><span class="tf-show">Vis analysen</span><span class="tf-hide">Skjul analysen</span></summary>
       <div class="tf-analysis-body tf-analysis-compact">
         <section class="tf-compact-block"><h3>${heading}</h3><p>${reason}</p></section>
-        <section class="tf-compact-block"><h3>Siste fem kamper <span class="tf-form-order">nyeste først · alle arenaer</span></h3>
+        <section class="tf-compact-block"><h3>Siste fem kamper <span class="tf-form-order">nyeste først</span></h3>
           ${recentForm(p.home,formHome,match?.formMatchesHome,'HJEMMELAG')}
           ${recentForm(p.away,formAway,match?.formMatchesAway,'BORTELAG')}
         </section>
-        <section class="tf-compact-block"><h3>Sannsynlighet for spillet</h3>
+        <section class="tf-compact-block"><h3>Anslått sannsynlighet</h3>
           <div class="tf-probability">${chanceText===null?'Ikke beregnet':esc(chanceText)}</div>
           ${chanceText===null?'':`<p class="tf-probability-source">${esc(method)}</p>`}
         </section>
@@ -169,8 +169,8 @@
     const validPrice=!p.modelOnly && Number.isFinite(Number(p.price))&&Number(p.price)>1;
     const day = p.modelOnly ? `${dateText(osloDate(new Date(p.kickoff)))} · ` : '';
     return `<article class="tf-card">
-      <div class="tf-meta">${esc(p.league||'Fotball')} <span>· ${esc(day + kickoff(p.kickoff))}</span></div>
-      <div class="tf-teams">${esc(p.home)} <span class="tf-versus">mot</span> ${esc(p.away)}</div>
+      <div class="tf-meta">${esc(p.league||'Fotball')} <span>${esc(day + kickoff(p.kickoff))}</span></div>
+      <div class="tf-teams"><span class="team-line"><span class="team-letter" aria-hidden="true">${esc(String(p.home||'').slice(0,2).toUpperCase())}</span>${esc(p.home)}</span><span class="team-line"><span class="team-letter" aria-hidden="true">${esc(String(p.away||'').slice(0,2).toUpperCase())}</span>${esc(p.away)}</span></div>
       <div class="tf-market"><span>${esc(p.label||'Marked under vurdering')}</span>${validPrice?`<strong>${esc(price(p.price))}</strong>`:''}</div>
       ${p.modelOnly
         ? `<p class="tf-probability-source">Modellanslag ${Math.round(p.probability * 100)} % · ${p.predictionSources?.includes('Vitibet')?'form og Vitibet':'uten odds'}</p>`

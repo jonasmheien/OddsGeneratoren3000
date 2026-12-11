@@ -18,7 +18,7 @@ const block=html=>html.split('<div class="tf-analysis-body tf-analysis-compact">
 let result=block(card({...common,_candidateType:'model',probability:.3717},true,edition));
 assert.ok(result.includes('<h3>Vurdering</h3>'));
 assert.ok(result.includes('Siste fem kamper'));
-assert.ok(result.includes('Sannsynlighet for spillet'));
+assert.ok(result.includes('Anslått sannsynlighet'));
 assert.ok(result.includes('37,2 %'));
 assert.ok(result.includes('Formmodell, ikke historisk kalibrert'));
 assert.equal((result.match(/class="tf-form-badge tf-form-/g)||[]).length,10,'exactly five real results per team');
@@ -34,6 +34,6 @@ assert.ok(noProvenance.includes('Anslått fra bookmakerodds uten margin'));
 const missing=block(card({...common,home:'<script>x</script>',away:'Viking'},false,{editionDate:'2026-11-05',matches:[]}));
 assert.ok(missing.includes('&lt;script&gt;x&lt;/script&gt;'));
 assert.ok(!missing.includes('<script>x</script>'));
-assert.ok(missing.includes('Ingen registrert kampform'));
+assert.ok(missing.includes('Kampdata mangler.'));
 assert.ok(missing.includes('Ikke beregnet'));
 console.log('PASS: compact analysis, newest 5, sources, missing data and escaping');

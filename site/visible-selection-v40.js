@@ -17,6 +17,8 @@
   // Defensive fail-closed projection; backend remains the only tip selector.
   // Covers known fixture-provider aliases in already published preview data.
   const knownAliases={
+    veneziafc:'venezia',ussassuolocalcio:'sassuolo',acffiorentina:'fiorentina',
+    sonderjyskefodbold:'sonderjyske',obodensebk:'odensebk',manchesterunited:'manunited',
     hsv:'hamburgersv',hamburgsv:'hamburgersv',mgladbach:'monchengladbach',
     borussiamgladbach:'monchengladbach',borussiamonchengladbach:'monchengladbach',
     boltonwanderers:'bolton',silkeborgif:'silkeborg',fczwolle:'zwolle',peczwolle:'zwolle',

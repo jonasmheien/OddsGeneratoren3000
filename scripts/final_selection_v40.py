@@ -59,10 +59,22 @@ def club(name, *, national_aliases=True):
     s = ALIASES.get(s, s)
     return NATIONAL_ALIASES.get(s, s) if national_aliases else s
 
+FIXTURE_ALIASES = {
+    'veneziafc':'venezia', 'usassuolocalcio':'sassuolo', 'ussassuolocalcio':'sassuolo',
+    'acffiorentina':'fiorentina', 'sonderjyskefodbold':'sonderjyske',
+    'obOdenseBK'.lower():'odensebk', 'manchesterunited':'manunited',
+}
+
+
+def fixture_club(name, *, national_aliases=True):
+    key = club(name, national_aliases=national_aliases)
+    return FIXTURE_ALIASES.get(key, key)
+
+
 def fixture_key(p, *, national_aliases=True):
     kickoff = dt(p.get('kickoff'))
-    home = club(p.get('home'), national_aliases=national_aliases)
-    away = club(p.get('away'), national_aliases=national_aliases)
+    home = fixture_club(p.get('home'), national_aliases=national_aliases)
+    away = fixture_club(p.get('away'), national_aliases=national_aliases)
     if not kickoff or not home or not away:
         return None
     # The local day + ordered team identities bridge independent provider IDs.

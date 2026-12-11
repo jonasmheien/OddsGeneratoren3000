@@ -1,50 +1,50 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-11T05:57:14.005180+00:00",
+  "generatedAt": "2026-12-11T13:32:29.454622+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 229,
-    "wins": 72,
-    "losses": 117,
-    "settled": 189,
+    "total": 223,
+    "wins": 69,
+    "losses": 116,
+    "settled": 185,
     "voids": 0,
-    "unverified": 38,
+    "unverified": 36,
     "pending": 2,
-    "hitRatePct": 38.1
+    "hitRatePct": 37.3
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 83,
-      "wins": 39,
+      "total": 81,
+      "wins": 38,
       "losses": 21,
-      "settled": 60,
+      "settled": 59,
       "voids": 0,
-      "unverified": 23,
+      "unverified": 22,
       "pending": 0,
-      "hitRatePct": 65.0
+      "hitRatePct": 64.4
     },
     "high": {
       "label": "High Risk",
-      "total": 114,
+      "total": 112,
       "wins": 20,
-      "losses": 77,
-      "settled": 97,
+      "losses": 76,
+      "settled": 96,
       "voids": 0,
-      "unverified": 15,
+      "unverified": 14,
       "pending": 2,
-      "hitRatePct": 20.6
+      "hitRatePct": 20.8
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 32,
-      "wins": 13,
+      "total": 30,
+      "wins": 11,
       "losses": 19,
-      "settled": 32,
+      "settled": 30,
       "voids": 0,
       "unverified": 0,
       "pending": 0,
-      "hitRatePct": 40.6
+      "hitRatePct": 36.7
     }
   },
   "days": [
@@ -177,14 +177,14 @@
           "hitRatePct": 14.3
         },
         "watch": {
-          "total": 4,
-          "wins": 2,
+          "total": 3,
+          "wins": 1,
           "losses": 2,
-          "settled": 4,
+          "settled": 3,
           "voids": 0,
           "unverified": 0,
           "pending": 0,
-          "hitRatePct": 50.0
+          "hitRatePct": 33.3
         }
       }
     },
@@ -192,12 +192,12 @@
       "date": "2026-12-07",
       "categories": {
         "safe": {
-          "total": 2,
+          "total": 1,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 2,
+          "unverified": 1,
           "pending": 0,
           "hitRatePct": null
         },
@@ -272,14 +272,14 @@
           "hitRatePct": 50.0
         },
         "high": {
-          "total": 5,
+          "total": 4,
           "wins": 2,
-          "losses": 2,
-          "settled": 4,
+          "losses": 1,
+          "settled": 3,
           "voids": 0,
           "unverified": 1,
           "pending": 0,
-          "hitRatePct": 50.0
+          "hitRatePct": 66.7
         },
         "watch": {
           "total": 0,
@@ -482,12 +482,12 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 4,
           "wins": 0,
           "losses": 4,
           "settled": 4,
           "voids": 0,
-          "unverified": 1,
+          "unverified": 0,
           "pending": 0,
           "hitRatePct": 0.0
         },
@@ -822,14 +822,14 @@
       "date": "2026-11-08",
       "categories": {
         "safe": {
-          "total": 14,
-          "wins": 6,
+          "total": 13,
+          "wins": 5,
           "losses": 3,
-          "settled": 9,
+          "settled": 8,
           "voids": 0,
           "unverified": 5,
           "pending": 0,
-          "hitRatePct": 66.7
+          "hitRatePct": 62.5
         },
         "high": {
           "total": 8,
@@ -912,10 +912,10 @@
           "hitRatePct": 16.7
         },
         "watch": {
-          "total": 3,
-          "wins": 3,
+          "total": 2,
+          "wins": 2,
           "losses": 0,
-          "settled": 3,
+          "settled": 2,
           "voids": 0,
           "unverified": 0,
           "pending": 0,
@@ -1736,28 +1736,6 @@
       }
     },
     {
-      "id": "0326371e082b5f102930fa39",
-      "editionDate": "2026-12-08",
-      "category": "watch",
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "market": "U35",
-      "label": "Under 3,5 mål",
-      "price": 2.05,
-      "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
-      "result": {
-        "status": "won",
-        "score": {
-          "home": 1,
-          "away": 1
-        },
-        "source": "football-data.org",
-        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-10",
-        "sourceMatchId": "575420"
-      }
-    },
-    {
       "id": "6ba37d79014c35bb49a7c8a9",
       "editionDate": "2026-12-08",
       "category": "watch",
@@ -1899,21 +1877,6 @@
       "market": "H",
       "label": "Hjemmeseier",
       "price": 1.43,
-      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
-      "result": {
-        "status": "unverified"
-      }
-    },
-    {
-      "id": "6d3980d3edeee78846ff1e62",
-      "editionDate": "2026-12-07",
-      "category": "safe",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "kickoff": "2026-12-07T17:30:00+00:00",
-      "market": "O15",
-      "label": "Over 1,5 mål",
-      "price": 1.25,
       "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
       "result": {
         "status": "unverified"
@@ -2110,28 +2073,6 @@
       "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
       "result": {
         "status": "unverified"
-      }
-    },
-    {
-      "id": "2f7e0f5ab1e70a9bc14028d7",
-      "editionDate": "2026-12-05",
-      "category": "high",
-      "home": "Man United",
-      "away": "Coventry City",
-      "kickoff": "2026-12-05T15:00:00+00:00",
-      "market": "B",
-      "label": "Borteseier",
-      "price": 5.4,
-      "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
-      "result": {
-        "status": "lost",
-        "score": {
-          "home": 3,
-          "away": 1
-        },
-        "source": "football-data.org",
-        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
-        "sourceMatchId": "560673"
       }
     },
     {
@@ -2620,21 +2561,6 @@
         "source": "football-data.org",
         "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-11-15&dateTo=2026-11-24",
         "sourceMatchId": "558523"
-      }
-    },
-    {
-      "id": "41f7c98af577295da39e826a",
-      "editionDate": "2026-11-22",
-      "category": "high",
-      "home": "Juventus",
-      "away": "Venezia",
-      "kickoff": "2026-11-22T11:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "price": 2.3,
-      "firstPublishedAt": "2026-11-22T08:53:43.829000+00:00",
-      "result": {
-        "status": "unverified"
       }
     },
     {
@@ -4343,28 +4269,6 @@
       }
     },
     {
-      "id": "5acf8e72185a96fe6bbef1a5",
-      "editionDate": "2026-11-08",
-      "category": "safe",
-      "home": "Man United",
-      "away": "Aston Villa",
-      "kickoff": "2026-11-08T16:30:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "price": 1.5,
-      "firstPublishedAt": "2026-11-08T13:13:00.269000+00:00",
-      "result": {
-        "status": "won",
-        "score": {
-          "home": 4,
-          "away": 4
-        },
-        "source": "football-data.org",
-        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-11-07&dateTo=2026-11-10",
-        "sourceMatchId": "560639"
-      }
-    },
-    {
       "id": "dfd4d7970b998d0344182d50",
       "editionDate": "2026-11-08",
       "category": "safe",
@@ -5180,28 +5084,6 @@
       }
     },
     {
-      "id": "eff794b2ba799d61984508c0",
-      "editionDate": "2026-11-06",
-      "category": "watch",
-      "home": "Venezia",
-      "away": "Udinese",
-      "kickoff": "2026-11-06T19:45:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "price": 2.3,
-      "firstPublishedAt": "2026-11-06T11:02:19.652000+00:00",
-      "result": {
-        "status": "won",
-        "score": {
-          "home": 2,
-          "away": 1
-        },
-        "source": "football-data.org",
-        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-11-05&dateTo=2026-11-08",
-        "sourceMatchId": "558537"
-      }
-    },
-    {
       "id": "930a2e755597b8de57771735",
       "editionDate": "2026-11-06",
       "category": "watch",
@@ -5702,33 +5584,13 @@
     }
   ],
   "resultFeed": {
-    "state": "checked",
-    "sources": [
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      }
-    ],
+    "state": "not_checked",
     "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
     "rule": "first_published_tip_per_fixture",
-    "excludedAlternatives": 45
+    "excludedAlternatives": 53
   },
   "method": "Første publiserte tips per kamp. Vunnet / (vunnet + tapt).",
   "note": "Kun avgjorte tips inngår i treffprosenten."

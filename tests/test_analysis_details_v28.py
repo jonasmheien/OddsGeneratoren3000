@@ -20,7 +20,7 @@ class AnalysisDetailsV28(unittest.TestCase):
     def test_compact_analysis_only(self):
         code=JS.read_text(encoding='utf-8')
         section=code.split('  function analysisDetails(p,recommended,edition){',1)[1].split('  function card(p,recommended,edition){',1)[0]
-        for item in ('Vis analysen','Skjul analysen','Siste fem kamper','Sannsynlighet for spillet','Ekspertens begrunnelse','Vurdering','tf-probability'):
+        for item in ('Vis analysen','Skjul analysen','Siste fem kamper','Anslått sannsynlighet','Ekspertens begrunnelse','Vurdering','tf-probability'):
             self.assertIn(item,section)
         for old in ('Datagrunnlag','Forventede mål','Antall bookmakere','Beregnet verdi i scenario','tf-analysis-warning','tf-analysis-sources'):
             self.assertNotIn(old,section)

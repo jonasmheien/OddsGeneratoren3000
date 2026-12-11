@@ -3,31 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#171612">
+  <meta name="theme-color" content="#101416">
   <meta name="description" content="Joe's betting lounge. Tips, treffprosent og resultater.">
   <title>Joe's betting lounge</title>
-  <link rel="icon" type="image/svg+xml" href="assets/og-mark.svg?v=53">
+  <link rel="icon" type="image/png" href="assets/lounge-mark-v58.png?v=58">
   <link rel="stylesheet" href="lounge-v53.css?v=53">
   <link rel="stylesheet" href="three-fields-v26.css?v=53">
   <link rel="stylesheet" href="hitrate-v51.css?v=53">
   <link rel="stylesheet" href="glass-v54.css?v=54">
-  <script src="visible-selection-v40.js?v=53" defer></script>
-  <script src="three-fields-v26.js?v=57" defer></script>
+  <link rel="stylesheet" href="lounge-v58.css?v=58">
+  <script src="visible-selection-v40.js?v=58" defer></script>
+  <script src="three-fields-v26.js?v=58" defer></script>
   <script src="hitrate-v51.js?v=53" defer></script>
+  <script src="lounge-v58.js?v=58" defer></script>
 </head>
 <body>
   <div class="shell" id="toppen">
     <header class="header">
-      <a class="identity" href="#toppen" aria-label="Til toppen"><img src="assets/og-mark.svg?v=53" width="32" height="32" alt=""><span>ODDSGENERATOREN <b>3000</b></span></a>
-      <button class="refresh" type="button" id="refresh-data">Oppdater</button>
+      <a class="identity" href="#toppen" aria-label="Til toppen"><img src="assets/lounge-mark-v58.png?v=58" width="32" height="32" alt=""><span class="brand-name">Joe’s<small>Betting lounge</small></span></a>
+      <button class="refresh" type="button" id="refresh-data" aria-label="Oppdater tips"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 8a8 8 0 1 0 0 8M20 3v5h-5"/></svg></button>
     </header>
     <main>
       <section class="hero" aria-labelledby="lounge-title">
-        <h1 id="lounge-title">Joe's <span>betting lounge</span></h1>
+        <h1 id="lounge-title">Dagens tips</h1>
         <div class="edition-meta"><span id="today-date"></span><span id="last-updated"></span></div>
       </section>
     </main>
     <footer class="footer"><span>Data provided by football-data.org</span></footer>
   </div>
+  <nav class="lounge-nav" aria-label="Hovedmeny">
+    <a href="#toppen" class="active"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8 12 3 3 5-6"/></svg>Tips</a>
+    <a href="#hitrate"><svg viewBox="0 0 24 24"><path d="M5 20V12m7 8V4m7 16V8"/></svg>Treffprosent</a>
+    <a href="#historikk"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Historikk</a>
+  </nav>
 </body>
 </html>

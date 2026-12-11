@@ -39,3 +39,10 @@ chosen=vis.selectEdition(rankedEdition,null,now);
 assert.deepEqual(chosen.groups.qualified,[],'There is no fourth display category');
 assert.deepEqual(chosen.groups.safe.map(x=>x.matchId),['ranked1','alternate','remaining']);
 console.log('PASS: provider aliases, no duplicate fixtures, same-day preview, immutable odds');
+
+{
+ const {fixtureIdentity}=require('../site/visible-selection-v40.js');
+ const p={home:'Venezia',away:'Sassuolo',kickoff:'2026-12-11T17:30:00Z'};
+ assert.equal(fixtureIdentity(p),fixtureIdentity({...p,home:'Venezia FC'}));
+ assert.notEqual(fixtureIdentity(p),fixtureIdentity({...p,home:'Venezia U19'}));
+}
