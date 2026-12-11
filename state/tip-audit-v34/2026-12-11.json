@@ -92,6 +92,64 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "204b1ba89d0cbcf51072624c",
+      "editionGeneratedAt": "2026-12-11T07:38:30.051394+00:00",
+      "recordedAt": "2026-12-11T07:39:04.735Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "562006",
+            "home": "Bolton",
+            "away": "Wrexham",
+            "league": "Championship",
+            "kickoff": "2026-12-11T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.68,
+            "probability": 0.4052,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-11T07:39:02Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWLD",
+              "awayLastFive": "WDWDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4052,
+              "bookmakerImpliedProbability": 0.34501996110144334,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }

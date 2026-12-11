@@ -3,11 +3,11 @@
   "attempts": {
     "core": {
       "targetDate": "2026-12-11",
-      "reason": "ready",
+      "reason": "quota_limited",
       "coverage": {
         "upcoming": 6,
-        "withOdds": 2,
-        "withModel": 2
+        "withOdds": 1,
+        "withModel": 4
       },
       "providers": {
         "fixtures": "ok",
@@ -25,15 +25,17 @@
       },
       "requestedLeagues": [
         "soccer_efl_champ",
-        "soccer_france_ligue_one"
+        "soccer_france_ligue_one",
+        "soccer_germany_bundesliga",
+        "soccer_italy_serie_a"
       ],
-      "oddsCreditsRemaining": 411,
+      "oddsCreditsRemaining": 409,
       "budget": {
-        "remaining": 411,
-        "checkedAt": "2026-12-11T05:56:52.170461+00:00",
+        "remaining": 409,
+        "checkedAt": "2026-12-11T07:38:30.051394+00:00",
         "dailyCredits": {
-          "core": 4,
-          "requests": 3,
+          "core": 6,
+          "requests": 4,
           "extra": 4
         },
         "dailyLimits": {
@@ -41,12 +43,14 @@
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 0,
-        "denied": [],
+        "cacheHits": 1,
+        "denied": [
+          "core"
+        ],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-11T05:56:52.170461+00:00",
-      "runId": "48724450198"
+      "checkedAt": "2026-12-11T07:38:30.051394+00:00",
+      "runId": "48737952049"
     },
     "preview": {
       "targetDate": "2026-12-06",
