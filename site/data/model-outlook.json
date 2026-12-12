@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T07:44:28.790723+00:00",
-  "expiresAt": "2026-12-13T07:44:28.790723+00:00",
+  "generatedAt": "2026-12-12T09:42:40.666119+00:00",
+  "expiresAt": "2026-12-13T09:42:40.666119+00:00",
   "picks": [
     {
       "predictionSources": [
@@ -130,7 +130,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5665,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|estorilpraia|santaclara",
@@ -200,7 +200,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5507,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|angerssco|strasbourg",
@@ -214,7 +214,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5433,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|brest|troyes",
@@ -228,7 +228,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5394,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|fulham|brentford",
@@ -273,6 +273,20 @@
       "analysedAt": "2026-12-12T07:44:28.790723+00:00"
     },
     {
+      "fixtureKey": "2026-12-12|sheffieldutd|burnley",
+      "publicationKey": "2026-12-12|sheffieldutd|burnley",
+      "matchId": "562010",
+      "home": "Sheffield Utd",
+      "away": "Burnley",
+      "league": "Championship",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5339,
+      "modelOnly": true,
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
+    },
+    {
       "fixtureKey": "2026-12-12|scpaderborn|elversberg",
       "publicationKey": "2026-12-12|scpaderborn|elversberg",
       "matchId": "565884",
@@ -298,7 +312,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5259,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|villarreal|rayovallecano",
@@ -340,7 +354,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5193,
       "modelOnly": true,
-      "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|lecce|sassuolo",
@@ -383,6 +397,20 @@
       "probability": 0.5127,
       "modelOnly": true,
       "analysedAt": "2026-12-12T07:44:28.790723+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-12|charlton|swansea",
+      "publicationKey": "2026-12-12|charlton|swansea",
+      "matchId": "562001",
+      "home": "Charlton",
+      "away": "Swansea",
+      "league": "Championship",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5107,
+      "modelOnly": true,
+      "analysedAt": "2026-12-12T09:42:40.666119+00:00"
     },
     {
       "fixtureKey": "2026-12-12|dortmund|augsburg",
