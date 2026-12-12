@@ -60,7 +60,14 @@
       "publicationKey": "2026-12-12|prestonne|middlesbrough",
       "selectionId": "v40:174c5ed8904d0ce36743",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562003"
       }
     }
   ],
@@ -97,7 +104,14 @@
       "publicationKey": "2026-12-12|westham|bristolcity",
       "selectionId": "v40:baa89c98450eda7172ff",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562002"
       }
     },
     {
@@ -132,7 +146,14 @@
       "publicationKey": "2026-12-12|qpr|watford",
       "selectionId": "v40:c8746390b52951743782",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 3,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562004"
       }
     }
   ],
@@ -196,7 +217,14 @@
       "publicationKey": "2026-12-12|prestonne|middlesbrough",
       "selectionId": "v40:174c5ed8904d0ce36743",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562003"
       }
     },
     {
@@ -231,7 +259,14 @@
       "publicationKey": "2026-12-12|wolverhampton|millwall",
       "selectionId": "v40:b5eec9823faa0fb3cdf0",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562011"
       }
     },
     {
@@ -266,7 +301,14 @@
       "publicationKey": "2026-12-12|blackburn|derbycounty",
       "selectionId": "v40:60f0d17bf7aded4de76b",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562008"
       }
     },
     {
@@ -301,7 +343,14 @@
       "publicationKey": "2026-12-12|stoke|westbrom",
       "selectionId": "v40:d91426a097e3ec527e55",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562005"
       }
     },
     {
@@ -336,7 +385,14 @@
       "publicationKey": "2026-12-12|portsmouth|birmingham",
       "selectionId": "v40:1e7839ddab28d646544b",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562009"
       }
     }
   ],
@@ -31702,7 +31758,14 @@
       "publicationKey": "2026-12-12|cardiff|southampton",
       "selectionId": "v40:fe5dd3676c18f875771f",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-05&dateTo=2026-12-14",
+        "sourceMatchId": "562012"
       }
     }
   ],
@@ -32036,6 +32099,6 @@
     ]
   },
   "editionDate": "2026-12-12",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-12T23:59:14.113509+00:00",
   "editionLocked": true
 }
