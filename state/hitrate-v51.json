@@ -8006,8 +8006,16 @@
         "562006"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-04&dateTo=2026-12-13",
+        "sourceMatchId": "562006"
+      },
+      "settledAt": "2026-12-12T07:45:52.510694+00:00"
     },
     {
       "matchId": "559602",
@@ -8028,8 +8036,16 @@
         "559602"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-04&dateTo=2026-12-13",
+        "sourceMatchId": "559602"
+      },
+      "settledAt": "2026-12-12T07:45:52.510694+00:00"
     },
     {
       "matchId": "559596",
@@ -8224,6 +8240,50 @@
       "publicationRevision": "a915112154e4f4e17821bafe",
       "sourceIds": [
         "562011"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562008",
+      "home": "Blackburn",
+      "away": "Derby County",
+      "league": "Championship",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.2,
+      "id": "a1b5e4d679f8dbd5ea7e7718",
+      "selectionKey": "2026-12-12|blackburn|derbycounty|H",
+      "category": "high",
+      "editionDate": "2026-12-12",
+      "firstPublishedAt": "2026-12-12T07:45:52.401000+00:00",
+      "publicationRevision": "6bdfb1cfae8ce44723f3cf90",
+      "sourceIds": [
+        "562008"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562005",
+      "home": "Stoke",
+      "away": "West Brom",
+      "league": "Championship",
+      "kickoff": "2026-12-12T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.86,
+      "id": "cd25b9f4cb5c1ccf652b2341",
+      "selectionKey": "2026-12-12|stoke|westbrom|H",
+      "category": "high",
+      "editionDate": "2026-12-12",
+      "firstPublishedAt": "2026-12-12T07:45:52.401000+00:00",
+      "publicationRevision": "6bdfb1cfae8ce44723f3cf90",
+      "sourceIds": [
+        "562005"
       ],
       "result": {
         "status": "scheduled"

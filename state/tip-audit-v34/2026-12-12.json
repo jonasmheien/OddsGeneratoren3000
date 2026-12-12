@@ -331,6 +331,299 @@
           }
         ]
       }
+    },
+    {
+      "id": "6bdfb1cfae8ce44723f3cf90",
+      "editionGeneratedAt": "2026-12-12T07:44:28.790723+00:00",
+      "recordedAt": "2026-12-12T07:45:52.401Z",
+      "summary": {
+        "total": 8,
+        "qualified": 0,
+        "high": 5,
+        "safe": 2,
+        "watch": 1,
+        "withBothFive": 8,
+        "withFormModel": 8,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 8
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "562003",
+            "home": "Preston NE",
+            "away": "Middlesbrough",
+            "league": "Championship",
+            "kickoff": "2026-12-12T12:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 6.4,
+            "probability": 0.1928,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDDWD",
+              "awayLastFive": "WDLWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3186,
+              "bookmakerImpliedProbability": 0.14563106796116507,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562011",
+            "home": "Wolverhampton",
+            "away": "Millwall",
+            "league": "Championship",
+            "kickoff": "2026-12-12T15:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.23,
+            "probability": 0.5241,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 12,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWDWW",
+              "awayLastFive": "DWLLL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5241,
+              "bookmakerImpliedProbability": 0.41775456919060056,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562008",
+            "home": "Blackburn",
+            "away": "Derby County",
+            "league": "Championship",
+            "kickoff": "2026-12-12T15:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.2,
+            "probability": 0.5019,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLWWD",
+              "awayLastFive": "WDDLL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5019,
+              "bookmakerImpliedProbability": 0.4228187919463087,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562005",
+            "home": "Stoke",
+            "away": "West Brom",
+            "league": "Championship",
+            "kickoff": "2026-12-12T12:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.86,
+            "probability": 0.4007,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLWW",
+              "awayLastFive": "DWWWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4007,
+              "bookmakerImpliedProbability": 0.32766081384705004,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562009",
+            "home": "Portsmouth",
+            "away": "Birmingham",
+            "league": "Championship",
+            "kickoff": "2026-12-12T15:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.83,
+            "probability": 0.4036,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLLWD",
+              "awayLastFive": "DLLWL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4036,
+              "bookmakerImpliedProbability": 0.33192738018101303,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "562002",
+            "home": "West Ham",
+            "away": "Bristol City",
+            "league": "Championship",
+            "kickoff": "2026-12-12T15:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.44,
+            "probability": 0.6472,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDWLD",
+              "awayLastFive": "LLLDL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5748,
+              "bookmakerImpliedProbability": 0.647226173541963,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "562004",
+            "home": "QPR",
+            "away": "Watford",
+            "league": "Championship",
+            "kickoff": "2026-12-12T12:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.52,
+            "probability": 0.6186,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 22,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLDDW",
+              "awayLastFive": "DLDLL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5004,
+              "bookmakerImpliedProbability": 0.6186341958800865,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "562012",
+            "home": "Cardiff",
+            "away": "Southampton",
+            "league": "Championship",
+            "kickoff": "2026-12-12T15:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.96,
+            "probability": 0.4483,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-12T07:44:56Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWLLL",
+              "awayLastFive": "DLWDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4483,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }

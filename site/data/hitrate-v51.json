@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-12T05:57:49.023681+00:00",
+  "generatedAt": "2026-12-12T07:45:52.510694+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 232,
-    "wins": 69,
-    "losses": 116,
-    "settled": 185,
+    "total": 234,
+    "wins": 70,
+    "losses": 117,
+    "settled": 187,
     "voids": 0,
-    "unverified": 38,
-    "pending": 9,
-    "hitRatePct": 37.3
+    "unverified": 36,
+    "pending": 11,
+    "hitRatePct": 37.4
   },
   "categories": {
     "safe": {
@@ -26,14 +26,14 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 117,
-      "wins": 20,
-      "losses": 76,
-      "settled": 96,
+      "total": 119,
+      "wins": 21,
+      "losses": 77,
+      "settled": 98,
       "voids": 0,
-      "unverified": 16,
-      "pending": 5,
-      "hitRatePct": 20.8
+      "unverified": 14,
+      "pending": 7,
+      "hitRatePct": 21.4
     },
     "watch": {
       "label": "Interessante objekter",
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 7,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 7,
           "hitRatePct": null
         },
         "watch": {
@@ -98,13 +98,13 @@
         },
         "high": {
           "total": 2,
-          "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "wins": 1,
+          "losses": 1,
+          "settled": 2,
           "voids": 0,
-          "unverified": 2,
+          "unverified": 0,
           "pending": 0,
-          "hitRatePct": null
+          "hitRatePct": 50.0
         },
         "watch": {
           "total": 0,
@@ -996,6 +996,36 @@
   ],
   "tips": [
     {
+      "id": "cd25b9f4cb5c1ccf652b2341",
+      "editionDate": "2026-12-12",
+      "category": "high",
+      "home": "Stoke",
+      "away": "West Brom",
+      "kickoff": "2026-12-12T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.86,
+      "firstPublishedAt": "2026-12-12T07:45:52.401000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "a1b5e4d679f8dbd5ea7e7718",
+      "editionDate": "2026-12-12",
+      "category": "high",
+      "home": "Blackburn",
+      "away": "Derby County",
+      "kickoff": "2026-12-12T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.2,
+      "firstPublishedAt": "2026-12-12T07:45:52.401000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "id": "e3ba334c866f78ac0d1a34b2",
       "editionDate": "2026-12-12",
       "category": "high",
@@ -1142,7 +1172,14 @@
       "price": 2.66,
       "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-04&dateTo=2026-12-13",
+        "sourceMatchId": "562006"
       }
     },
     {
@@ -1157,7 +1194,14 @@
       "price": 4,
       "firstPublishedAt": "2026-12-11T05:57:13.911000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-04&dateTo=2026-12-13",
+        "sourceMatchId": "559602"
       }
     },
     {
