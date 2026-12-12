@@ -157,7 +157,14 @@
       },
       "selectionId": "v40:980556a2f12a49e0b1d3",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-11-21&dateTo=2026-11-24",
+        "sourceMatchId": "558521"
       }
     },
     {
@@ -14229,6 +14236,6 @@
     ]
   },
   "editionDate": "2026-11-22",
-  "resultUpdatedAt": "2026-11-23T09:28:00.751534+00:00",
+  "resultUpdatedAt": "2026-12-12T02:59:28.313435+00:00",
   "editionLocked": true
 }

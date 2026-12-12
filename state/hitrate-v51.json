@@ -5592,9 +5592,17 @@
         "558521"
       ],
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-11-21&dateTo=2026-11-24",
+        "sourceMatchId": "558521"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12",
+      "settledAt": "2026-12-12T02:59:28.313435+00:00"
     },
     {
       "matchId": "558523",
@@ -5797,7 +5805,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "560669",
@@ -5964,7 +5972,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "564855",
