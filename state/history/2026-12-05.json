@@ -267,7 +267,14 @@
       "publicationKey": "2026-12-05|manchesterunited|coventrycity",
       "selectionId": "v40:955f256439eb08068b50",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560673"
       }
     }
   ],
@@ -624,7 +631,14 @@
       "publicationKey": "2026-12-05|manchesterunited|coventrycity",
       "selectionId": "v40:955f256439eb08068b50",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-01&dateTo=2026-12-07",
+        "sourceMatchId": "560673"
       }
     },
     {
@@ -31545,6 +31559,6 @@
     ]
   },
   "editionDate": "2026-12-05",
-  "resultUpdatedAt": "2026-12-06T00:12:27.631653+00:00",
+  "resultUpdatedAt": "2026-12-12T01:26:32.904893+00:00",
   "editionLocked": true
 }

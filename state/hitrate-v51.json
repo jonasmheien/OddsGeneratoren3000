@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "565852",
@@ -780,7 +780,8 @@
       "firstPublishedAt": "2026-11-06T11:02:19.652000+00:00",
       "publicationRevision": "04bd3975517fd877d84484a4",
       "sourceIds": [
-        "odds:fa069801a5c9b49143447a1a1d173fd1"
+        "odds:fa069801a5c9b49143447a1a1d173fd1",
+        "558537"
       ],
       "result": {
         "status": "won",
@@ -1998,7 +1999,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2114,7 +2115,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2137,7 +2138,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "560639",
@@ -2155,7 +2156,8 @@
       "firstPublishedAt": "2026-11-08T13:13:00.269000+00:00",
       "publicationRevision": "581faa0e1b75f69fde6fb1b2",
       "sourceIds": [
-        "560639"
+        "560639",
+        "odds:b0a4b5448a7e02d9ad1eaa817599fff0"
       ],
       "result": {
         "status": "won",
@@ -2191,7 +2193,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "559633",
@@ -2276,7 +2278,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-11"
+      "lastHistoricalCheckDay": "2026-12-12"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -5586,7 +5588,8 @@
       "firstPublishedAt": "2026-11-22T08:53:43.829000+00:00",
       "publicationRevision": "1e98786454d908e2765483c0",
       "sourceIds": [
-        "odds:be2fcabc408be29ca01ce92ab266f8b7"
+        "odds:be2fcabc408be29ca01ce92ab266f8b7",
+        "558521"
       ],
       "result": {
         "status": "unverified"
@@ -6206,7 +6209,8 @@
       "firstPublishedAt": "2026-12-05T01:02:57.660000+00:00",
       "publicationRevision": "dccef6d046d6471696fc6d68",
       "sourceIds": [
-        "560673"
+        "560673",
+        "odds:fead8c029f933d58e55e0bd36236e87e"
       ],
       "result": {
         "status": "lost",
@@ -6361,6 +6365,28 @@
         "sourceMatchId": "560677"
       },
       "settledAt": "2026-12-05T22:20:21.945999+00:00"
+    },
+    {
+      "matchId": "odds:b8bd370241e98224412e6eb0e59f2a18",
+      "home": "Brondby IF",
+      "away": "OB Odense BK",
+      "league": "Superliga",
+      "kickoff": "2026-12-06T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.6,
+      "id": "1b82c8cc14d0efb280a3fb0d",
+      "selectionKey": "2026-12-06|brondbyif|odensebk|O25",
+      "category": "safe",
+      "editionDate": "2026-12-06",
+      "firstPublishedAt": "2026-12-05T22:08:39.705000+00:00",
+      "publicationRevision": "b6bb432066a78329ddc5948c",
+      "sourceIds": [
+        "odds:b8bd370241e98224412e6eb0e59f2a18"
+      ],
+      "result": {
+        "status": "unverified"
+      }
     },
     {
       "matchId": "odds:cccdc7b6f0b0138755bca9c234b10b8c",
@@ -6677,6 +6703,36 @@
       }
     },
     {
+      "matchId": "558506",
+      "home": "Venezia FC",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.2,
+      "id": "ab0dc099256ebc54e6a3eb4a",
+      "selectionKey": "2026-12-07|venezia|sassuolo|B",
+      "category": "high",
+      "editionDate": "2026-12-07",
+      "firstPublishedAt": "2026-12-07T00:21:47.610000+00:00",
+      "publicationRevision": "b67f3c03e24ff4a1f5468fd4",
+      "sourceIds": [
+        "558506"
+      ],
+      "result": {
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-04&dateTo=2026-12-13",
+        "sourceMatchId": "558506"
+      },
+      "settledAt": "2026-12-12T01:26:32.904893+00:00"
+    },
+    {
       "matchId": "575420",
       "home": "Man United",
       "away": "RB Leipzig",
@@ -6692,7 +6748,8 @@
       "firstPublishedAt": "2026-12-08T02:14:22.650000+00:00",
       "publicationRevision": "9909851faa3c76bd2eb5adde",
       "sourceIds": [
-        "575420"
+        "575420",
+        "odds:afc6d69dfe736e86d3cab235f91c2c27"
       ],
       "result": {
         "status": "won",
@@ -7941,7 +7998,7 @@
         "562006"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7963,7 +8020,7 @@
         "559602"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     }
   ]
