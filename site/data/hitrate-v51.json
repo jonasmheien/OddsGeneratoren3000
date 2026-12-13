@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-13T04:37:48.058951+00:00",
+  "generatedAt": "2026-12-13T05:59:49.651819+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 242,
+    "total": 243,
     "wins": 77,
     "losses": 121,
     "settled": 198,
     "voids": 0,
     "unverified": 36,
-    "pending": 8,
+    "pending": 9,
     "hitRatePct": 38.9
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 124,
+      "total": 125,
       "wins": 25,
       "losses": 80,
       "settled": 105,
       "voids": 0,
       "unverified": 14,
-      "pending": 5,
+      "pending": 6,
       "hitRatePct": 23.8
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 6,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 6,
           "hitRatePct": null
         },
         "watch": {
@@ -1030,6 +1030,21 @@
     }
   ],
   "tips": [
+    {
+      "id": "ef55622dfb8154a535298d9e",
+      "editionDate": "2026-12-13",
+      "category": "high",
+      "home": "Brighton Hove",
+      "away": "Everton",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.6,
+      "firstPublishedAt": "2026-12-13T05:59:49.539000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "e6a6e4dc28c4c695d4b0ca07",
       "editionDate": "2026-12-13",
@@ -6046,12 +6061,6 @@
       },
       {
         "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null

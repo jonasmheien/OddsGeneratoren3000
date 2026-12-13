@@ -3,10 +3,10 @@
   "attempts": {
     "core": {
       "targetDate": "2026-12-13",
-      "reason": "ready",
+      "reason": "quota_limited",
       "coverage": {
-        "upcoming": 36,
-        "withOdds": 14,
+        "upcoming": 33,
+        "withOdds": 8,
         "withModel": 32
       },
       "providers": {
@@ -15,8 +15,8 @@
         "sportmonks": "ok",
         "vitibet": {
           "state": "ok",
-          "read": 142,
-          "matched": 9,
+          "read": 141,
+          "matched": 8,
           "failedDates": []
         },
         "catalogAvailable": true,
@@ -25,28 +25,32 @@
       },
       "requestedLeagues": [
         "soccer_epl",
-        "soccer_netherlands_eredivisie"
+        "soccer_netherlands_eredivisie",
+        "soccer_italy_serie_a",
+        "soccer_portugal_primeira_liga"
       ],
-      "oddsCreditsRemaining": 393,
+      "oddsCreditsRemaining": 389,
       "budget": {
-        "remaining": 393,
-        "checkedAt": "2026-12-13T04:36:31.842895+00:00",
+        "remaining": 389,
+        "checkedAt": "2026-12-13T05:58:23.486989+00:00",
         "dailyCredits": {
-          "core": 4,
-          "requests": 3,
-          "extra": 2
+          "core": 6,
+          "requests": 5,
+          "extra": 4
         },
         "dailyLimits": {
           "core": 6,
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 0,
-        "denied": [],
+        "cacheHits": 1,
+        "denied": [
+          "core"
+        ],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-13T04:36:31.842895+00:00",
-      "runId": "49067422481"
+      "checkedAt": "2026-12-13T05:58:23.486989+00:00",
+      "runId": "49074228423"
     },
     "preview": {
       "targetDate": "2026-12-06",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T04:36:31.842895+00:00",
-  "expiresAt": "2026-12-14T04:36:31.842895+00:00",
+  "generatedAt": "2026-12-13T05:58:23.486989+00:00",
+  "expiresAt": "2026-12-14T05:58:23.486989+00:00",
   "picks": [
     {
       "predictionSources": [
@@ -18,7 +18,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5437,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "predictionSources": [
@@ -34,9 +34,9 @@
       "kickoff": "2026-12-13T17:30:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.5001,
+      "probability": 0.5005,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|lorient|lille",
@@ -48,9 +48,23 @@
       "kickoff": "2026-12-13T14:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.6654,
+      "probability": 0.6698,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-13|groningen|feyenoord",
+      "publicationKey": "2026-12-13|groningen|feyenoord",
+      "matchId": "558803",
+      "home": "Groningen",
+      "away": "Feyenoord",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T13:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.6384,
+      "modelOnly": true,
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|psv|telstar",
@@ -64,7 +78,7 @@
       "label": "Hjemmeseier",
       "probability": 0.6268,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|porto|amadora",
@@ -78,7 +92,7 @@
       "label": "Hjemmeseier",
       "probability": 0.6163,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|bremen|leverkusen",
@@ -90,23 +104,9 @@
       "kickoff": "2026-12-13T18:30:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5959,
+      "probability": 0.6066,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-13|staderennais|monaco",
-      "publicationKey": "2026-12-13|staderennais|monaco",
-      "matchId": "559600",
-      "home": "Stade Rennais",
-      "away": "Monaco",
-      "league": "Ligue 1",
-      "kickoff": "2026-12-13T16:15:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5943,
-      "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|inter|torino",
@@ -120,7 +120,21 @@
       "label": "Over 2,5 mål",
       "probability": 0.59,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-13|staderennais|monaco",
+      "publicationKey": "2026-12-13|staderennais|monaco",
+      "matchId": "559600",
+      "home": "Stade Rennais",
+      "away": "Monaco",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-13T16:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.59,
+      "modelOnly": true,
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|vitoriasc|alverca",
@@ -134,7 +148,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5867,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|realmadrid|osasuna",
@@ -146,9 +160,9 @@
       "kickoff": "2026-12-13T20:00:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.5819,
+      "probability": 0.5823,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|hearts|motherwell",
@@ -162,7 +176,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5777,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|casapia|cdnacional",
@@ -176,7 +190,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5546,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|hoffenheim|bayern",
@@ -188,9 +202,51 @@
       "kickoff": "2026-12-13T16:30:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5373,
+      "probability": 0.5464,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-13|willemii|denhaag",
+      "publicationKey": "2026-12-13|willemii|denhaag",
+      "matchId": "558806",
+      "home": "Willem II",
+      "away": "Den Haag",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T13:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5459,
+      "modelOnly": true,
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-13|lincolncity|norwich",
+      "publicationKey": "2026-12-13|lincolncity|norwich",
+      "matchId": "562007",
+      "home": "Lincoln City",
+      "away": "Norwich",
+      "league": "Championship",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5378,
+      "modelOnly": true,
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-13|mainz|freiburg",
+      "publicationKey": "2026-12-13|mainz|freiburg",
+      "matchId": "565889",
+      "home": "Mainz",
+      "away": "Freiburg",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-13T14:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5367,
+      "modelOnly": true,
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|napoli|milan",
@@ -204,21 +260,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5367,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-13|lincolncity|norwich",
-      "publicationKey": "2026-12-13|lincolncity|norwich",
-      "matchId": "562007",
-      "home": "Lincoln City",
-      "away": "Norwich",
-      "league": "Championship",
-      "kickoff": "2026-12-13T14:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5356,
-      "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|lazio|roma",
@@ -232,21 +274,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5344,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-13|mainz|freiburg",
-      "publicationKey": "2026-12-13|mainz|freiburg",
-      "matchId": "565889",
-      "home": "Mainz",
-      "away": "Freiburg",
-      "league": "Bundesliga",
-      "kickoff": "2026-12-13T14:30:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5314,
-      "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|deportivo|athletic",
@@ -258,9 +286,9 @@
       "kickoff": "2026-12-13T15:15:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5258,
+      "probability": 0.5235,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|az|nec",
@@ -274,7 +302,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5167,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|olympiquelyon|marseille",
@@ -286,9 +314,9 @@
       "kickoff": "2026-12-13T19:45:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5113,
+      "probability": 0.5142,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|moreirense|famalicao",
@@ -302,7 +330,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5059,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     },
     {
       "fixtureKey": "2026-12-13|parma|fiorentina",
@@ -316,7 +344,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5025,
       "modelOnly": true,
-      "analysedAt": "2026-12-13T04:36:31.842895+00:00"
+      "analysedAt": "2026-12-13T05:58:23.486989+00:00"
     }
   ]
 }

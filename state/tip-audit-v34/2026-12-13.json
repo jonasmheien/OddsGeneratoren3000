@@ -293,6 +293,196 @@
         ],
         "watch": []
       }
+    },
+    {
+      "id": "0d37c8752a3f9d612b9dabb2",
+      "editionGeneratedAt": "2026-12-13T05:58:23.486989+00:00",
+      "recordedAt": "2026-12-13T05:59:49.539Z",
+      "summary": {
+        "total": 5,
+        "qualified": 0,
+        "high": 5,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 5,
+        "withFormModel": 5,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 5
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560687",
+            "home": "Coventry City",
+            "away": "Aston Villa",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T16:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.95,
+            "probability": 0.3758,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T05:58:56Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLWL",
+              "awayLastFive": "DWDDD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3758,
+              "bookmakerImpliedProbability": 0.24052831616420445,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560682",
+            "home": "Sunderland",
+            "away": "Nottingham",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T14:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.75,
+            "probability": 0.3767,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T05:58:56Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLLDW",
+              "awayLastFive": "DDWLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3767,
+              "bookmakerImpliedProbability": 0.25239689544970323,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560683",
+            "home": "Crystal Palace",
+            "away": "Man United",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T19:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.15,
+            "probability": 0.4234,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T05:58:56Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLLLL",
+              "awayLastFive": "WLLLD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.4234,
+              "bookmakerImpliedProbability": 0.3023138551179338,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560688",
+            "home": "Arsenal",
+            "away": "Bournemouth",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T14:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 5.33,
+            "probability": 0.2642,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T05:58:56Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDDDW",
+              "awayLastFive": "LDWWW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2642,
+              "bookmakerImpliedProbability": 0.17933002019700847,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560685",
+            "home": "Brighton Hove",
+            "away": "Everton",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T14:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.6,
+            "probability": 0.206,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-13T05:58:56Z",
+            "bookmakerCount": 25,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDLLW",
+              "awayLastFive": "DLDLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2099,
+              "bookmakerImpliedProbability": 0.20602564300849097,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
