@@ -6283,7 +6283,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-12"
+      "lastHistoricalCheckDay": "2026-12-13"
     },
     {
       "matchId": "560676",
@@ -8377,6 +8377,182 @@
         "sourceMatchId": "562005"
       },
       "settledAt": "2026-12-12T23:59:14.113509+00:00"
+    },
+    {
+      "matchId": "odds:0fd25d85589a571a7fa15bd76f9f6c2a",
+      "home": "Ajax",
+      "away": "SC Cambuur",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T19:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.33,
+      "id": "3240f5c3d186e839202fe21b",
+      "selectionKey": "2026-12-13|ajax|sccambuur|H",
+      "category": "safe",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "odds:0fd25d85589a571a7fa15bd76f9f6c2a"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560688",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "league": "Premier League",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.31,
+      "id": "48f0c2b7d572549e7c9d2c7d",
+      "selectionKey": "2026-12-13|arsenal|bournemouth|B",
+      "category": "high",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "560688"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560683",
+      "home": "Crystal Palace",
+      "away": "Man United",
+      "league": "Premier League",
+      "kickoff": "2026-12-13T19:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.15,
+      "id": "5e0658d8e1f14312c8b9908e",
+      "selectionKey": "2026-12-13|crystalpalace|manunited|H",
+      "category": "high",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "560683"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:3d8e4e5f6b6a90c79e1e86e54903c972",
+      "home": "AZ Alkmaar",
+      "away": "NEC Nijmegen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T15:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.61,
+      "id": "792f5016e6d9042af146a324",
+      "selectionKey": "2026-12-13|azalkmaar|necnijmegen|H",
+      "category": "safe",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "odds:3d8e4e5f6b6a90c79e1e86e54903c972"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:1f18c4cf2536a1408b75cb4b177fdd8b",
+      "home": "PSV Eindhoven",
+      "away": "SC Telstar",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T11:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.18,
+      "id": "b38e625102dbd8214475d38a",
+      "selectionKey": "2026-12-13|psveindhoven|sctelstar|O25",
+      "category": "safe",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "odds:1f18c4cf2536a1408b75cb4b177fdd8b"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560687",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "league": "Premier League",
+      "kickoff": "2026-12-13T16:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.85,
+      "id": "bde35dff7d707cd694223788",
+      "selectionKey": "2026-12-13|coventrycity|astonvilla|H",
+      "category": "high",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "560687"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560682",
+      "home": "Sunderland",
+      "away": "Nottingham",
+      "league": "Premier League",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.78,
+      "id": "e6a6e4dc28c4c695d4b0ca07",
+      "selectionKey": "2026-12-13|sunderland|nottingham|H",
+      "category": "high",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "560682"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558801",
+      "home": "Ajax",
+      "away": "Cambuur",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-13T19:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.4,
+      "id": "f1fafc77c808b63d1206e158",
+      "selectionKey": "2026-12-13|ajax|cambuur|B",
+      "category": "high",
+      "editionDate": "2026-12-13",
+      "firstPublishedAt": "2026-12-13T04:37:47.957000+00:00",
+      "publicationRevision": "4b1b0eb9e7a89d1d47748a73",
+      "sourceIds": [
+        "558801"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

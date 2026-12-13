@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-13",
+  "revisions": [
+    {
+      "id": "4b1b0eb9e7a89d1d47748a73",
+      "editionGeneratedAt": "2026-12-13T04:36:31.842895+00:00",
+      "recordedAt": "2026-12-13T04:37:47.957Z",
+      "summary": {
+        "total": 8,
+        "qualified": 0,
+        "high": 5,
+        "safe": 3,
+        "watch": 0,
+        "withBothFive": 5,
+        "withFormModel": 5,
+        "marketBased": 3,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 8
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560687",
+            "home": "Coventry City",
+            "away": "Aston Villa",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T16:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.85,
+            "probability": 0.3758,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T04:36:50Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLWL",
+              "awayLastFive": "DWDDD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3758,
+              "bookmakerImpliedProbability": 0.2464052817758278,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560682",
+            "home": "Sunderland",
+            "away": "Nottingham",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T14:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.78,
+            "probability": 0.3767,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T04:36:50Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLLDW",
+              "awayLastFive": "DDWLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3767,
+              "bookmakerImpliedProbability": 0.25089632845710486,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560683",
+            "home": "Crystal Palace",
+            "away": "Man United",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T19:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.15,
+            "probability": 0.4234,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T04:36:50Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLLLL",
+              "awayLastFive": "WLLLD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.4234,
+              "bookmakerImpliedProbability": 0.3023138551179338,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "558801",
+            "home": "Ajax",
+            "away": "Cambuur",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-13T19:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 7.4,
+            "probability": 0.2208,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T04:36:52Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WDWDW",
+              "awayLastFive": "LDWLW",
+              "modelSample": [
+                15,
+                15
+              ],
+              "formModelProbability": 0.2208,
+              "bookmakerImpliedProbability": 0.12696854392070303,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560688",
+            "home": "Arsenal",
+            "away": "Bournemouth",
+            "league": "Premier League",
+            "kickoff": "2026-12-13T14:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 5.31,
+            "probability": 0.2642,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-13T04:36:50Z",
+            "bookmakerCount": 25,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDDDW",
+              "awayLastFive": "LDWWW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2642,
+              "bookmakerImpliedProbability": 0.17998698700590446,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:1f18c4cf2536a1408b75cb4b177fdd8b",
+            "home": "PSV Eindhoven",
+            "away": "SC Telstar",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-13T11:15:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.18,
+            "probability": 0.7937,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-13T04:36:52Z",
+            "bookmakerCount": 6,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7937062937062936,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:0fd25d85589a571a7fa15bd76f9f6c2a",
+            "home": "Ajax",
+            "away": "SC Cambuur",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-13T19:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.33,
+            "probability": 0.7064,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-13T04:36:52Z",
+            "bookmakerCount": 21,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "WDWDW",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7064415225663176,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:3d8e4e5f6b6a90c79e1e86e54903c972",
+            "home": "AZ Alkmaar",
+            "away": "NEC Nijmegen",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-13T15:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.61,
+            "probability": 0.5817,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-13T04:36:52Z",
+            "bookmakerCount": 21,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.5816752455630644,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}
