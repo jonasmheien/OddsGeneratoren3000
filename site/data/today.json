@@ -35,7 +35,14 @@
       "publicationKey": "2026-12-13|coventrycity|astonvilla",
       "selectionId": "v40:d2d2fb9bff42ffe61366",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 6
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-06&dateTo=2026-12-15",
+        "sourceMatchId": "560687"
       }
     },
     {
@@ -70,7 +77,14 @@
       "publicationKey": "2026-12-13|sunderland|nottingham",
       "selectionId": "v40:4908bb77cd8d518a59d1",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-06&dateTo=2026-12-15",
+        "sourceMatchId": "560682"
       }
     },
     {
@@ -105,7 +119,14 @@
       "publicationKey": "2026-12-13|crystalpalace|manunited",
       "selectionId": "v40:a38fdbb25f324535927b",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-06&dateTo=2026-12-15",
+        "sourceMatchId": "560683"
       }
     },
     {
@@ -140,7 +161,14 @@
       "publicationKey": "2026-12-13|arsenal|bournemouth",
       "selectionId": "v40:da350698c36727e292f6",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-06&dateTo=2026-12-15",
+        "sourceMatchId": "560688"
       }
     },
     {
@@ -175,7 +203,14 @@
       "publicationKey": "2026-12-13|brightonhove|everton",
       "selectionId": "v40:d4129d4cad92835c6d56",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-06&dateTo=2026-12-15",
+        "sourceMatchId": "560685"
       }
     }
   ],
@@ -15299,6 +15334,6 @@
     ]
   },
   "editionDate": "2026-12-13",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-13T23:43:02.415069+00:00",
   "editionLocked": true
 }
