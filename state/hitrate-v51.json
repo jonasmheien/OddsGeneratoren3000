@@ -5805,7 +5805,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-13"
+      "lastHistoricalCheckDay": "2026-12-14"
     },
     {
       "matchId": "560669",
@@ -5972,7 +5972,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-13"
+      "lastHistoricalCheckDay": "2026-12-14"
     },
     {
       "matchId": "564855",
@@ -6109,7 +6109,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-13"
+      "lastHistoricalCheckDay": "2026-12-14"
     },
     {
       "matchId": "560662",
@@ -8643,6 +8643,72 @@
         "sourceMatchId": "560685"
       },
       "settledAt": "2026-12-13T23:43:02.415069+00:00"
+    },
+    {
+      "matchId": "560684",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "league": "Premier League",
+      "kickoff": "2026-12-14T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4.5,
+      "id": "33e8411e3bd5f4d19b207d8f",
+      "selectionKey": "2026-12-14|hullcity|tottenham|H",
+      "category": "high",
+      "editionDate": "2026-12-14",
+      "firstPublishedAt": "2026-12-14T03:51:23.388000+00:00",
+      "publicationRevision": "559e9c088e3c6032ed34b4e7",
+      "sourceIds": [
+        "560684"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558496",
+      "home": "Juventus",
+      "away": "Monza",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.8,
+      "id": "d6b99e408fef1cce2c094d55",
+      "selectionKey": "2026-12-14|juventus|monza|B",
+      "category": "high",
+      "editionDate": "2026-12-14",
+      "firstPublishedAt": "2026-12-14T03:51:23.388000+00:00",
+      "publicationRevision": "559e9c088e3c6032ed34b4e7",
+      "sourceIds": [
+        "558496"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558497",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.17,
+      "id": "f5ae5fc329e42e3c4ba1177b",
+      "selectionKey": "2026-12-14|atalanta|genoa|B",
+      "category": "high",
+      "editionDate": "2026-12-14",
+      "firstPublishedAt": "2026-12-14T03:51:23.388000+00:00",
+      "publicationRevision": "559e9c088e3c6032ed34b4e7",
+      "sourceIds": [
+        "558497"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

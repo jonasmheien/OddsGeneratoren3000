@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-14",
+  "revisions": [
+    {
+      "id": "559e9c088e3c6032ed34b4e7",
+      "editionGeneratedAt": "2026-12-14T03:50:10.487926+00:00",
+      "recordedAt": "2026-12-14T03:51:23.388Z",
+      "summary": {
+        "total": 3,
+        "qualified": 0,
+        "high": 3,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 3,
+        "withFormModel": 3,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 1,
+        "unverifiedResults": 3
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560684",
+            "home": "Hull City",
+            "away": "Tottenham",
+            "league": "Premier League",
+            "kickoff": "2026-12-14T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 4.5,
+            "probability": 0.267,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-14T03:50:26Z",
+            "bookmakerCount": 23,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WDWWL",
+              "awayLastFive": "DDWWL",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.4215,
+              "bookmakerImpliedProbability": 0.21190638989588842,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "form_model_market_gap_over_20_percentage_points"
+              ]
+            }
+          },
+          {
+            "matchId": "558496",
+            "home": "Juventus",
+            "away": "Monza",
+            "league": "Serie A",
+            "kickoff": "2026-12-14T19:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 7.8,
+            "probability": 0.1339,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-14T03:50:27Z",
+            "bookmakerCount": 23,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLWDW",
+              "awayLastFive": "WLWLL",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2572,
+              "bookmakerImpliedProbability": 0.12177043625582382,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "558497",
+            "home": "Atalanta",
+            "away": "Genoa",
+            "league": "Serie A",
+            "kickoff": "2026-12-14T17:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.17,
+            "probability": 0.2928,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-14T03:50:27Z",
+            "bookmakerCount": 23,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWDWL",
+              "awayLastFive": "DLWLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2928,
+              "bookmakerImpliedProbability": 0.22720891129338622,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
+    }
+  ]
+}
