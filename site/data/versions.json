@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-14",
+    "before": "2026-12-14T03:50:10.487926+00:00",
+    "after": "2026-12-14T05:42:06.034455+00:00",
+    "added": [],
+    "removed": [
+      {
+        "matchId": "560684",
+        "market": "H",
+        "home": "Hull City",
+        "away": "Tottenham",
+        "label": "Hjemmeseier",
+        "price": 4.5,
+        "category": "high",
+        "kickoff": "2026-12-14T20:00:00+00:00",
+        "reason": "Ikke kvalifisert i den nye analysen; årsak ikke bekreftet"
+      }
+    ],
+    "repriced": [
+      {
+        "matchId": "558496",
+        "market": "B",
+        "oldPrice": 7.8,
+        "newPrice": 7.9
+      }
+    ],
+    "changeCounts": {
+      "removed": 1,
+      "added": 0,
+      "repriced": 1
+    }
+  },
+  {
     "date": "2026-12-13",
     "before": "2026-12-13T04:36:31.842895+00:00",
     "after": "2026-12-13T05:58:23.486989+00:00",
@@ -594,19 +626,6 @@
     "date": "2026-11-11",
     "before": "2026-11-11T08:54:14.748595+00:00",
     "after": "2026-11-11T13:16:16.537532+00:00",
-    "added": [],
-    "removed": [],
-    "repriced": [],
-    "changeCounts": {
-      "removed": 0,
-      "added": 0,
-      "repriced": 0
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "before": "2026-11-10T18:36:36.479450+00:00",
-    "after": "2026-11-10T19:19:46.810071+00:00",
     "added": [],
     "removed": [],
     "repriced": [],

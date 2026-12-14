@@ -127,6 +127,97 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "c603be7755e211a3f63831e3",
+      "editionGeneratedAt": "2026-12-14T05:42:06.034455+00:00",
+      "recordedAt": "2026-12-14T05:42:39.665Z",
+      "summary": {
+        "total": 2,
+        "qualified": 0,
+        "high": 2,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 2,
+        "withFormModel": 2,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 2
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558496",
+            "home": "Juventus",
+            "away": "Monza",
+            "league": "Serie A",
+            "kickoff": "2026-12-14T19:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 7.9,
+            "probability": 0.133,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-14T05:42:35Z",
+            "bookmakerCount": 24,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLWDW",
+              "awayLastFive": "WLWLL",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2572,
+              "bookmakerImpliedProbability": 0.11981179927588195,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "558497",
+            "home": "Atalanta",
+            "away": "Genoa",
+            "league": "Serie A",
+            "kickoff": "2026-12-14T17:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.2,
+            "probability": 0.2928,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-14T05:42:35Z",
+            "bookmakerCount": 24,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWDWL",
+              "awayLastFive": "DLWLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2928,
+              "bookmakerImpliedProbability": 0.22660550458715595,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
