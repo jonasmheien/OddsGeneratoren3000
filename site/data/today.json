@@ -60,7 +60,14 @@
       "publicationKey": "2026-12-14|juventus|monza",
       "selectionId": "v40:93dc83b75e1f740b862f",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-07&dateTo=2026-12-16",
+        "sourceMatchId": "558496"
       }
     }
   ],
@@ -125,7 +132,14 @@
       "publicationKey": "2026-12-14|juventus|monza",
       "selectionId": "v40:93dc83b75e1f740b862f",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-07&dateTo=2026-12-16",
+        "sourceMatchId": "558496"
       }
     },
     {
@@ -160,7 +174,14 @@
       "publicationKey": "2026-12-14|atalanta|genoa",
       "selectionId": "v40:dcfacb95d420e3a12fa2",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-07&dateTo=2026-12-16",
+        "sourceMatchId": "558497"
       }
     }
   ],
@@ -2469,6 +2490,6 @@
     ]
   },
   "editionDate": "2026-12-14",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-15T07:38:38.695659+00:00",
   "editionLocked": true
 }
