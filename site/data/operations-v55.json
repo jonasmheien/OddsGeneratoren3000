@@ -1,12 +1,12 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-17T17:57:10.249251+00:00",
-  "checkedAt": "2026-12-17T19:29:55.097493+00:00",
+  "outlookGeneratedAt": "2026-12-17T19:45:34.091396+00:00",
+  "checkedAt": "2026-12-17T19:46:47.796930+00:00",
   "checkedHour": "2026-12-17T19:00:00+00:00",
   "targetDate": "2026-12-17",
   "reason": "ready",
   "editionDate": "2026-12-17",
-  "editionGeneratedAt": "2026-12-17T17:57:10.249251+00:00",
+  "editionGeneratedAt": "2026-12-17T19:45:34.091396+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-17",
     "reason": "ready",
@@ -21,8 +21,8 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 69,
-        "matched": 5,
+        "read": 68,
+        "matched": 7,
         "failedDates": []
       },
       "catalogAvailable": true,
@@ -32,13 +32,13 @@
     "requestedLeagues": [
       "soccer_uefa_europa_conference_league"
     ],
-    "oddsCreditsRemaining": 373,
+    "oddsCreditsRemaining": 371,
     "budget": {
-      "remaining": 373,
-      "checkedAt": "2026-12-17T17:57:10.249251+00:00",
+      "remaining": 371,
+      "checkedAt": "2026-12-17T19:45:34.091396+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
+        "core": 6,
+        "requests": 4,
         "extra": 2
       },
       "dailyLimits": {
@@ -46,12 +46,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
+      "cacheHits": 1,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-17T17:57:10.249251+00:00",
-    "runId": "50119864163"
+    "checkedAt": "2026-12-17T19:45:34.091396+00:00",
+    "runId": "50141834299"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -121,8 +121,8 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-17T19:29:52.165612+00:00",
+    "checkedAt": "2026-12-17T19:46:44.821075+00:00",
     "unresolved": 37,
-    "pending": 13
+    "pending": 15
   }
 }

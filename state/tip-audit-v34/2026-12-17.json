@@ -723,6 +723,367 @@
         ],
         "watch": []
       }
+    },
+    {
+      "id": "40c595522069cc9d44a670bb",
+      "editionGeneratedAt": "2026-12-17T19:45:34.091396+00:00",
+      "recordedAt": "2026-12-17T19:46:44.751Z",
+      "summary": {
+        "total": 10,
+        "qualified": 0,
+        "high": 5,
+        "safe": 5,
+        "watch": 0,
+        "withBothFive": 0,
+        "withFormModel": 0,
+        "marketBased": 10,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 10
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "odds:250ed6ff49707e9c39e57916d695d6e7",
+            "home": "Universitatea Craiova",
+            "away": "FC Copenhagen",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.6,
+            "probability": 0.3656,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:50Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.36556000724798166,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:51e2451bc77c91fa96dad326642e22a9",
+            "home": "Panathinaikos FC",
+            "away": "Brighton and Hove Albion",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.25,
+            "probability": 0.4186,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:48Z",
+            "bookmakerCount": 6,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "WWWWW",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.4186046511627907,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:41479351149319309a91b42fafd352b6",
+            "home": "Pafos FC",
+            "away": "Hearts",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3,
+            "probability": 0.315,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:51Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "WWWWW",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.315015479876161,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:1357e9782cf16f6d9cc532bd9ce260bf",
+            "home": "Gent",
+            "away": "SK Brann",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.32,
+            "probability": 0.4036,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:48Z",
+            "bookmakerCount": 5,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "DLLWL",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.4035989717223651,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:c4529f036d46ff186e78e6caad4e0852",
+            "home": "FK Borac Banja Luka",
+            "away": "Riga FC",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.38,
+            "probability": 0.3929,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:48Z",
+            "bookmakerCount": 5,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.39285714285714285,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:6dc9acb91f2df51f94f63a8ddc2a6b3f",
+            "home": "Atalanta BC",
+            "away": "Mjällby AIF",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.14,
+            "probability": 0.8314,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:50Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "WDWDW",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.8314120030741284,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:769ad7f91029eea484eeac72017fe866",
+            "home": "FC Twente Enschede",
+            "away": "FC Kairat",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.15,
+            "probability": 0.8156,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:51Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.8156491649306169,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:85570e402012366d07aac06816743d91",
+            "home": "FK Kauno Žalgiris",
+            "away": "SC Freiburg",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 1.16,
+            "probability": 0.8152,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:51Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "WDDWW",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.815213696215124,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:1540d70c35405743fea662bf56aecd3b",
+            "home": "SC Braga",
+            "away": "KF Egnatia",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.21,
+            "probability": 0.7817,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:51Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7817197835237523,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:a0238702c5db76bd4be4524c5416f7e3",
+            "home": "FK Jablonec",
+            "away": "FC Iberia 1999",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-17T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.32,
+            "probability": 0.7209,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-17T19:45:51Z",
+            "bookmakerCount": 15,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7209002293577981,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:57:10.249251+00:00",
-  "expiresAt": "2026-12-18T17:57:10.249251+00:00",
+  "generatedAt": "2026-12-17T19:45:34.091396+00:00",
+  "expiresAt": "2026-12-18T19:45:34.091396+00:00",
   "picks": [
     {
       "fixtureKey": "2026-12-18|frosinone|lazio",
@@ -14,7 +14,49 @@
       "label": "Over 2,5 mål",
       "probability": 0.5816,
       "modelOnly": true,
-      "analysedAt": "2026-12-17T17:57:10.249251+00:00"
+      "analysedAt": "2026-12-17T19:45:34.091396+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-18|lecce|inter",
+      "publicationKey": "2026-12-18|lecce|inter",
+      "matchId": "558486",
+      "home": "Lecce",
+      "away": "Inter",
+      "league": "Serie A",
+      "kickoff": "2026-12-18T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5711,
+      "modelOnly": true,
+      "analysedAt": "2026-12-17T19:45:34.091396+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-18|bayern|bremen",
+      "publicationKey": "2026-12-18|bayern|bremen",
+      "matchId": "565894",
+      "home": "Bayern",
+      "away": "Bremen",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5552,
+      "modelOnly": true,
+      "analysedAt": "2026-12-17T19:45:34.091396+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-18|telstar|willemii",
+      "publicationKey": "2026-12-18|telstar|willemii",
+      "matchId": "558794",
+      "home": "Telstar",
+      "away": "Willem II",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-18T19:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.522,
+      "modelOnly": true,
+      "analysedAt": "2026-12-17T19:45:34.091396+00:00"
     }
   ]
 }

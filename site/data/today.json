@@ -3,6 +3,41 @@
   "recommendations": [],
   "safeBets": [
     {
+      "matchId": "odds:6dc9acb91f2df51f94f63a8ddc2a6b3f",
+      "home": "Atalanta BC",
+      "away": "Mjällby AIF",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "league": "UEFA Conference League",
+      "market": "H",
+      "marketType": "match_result",
+      "label": "Hjemmeseier",
+      "price": 1.14,
+      "bookmakers": 15,
+      "oddsUpdatedAt": "2026-12-17T19:45:50Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.8314,
+      "category": "safe",
+      "qualificationTier": "market",
+      "_candidateType": "market",
+      "rationale": [
+        "Markedsbasert kandidat: omtrent 83 % etter bookmaker-marginkorreksjon.",
+        "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
+      ],
+      "fixtureKey": "2026-12-17|atalantabc|mjallbyaif",
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "home"
+      },
+      "publicationKey": "2026-12-17|atalantabc|mjallbyaif",
+      "selectionId": "v40:945d677bcb6b9605e3ab",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "matchId": "odds:769ad7f91029eea484eeac72017fe866",
       "home": "FC Twente Enschede",
       "away": "FC Kairat",
@@ -11,11 +46,11 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 1.14,
+      "price": 1.15,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:51Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.8239,
+      "probability": 0.8156,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
@@ -48,14 +83,14 @@
       "label": "Borteseier",
       "price": 1.16,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:51Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.813,
+      "probability": 0.8152,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Markedsbasert kandidat: omtrent 81 % etter bookmaker-marginkorreksjon.",
+        "Markedsbasert kandidat: omtrent 82 % etter bookmaker-marginkorreksjon.",
         "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
       ],
       "fixtureKey": "2026-12-17|fkkaunozalgiris|scfreiburg",
@@ -83,9 +118,9 @@
       "label": "Hjemmeseier",
       "price": 1.21,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:51Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7753,
+      "probability": 0.7817,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
@@ -116,16 +151,16 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 1.3,
+      "price": 1.32,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:51Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7274,
+      "probability": 0.7209,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Markedsbasert kandidat: omtrent 73 % etter bookmaker-marginkorreksjon.",
+        "Markedsbasert kandidat: omtrent 72 % etter bookmaker-marginkorreksjon.",
         "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
       ],
       "fixtureKey": "2026-12-17|fkjablonec|fciberia1999",
@@ -141,79 +176,9 @@
       "result": {
         "status": "scheduled"
       }
-    },
-    {
-      "matchId": "odds:227b2860f45200bd1ffd98bf92f1b785",
-      "home": "Ajax",
-      "away": "Getafe",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league": "UEFA Conference League",
-      "market": "H",
-      "marketType": "match_result",
-      "label": "Hjemmeseier",
-      "price": 1.47,
-      "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.6463,
-      "category": "safe",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Markedsbasert kandidat: omtrent 65 % etter bookmaker-marginkorreksjon.",
-        "Pris fra 15 bookmakere. Ikke dokumentert spillverdi."
-      ],
-      "fixtureKey": "2026-12-17|ajax|getafe",
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "home"
-      },
-      "publicationKey": "2026-12-17|ajax|getafe",
-      "selectionId": "v40:e560a16ada688a7579a4",
-      "result": {
-        "status": "scheduled"
-      }
     }
   ],
   "highRisk": [
-    {
-      "matchId": "odds:3c1656f648edd2a10ed8707c55655af2",
-      "home": "FC Lugano",
-      "away": "Sint Truiden",
-      "kickoff": "2026-12-17T20:00:00+00:00",
-      "league": "UEFA Conference League",
-      "market": "H",
-      "marketType": "match_result",
-      "label": "Hjemmeseier",
-      "price": 2.3,
-      "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.4121,
-      "category": "high",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 41 %.",
-        "Ingen dokumentert positiv spillverdi."
-      ],
-      "fixtureKey": "2026-12-17|fclugano|sinttruiden",
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "home"
-      },
-      "publicationKey": "2026-12-17|fclugano|sinttruiden",
-      "selectionId": "v40:52bbd7223f7992d20039",
-      "result": {
-        "status": "scheduled"
-      }
-    },
     {
       "matchId": "odds:250ed6ff49707e9c39e57916d695d6e7",
       "home": "Universitatea Craiova",
@@ -223,16 +188,16 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 2.4,
+      "price": 2.6,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:50Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.3961,
+      "probability": 0.3656,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 40 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 37 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
       "fixtureKey": "2026-12-17|universitateacraiova|fccopenhagen",
@@ -250,27 +215,27 @@
       }
     },
     {
-      "matchId": "odds:9ad4edc5fa3c819130b3664c02160aff",
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
+      "matchId": "odds:51e2451bc77c91fa96dad326642e22a9",
+      "home": "Panathinaikos FC",
+      "away": "Brighton and Hove Albion",
       "kickoff": "2026-12-17T20:00:00+00:00",
       "league": "UEFA Conference League",
       "market": "U25",
       "marketType": "total_goals",
       "label": "Under 2,5 mål",
-      "price": 2.28,
-      "bookmakers": 7,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "price": 2.25,
+      "bookmakers": 6,
+      "oddsUpdatedAt": "2026-12-17T19:45:48Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.4139,
+      "probability": 0.4186,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 41 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 42 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
-      "fixtureKey": "2026-12-17|fcmidtjylland|hajduksplit",
+      "fixtureKey": "2026-12-17|panathinaikosfc|brightonandhovealbion",
       "marketIdentity": {
         "family": "total_goals",
         "period": "full_time",
@@ -278,8 +243,8 @@
         "subject": null,
         "outcome": "under"
       },
-      "publicationKey": "2026-12-17|fcmidtjylland|hajduksplit",
-      "selectionId": "v40:799645dad4e1e4d6a048",
+      "publicationKey": "2026-12-17|panathinaikosfc|brightonandhovealbion",
+      "selectionId": "v40:1a3922b8527c43af4073",
       "result": {
         "status": "scheduled"
       }
@@ -293,16 +258,16 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 2.85,
+      "price": 3.0,
       "bookmakers": 15,
-      "oddsUpdatedAt": "2026-12-17T17:57:17Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:51Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.3311,
+      "probability": 0.315,
       "category": "high",
       "qualificationTier": "market",
       "_candidateType": "market",
       "rationale": [
-        "Bookmakerbasert risikokandidat: markedsanslag rundt 33 %.",
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 32 %.",
         "Ingen dokumentert positiv spillverdi."
       ],
       "fixtureKey": "2026-12-17|pafosfc|hearts",
@@ -320,6 +285,41 @@
       }
     },
     {
+      "matchId": "odds:1357e9782cf16f6d9cc532bd9ce260bf",
+      "home": "Gent",
+      "away": "SK Brann",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "league": "UEFA Conference League",
+      "market": "U25",
+      "marketType": "total_goals",
+      "label": "Under 2,5 mål",
+      "price": 2.32,
+      "bookmakers": 5,
+      "oddsUpdatedAt": "2026-12-17T19:45:48Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.4036,
+      "category": "high",
+      "qualificationTier": "market",
+      "_candidateType": "market",
+      "rationale": [
+        "Bookmakerbasert risikokandidat: markedsanslag rundt 40 %.",
+        "Ingen dokumentert positiv spillverdi."
+      ],
+      "fixtureKey": "2026-12-17|gent|skbrann",
+      "marketIdentity": {
+        "family": "total_goals",
+        "period": "full_time",
+        "line": 2.5,
+        "subject": null,
+        "outcome": "under"
+      },
+      "publicationKey": "2026-12-17|gent|skbrann",
+      "selectionId": "v40:f69cc12867745f040afd",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "matchId": "odds:c4529f036d46ff186e78e6caad4e0852",
       "home": "FK Borac Banja Luka",
       "away": "Riga FC",
@@ -330,7 +330,7 @@
       "label": "Under 2,5 mål",
       "price": 2.38,
       "bookmakers": 5,
-      "oddsUpdatedAt": "2026-12-17T17:57:11Z",
+      "oddsUpdatedAt": "2026-12-17T19:45:48Z",
       "oddsSource": "The Odds API · bookmaker-median",
       "probability": 0.3929,
       "category": "high",
@@ -421,13 +421,13 @@
     "minimumConservativeScenarioEdge": 0.02,
     "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
   },
-  "generatedAt": "2026-12-17T17:57:10.249251+00:00",
+  "generatedAt": "2026-12-17T19:45:34.091396+00:00",
   "localDate": "2026-12-17",
   "dataStatus": {
     "fixtures": "ok",
     "odds": "ok",
     "teamFormRequests": 0,
-    "fixtureCount": 2750,
+    "fixtureCount": 2755,
     "sportmonks": {
       "state": "ok",
       "matches": 131,
@@ -450,7 +450,7 @@
       "failedSports": 0
     },
     "internationalSportsSelected": [],
-    "oddsCreditsRemaining": 373,
+    "oddsCreditsRemaining": 371,
     "oddsBudgetLimited": false,
     "requestedLeagues": [
       "soccer_uefa_europa_conference_league"
@@ -465,11 +465,11 @@
     "failedOddsRequests": 0,
     "oddsEventCount": 18,
     "oddsBudget": {
-      "remaining": 373,
-      "checkedAt": "2026-12-17T17:57:10.249251+00:00",
+      "remaining": 371,
+      "checkedAt": "2026-12-17T19:45:34.091396+00:00",
       "dailyCredits": {
-        "core": 4,
-        "requests": 3,
+        "core": 6,
+        "requests": 4,
         "extra": 2
       },
       "dailyLimits": {
@@ -477,7 +477,7 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
+      "cacheHits": 1,
       "denied": [],
       "uncertainCredits": 0
     },
@@ -501,8 +501,8 @@
     "externalPredictionsStatus": "not_configured",
     "vitibet": {
       "state": "ok",
-      "read": 69,
-      "matched": 5,
+      "read": 68,
+      "matched": 7,
       "failedDates": []
     },
     "coverageByLeague": {
@@ -565,49 +565,49 @@
           "price": 1.31,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "marathonbet"
         },
         "H": {
-          "price": 8.5,
+          "price": 8.56,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 5.45,
+          "price": 5.4,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "betsson"
         },
         "O25": {
           "price": 1.5,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.48,
+          "price": 2.51,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "O35": {
-          "price": 2.3,
+          "price": 2.29,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "leovegas_se"
+          "lastUpdated": "2026-12-17T19:45:28Z",
+          "sampleBook": "marathonbet"
         },
         "U35": {
           "price": 1.58,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "lastUpdated": "2026-12-17T19:45:28Z",
           "sampleBook": "marathonbet"
         }
       },
@@ -797,37 +797,37 @@
         "H": {
           "price": 1.03,
           "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_fr"
+          "books": 9,
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betclic_fr"
         },
         "B": {
-          "price": 41.0,
+          "price": 50.0,
           "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "marathonbet"
+          "books": 11,
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "coolbet"
         },
         "U": {
-          "price": 19.0,
+          "price": 20.0,
           "source": "The Odds API · bookmaker-median",
-          "books": 13,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "books": 11,
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "coolbet"
         },
         "O25": {
-          "price": 1.12,
+          "price": 1.1,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 5.93,
+          "price": 6.39,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         }
       },
       "predictions": [
@@ -839,7 +839,7 @@
             "H": 0.94
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636455",
-          "observedAt": "2026-12-17T17:57:10.249251+00:00"
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
         }
       ]
     },
@@ -1027,52 +1027,52 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.47,
+          "price": 1.44,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "betsson"
         },
         "B": {
-          "price": 6.1,
+          "price": 6.6,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "nordicbet"
         },
         "U": {
-          "price": 4.8,
+          "price": 4.9,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betonlineag"
         },
         "O35": {
-          "price": 2.32,
+          "price": 2.29,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "matchbook"
+          "lastUpdated": "2026-12-17T19:45:39Z",
+          "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.63,
+          "price": 1.64,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:39Z",
           "sampleBook": "marathonbet"
         },
         "O25": {
-          "price": 1.44,
+          "price": 1.48,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.69,
+          "price": 2.56,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         }
       },
@@ -1085,7 +1085,7 @@
             "H": 0.64
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636380",
-          "observedAt": "2026-12-17T17:57:10.249251+00:00"
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
         }
       ]
     },
@@ -1273,52 +1273,52 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.13,
+          "price": 1.14,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "unibet_nl"
         },
         "B": {
-          "price": 17.5,
+          "price": 17.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "coolbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betsson"
         },
         "U": {
           "price": 8.4,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "marathonbet"
         },
         "O35": {
-          "price": 1.77,
+          "price": 1.8,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "betonlineag"
+          "books": 7,
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "onexbet"
         },
         "U35": {
-          "price": 2.05,
+          "price": 2.02,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "coolbet"
+          "books": 7,
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "marathonbet"
         },
         "O25": {
-          "price": 1.27,
+          "price": 1.29,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 3.56,
+          "price": 3.46,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         }
       },
@@ -1331,7 +1331,7 @@
             "H": 0.83
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636384",
-          "observedAt": "2026-12-17T17:57:10.249251+00:00"
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
         }
       ]
     },
@@ -1519,39 +1519,39 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 1.84,
+          "price": 1.78,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "betsson"
         },
         "H": {
-          "price": 4.05,
+          "price": 4.4,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "nordicbet"
         },
         "U": {
-          "price": 3.85,
+          "price": 3.83,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_fr"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "pinnacle"
         },
         "O25": {
-          "price": 1.66,
+          "price": 1.62,
           "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "marathonbet"
+          "books": 6,
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.19,
+          "price": 2.25,
           "source": "The Odds API · bookmaker-median",
-          "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "books": 6,
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": []
@@ -1594,38 +1594,38 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 2.97,
+          "price": 2.71,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "marathonbet"
         },
         "H": {
-          "price": 2.4,
+          "price": 2.6,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "betsson"
         },
         "U": {
           "price": 3.35,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "betclic_fr"
         },
         "O25": {
-          "price": 1.92,
+          "price": 1.9,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "onexbet"
         },
         "U25": {
-          "price": 1.87,
+          "price": 1.89,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "betsson"
         }
       },
@@ -1667,38 +1667,38 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 9.7,
+          "price": 9.4,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "marathonbet"
         },
         "H": {
-          "price": 1.3,
+          "price": 1.32,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "betclic_fr"
         },
         "U": {
-          "price": 5.4,
+          "price": 5.35,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "betsson"
         },
         "O25": {
-          "price": 1.62,
+          "price": 1.65,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "nordicbet"
         },
         "U25": {
-          "price": 2.25,
+          "price": 2.17,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         }
       },
@@ -1711,7 +1711,7 @@
             "H": 0.73
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636432",
-          "observedAt": "2026-12-17T17:57:10.249251+00:00"
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
         }
       ]
     },
@@ -1751,52 +1751,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 16.0,
+          "price": 15.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "coolbet"
-        },
-        "H": {
-          "price": 1.14,
-          "source": "The Odds API · bookmaker-median",
-          "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "betsson"
         },
-        "U": {
-          "price": 8.0,
+        "H": {
+          "price": 1.15,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "unibet_nl"
+        },
+        "U": {
+          "price": 7.7,
+          "source": "The Odds API · bookmaker-median",
+          "books": 15,
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "marathonbet"
         },
         "O35": {
-          "price": 1.81,
+          "price": 1.82,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 2.0,
+          "price": 1.98,
           "source": "The Odds API · bookmaker-median",
           "books": 8,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "leovegas_se"
         },
         "O25": {
-          "price": 1.29,
+          "price": 1.31,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 3.38,
+          "price": 3.33,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "nordicbet"
         }
       },
@@ -1984,53 +1984,53 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 2.3,
+          "price": 2.18,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "nordicbet"
         },
         "B": {
-          "price": 2.92,
+          "price": 3.1,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betsson"
         },
         "U": {
           "price": 3.6,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "nordicbet"
         },
         "O25": {
-          "price": 1.5,
+          "price": 1.49,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.48,
+          "price": 2.53,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "O35": {
           "price": 2.21,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "lastUpdated": "2026-12-17T19:45:28Z",
           "sampleBook": "leovegas_se"
         },
         "U35": {
           "price": 1.63,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "leovegas_se"
+          "lastUpdated": "2026-12-17T19:45:28Z",
+          "sampleBook": "unibet_nl"
         }
       },
       "predictions": []
@@ -2217,39 +2217,39 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.44,
+          "price": 1.48,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "nordicbet"
         },
         "B": {
-          "price": 6.5,
+          "price": 6.25,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "leovegas_se"
         },
         "U": {
-          "price": 4.7,
+          "price": 4.4,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betsson"
         },
         "O25": {
-          "price": 1.61,
+          "price": 1.63,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "marathonbet"
         },
         "U25": {
-          "price": 2.28,
+          "price": 2.19,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         }
       },
       "predictions": []
@@ -2436,53 +2436,53 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.07,
+          "price": 1.09,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "onexbet"
         },
         "B": {
-          "price": 25.0,
+          "price": 22.5,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "coolbet"
         },
         "U": {
-          "price": 12.0,
+          "price": 10.25,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "marathonbet"
         },
         "O25": {
-          "price": 1.22,
+          "price": 1.25,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 4.0,
+          "price": 3.74,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "O35": {
-          "price": 1.74,
+          "price": 1.73,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "onexbet"
+          "books": 5,
+          "lastUpdated": "2026-12-17T19:45:39Z",
+          "sampleBook": "leovegas_se"
         },
         "U35": {
-          "price": 2.12,
+          "price": 2.09,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "onexbet"
+          "books": 5,
+          "lastUpdated": "2026-12-17T19:45:39Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": []
@@ -2669,52 +2669,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 4.96,
+          "price": 5.55,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betonlineag"
         },
         "H": {
-          "price": 1.61,
+          "price": 1.5,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betsson"
         },
         "U": {
-          "price": 4.4,
+          "price": 4.79,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "pinnacle"
         },
         "O25": {
-          "price": 1.4,
+          "price": 1.32,
           "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "books": 2,
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.8,
+          "price": 3.25,
           "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "leovegas_se"
+          "books": 2,
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "O35": {
-          "price": 2.01,
+          "price": 1.86,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "books": 7,
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "coolbet"
         },
         "U35": {
-          "price": 1.83,
+          "price": 1.98,
           "source": "The Odds API · bookmaker-median",
-          "books": 6,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "books": 7,
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "betonlineag"
         }
       },
@@ -2756,52 +2756,52 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 1.89,
+          "price": 1.86,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "betclic_fr"
         },
         "B": {
-          "price": 3.75,
+          "price": 3.72,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "marathonbet"
         },
         "U": {
-          "price": 3.78,
+          "price": 3.76,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betclic_fr"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "marathonbet"
         },
         "O25": {
           "price": 1.54,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "marathonbet"
         },
         "U25": {
           "price": 2.38,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "marathonbet"
         },
         "O35": {
           "price": 2.41,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-17T17:57:00Z",
+          "lastUpdated": "2026-12-17T19:45:28Z",
           "sampleBook": "onexbet"
         },
         "U35": {
           "price": 1.61,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-17T17:57:00Z",
+          "lastUpdated": "2026-12-17T19:45:28Z",
           "sampleBook": "onexbet"
         }
       },
@@ -2989,52 +2989,52 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 19.5,
+          "price": 19.81,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betonlineag"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "pinnacle"
         },
         "B": {
           "price": 1.16,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "nordicbet"
         },
         "U": {
-          "price": 6.8,
+          "price": 6.9,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "nordicbet"
         },
         "O25": {
-          "price": 1.71,
+          "price": 1.65,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "U25": {
           "price": 2.18,
           "source": "The Odds API · bookmaker-median",
           "books": 5,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "nordicbet"
         },
         "O35": {
           "price": 2.65,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "lastUpdated": "2026-12-17T19:45:20Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
           "price": 1.44,
           "source": "The Odds API · bookmaker-median",
           "books": 1,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "lastUpdated": "2026-12-17T19:45:20Z",
           "sampleBook": "marathonbet"
         }
       },
@@ -3222,53 +3222,53 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 2.1,
+          "price": 1.85,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "betsson"
         },
         "B": {
-          "price": 3.29,
+          "price": 3.98,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "onexbet"
         },
         "U": {
-          "price": 3.59,
+          "price": 3.75,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "nordicbet"
         },
         "O25": {
-          "price": 1.56,
+          "price": 1.57,
           "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "books": 5,
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.31,
+          "price": 2.32,
           "source": "The Odds API · bookmaker-median",
-          "books": 4,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "books": 5,
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "nordicbet"
         },
         "O35": {
-          "price": 2.34,
+          "price": 2.39,
           "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "books": 1,
+          "lastUpdated": "2026-12-17T19:45:20Z",
           "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.6,
+          "price": 1.53,
           "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "onexbet"
+          "books": 1,
+          "lastUpdated": "2026-12-17T19:45:20Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": []
@@ -3455,52 +3455,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 2.3,
+          "price": 2.2,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "leovegas_se"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "unibet_nl"
         },
         "H": {
-          "price": 2.85,
+          "price": 3.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "coolbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "nordicbet"
         },
         "U": {
-          "price": 3.65,
+          "price": 3.7,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betonlineag"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "nordicbet"
         },
         "O35": {
-          "price": 2.29,
+          "price": 2.27,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
-          "sampleBook": "leovegas_se"
+          "lastUpdated": "2026-12-17T19:45:28Z",
+          "sampleBook": "unibet_nl"
         },
         "U35": {
-          "price": 1.6,
+          "price": 1.59,
           "source": "The Odds API · bookmaker-median",
           "books": 4,
-          "lastUpdated": "2026-12-17T17:57:02Z",
+          "lastUpdated": "2026-12-17T19:45:28Z",
           "sampleBook": "leovegas_se"
         },
         "O25": {
-          "price": 1.52,
+          "price": 1.5,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "nordicbet"
         },
         "U25": {
-          "price": 2.44,
+          "price": 2.48,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "nordicbet"
         }
       },
@@ -3544,53 +3544,53 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 12.37,
+          "price": 13.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "pinnacle"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "betsson"
         },
         "H": {
           "price": 1.21,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:51Z",
           "sampleBook": "onexbet"
         },
         "U": {
-          "price": 6.3,
+          "price": 6.5,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "nordicbet"
         },
         "O25": {
-          "price": 1.37,
+          "price": 1.38,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.96,
+          "price": 2.95,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "betsson"
         },
         "O35": {
-          "price": 2.08,
+          "price": 2.06,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "onexbet"
         },
         "U35": {
-          "price": 1.75,
+          "price": 1.77,
           "source": "The Odds API · bookmaker-median",
           "books": 7,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "onexbet"
+          "lastUpdated": "2026-12-17T19:45:51Z",
+          "sampleBook": "betonlineag"
         }
       },
       "predictions": []
@@ -3777,39 +3777,39 @@
       "model": null,
       "odds": {
         "H": {
-          "price": 2.12,
+          "price": 2.0,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "coolbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "betsson"
         },
         "B": {
-          "price": 3.3,
+          "price": 3.54,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
-          "sampleBook": "nordicbet"
+          "lastUpdated": "2026-12-17T19:45:50Z",
+          "sampleBook": "marathonbet"
         },
         "U": {
-          "price": 3.5,
+          "price": 3.6,
           "source": "The Odds API · bookmaker-median",
           "books": 15,
-          "lastUpdated": "2026-12-17T17:57:17Z",
+          "lastUpdated": "2026-12-17T19:45:50Z",
           "sampleBook": "nordicbet"
         },
         "O25": {
           "price": 1.58,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-17T17:57:11Z",
+          "lastUpdated": "2026-12-17T19:45:48Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 2.31,
+          "price": 2.33,
           "source": "The Odds API · bookmaker-median",
           "books": 6,
-          "lastUpdated": "2026-12-17T17:57:11Z",
-          "sampleBook": "betsson"
+          "lastUpdated": "2026-12-17T19:45:48Z",
+          "sampleBook": "marathonbet"
         }
       },
       "predictions": [
@@ -3821,7 +3821,7 @@
             "H": 0.52
           },
           "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1636398",
-          "observedAt": "2026-12-17T17:57:10.249251+00:00"
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
         }
       ]
     },
@@ -4569,7 +4569,18 @@
         "historyWindowDays": 180
       },
       "odds": {},
-      "predictions": []
+      "predictions": [
+        {
+          "source": "Vitibet",
+          "entry": "web",
+          "market": "H",
+          "probabilities": {
+            "H": 0.57
+          },
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1552268",
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
+        }
+      ]
     },
     {
       "id": "565894",
@@ -5315,7 +5326,18 @@
         "historyWindowDays": 180
       },
       "odds": {},
-      "predictions": []
+      "predictions": [
+        {
+          "source": "Vitibet",
+          "entry": "web",
+          "market": "B",
+          "probabilities": {
+            "B": 0.78
+          },
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1550243",
+          "observedAt": "2026-12-17T19:45:34.091396+00:00"
+        }
+      ]
     },
     {
       "id": "562021",
@@ -5693,71 +5715,7 @@
   ],
   "additionalMarkets": {
     "tips": [],
-    "watchlist": [
-      {
-        "matchId": "odds:250ed6ff49707e9c39e57916d695d6e7",
-        "home": "Universitatea Craiova",
-        "away": "FC Copenhagen",
-        "league": "UEFA Conference League",
-        "kickoff": "2026-12-17T20:00:00+00:00",
-        "market": "O25",
-        "label": "Over 2,5 mål",
-        "marketType": "goals",
-        "price": 1.92,
-        "bookmakers": 10,
-        "oddsUpdatedAt": "2026-12-17T17:57:17Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 10 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "odds:250ed6ff49707e9c39e57916d695d6e7",
-        "home": "Universitatea Craiova",
-        "away": "FC Copenhagen",
-        "league": "UEFA Conference League",
-        "kickoff": "2026-12-17T20:00:00+00:00",
-        "market": "U25",
-        "label": "Under 2,5 mål",
-        "marketType": "goals",
-        "price": 1.87,
-        "bookmakers": 10,
-        "oddsUpdatedAt": "2026-12-17T17:57:17Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 10 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      },
-      {
-        "matchId": "odds:769ad7f91029eea484eeac72017fe866",
-        "home": "FC Twente Enschede",
-        "away": "FC Kairat",
-        "league": "UEFA Conference League",
-        "kickoff": "2026-12-17T20:00:00+00:00",
-        "market": "O35",
-        "label": "Over 3,5 mål",
-        "marketType": "goals",
-        "price": 1.81,
-        "bookmakers": 8,
-        "oddsUpdatedAt": "2026-12-17T17:57:17Z",
-        "probability": null,
-        "verified": false,
-        "rationale": [
-          "Verifisert bookmakerpris, men ikke kvalifisert som et hovedtips",
-          "Pris fra 8 bookmakere"
-        ],
-        "source": "The Odds API",
-        "sampleSize": 0
-      }
-    ],
+    "watchlist": [],
     "coverage": {
       "Hjørnespark": 0,
       "Kort": 0,
@@ -5934,11 +5892,18 @@
       "watch": "For få konfliktfrie, kildebaserte kandidater."
     },
     "rejected": {
-      "previously_published_selection": 12,
-      "category_full": 6,
-      "same_fixture_or_correlated_outcome": 5
+      "previously_published_selection": 14,
+      "category_full": 4,
+      "same_fixture_or_correlated_outcome": 2
     },
     "trace": [
+      {
+        "fixture": "2026-12-17|atalantabc|mjallbyaif",
+        "selectionId": "v40:945d677bcb6b9605e3ab",
+        "market": "H",
+        "group": "safe",
+        "reason": "selected"
+      },
       {
         "fixture": "2026-12-17|fctwenteenschede|fckairat",
         "selectionId": "v40:1776cb3a3111a6a2f0f4",
@@ -5980,20 +5945,7 @@
         "selectedMarket": "U25"
       },
       {
-        "fixture": "2026-12-17|ajax|getafe",
-        "selectionId": "v40:e560a16ada688a7579a4",
-        "market": "H",
-        "group": "safe",
-        "reason": "selected"
-      },
-      {
         "fixture": "2026-12-17|fkboracbanjaluka|rigafc",
-        "market": "O25",
-        "reason": "previously_published_selection",
-        "selectedMarket": "U25"
-      },
-      {
-        "fixture": "2026-12-17|fcmidtjylland|hajduksplit",
         "market": "O25",
         "reason": "previously_published_selection",
         "selectedMarket": "U25"
@@ -6005,15 +5957,9 @@
         "selectedMarket": "H"
       },
       {
-        "fixture": "2026-12-17|fkjablonec|fciberia1999",
-        "market": "O25",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "H"
-      },
-      {
         "fixture": "2026-12-17|ajax|getafe",
         "market": "U35",
-        "reason": "same_fixture_or_correlated_outcome",
+        "reason": "previously_published_selection",
         "selectedMarket": "H"
       },
       {
@@ -6029,13 +5975,6 @@
         "selectedMarket": "H"
       },
       {
-        "fixture": "2026-12-17|fclugano|sinttruiden",
-        "selectionId": "v40:52bbd7223f7992d20039",
-        "market": "H",
-        "group": "high",
-        "reason": "selected"
-      },
-      {
         "fixture": "2026-12-17|pafosfc|hearts",
         "market": "B",
         "reason": "previously_published_selection",
@@ -6049,11 +5988,23 @@
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-17|fcmidtjylland|hajduksplit",
-        "selectionId": "v40:799645dad4e1e4d6a048",
+        "fixture": "2026-12-17|universitateacraiova|fccopenhagen",
+        "market": "B",
+        "reason": "previously_published_selection",
+        "selectedMarket": "H"
+      },
+      {
+        "fixture": "2026-12-17|panathinaikosfc|brightonandhovealbion",
+        "selectionId": "v40:1a3922b8527c43af4073",
         "market": "U25",
         "group": "high",
         "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-17|ajax|getafe",
+        "market": "O35",
+        "reason": "previously_published_selection",
+        "selectedMarket": "H"
       },
       {
         "fixture": "2026-12-17|pafosfc|hearts",
@@ -6063,34 +6014,23 @@
         "reason": "selected"
       },
       {
-        "fixture": "2026-12-17|fkjablonec|fciberia1999",
-        "market": "U25",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "H"
-      },
-      {
-        "fixture": "2026-12-17|fclugano|sinttruiden",
-        "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "H"
-      },
-      {
-        "fixture": "2026-12-17|universitateacraiova|fccopenhagen",
-        "market": "B",
-        "reason": "previously_published_selection",
-        "selectedMarket": "H"
-      },
-      {
         "fixture": "2026-12-17|redstarbelgrade|trabzonspor",
         "market": "U25",
         "reason": "previously_published_selection",
         "selectedMarket": "H"
       },
       {
-        "fixture": "2026-12-17|ajax|getafe",
-        "market": "O35",
-        "reason": "same_fixture_or_correlated_outcome",
+        "fixture": "2026-12-17|fclugano|sinttruiden",
+        "market": "B",
+        "reason": "previously_published_selection",
         "selectedMarket": "H"
+      },
+      {
+        "fixture": "2026-12-17|gent|skbrann",
+        "selectionId": "v40:f69cc12867745f040afd",
+        "market": "U25",
+        "group": "high",
+        "reason": "selected"
       },
       {
         "fixture": "2026-12-17|fkboracbanjaluka|rigafc",
@@ -6109,6 +6049,18 @@
         "fixture": "2026-12-17|fkboracbanjaluka|rigafc",
         "market": "B",
         "reason": "previously_published_selection",
+        "selectedMarket": "U25"
+      },
+      {
+        "fixture": "2026-12-17|gent|skbrann",
+        "market": "B",
+        "reason": "same_fixture_or_correlated_outcome",
+        "selectedMarket": "U25"
+      },
+      {
+        "fixture": "2026-12-17|panathinaikosfc|brightonandhovealbion",
+        "market": "H",
+        "reason": "same_fixture_or_correlated_outcome",
         "selectedMarket": "U25"
       }
     ]

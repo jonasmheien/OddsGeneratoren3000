@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-17T17:58:17.350564+00:00",
+  "generatedAt": "2026-12-17T19:46:44.821075+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 259,
+    "total": 261,
     "wins": 81,
     "losses": 128,
     "settled": 209,
     "voids": 0,
     "unverified": 37,
-    "pending": 13,
+    "pending": 15,
     "hitRatePct": 38.8
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 134,
+      "total": 136,
       "wins": 28,
       "losses": 86,
       "settled": 114,
       "voids": 0,
       "unverified": 14,
-      "pending": 6,
+      "pending": 8,
       "hitRatePct": 24.6
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 6,
+          "total": 8,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 6,
+          "pending": 8,
           "hitRatePct": null
         },
         "watch": {
@@ -1100,6 +1100,36 @@
     }
   ],
   "tips": [
+    {
+      "id": "1c32539690e893a5578e7ec9",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "Panathinaikos FC",
+      "away": "Brighton and Hove Albion",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.25,
+      "firstPublishedAt": "2026-12-17T19:46:44.751000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "6b531b1b9a9b924c256eaa03",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "Gent",
+      "away": "SK Brann",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.32,
+      "firstPublishedAt": "2026-12-17T19:46:44.751000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "861de6a9dd42f325636ff0de",
       "editionDate": "2026-12-17",
@@ -6434,18 +6464,6 @@
   "resultFeed": {
     "state": "checked",
     "sources": [
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
       {
         "provider": "football-data.org",
         "state": "checked",
