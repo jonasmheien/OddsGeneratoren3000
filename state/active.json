@@ -211,7 +211,14 @@
       "publicationKey": "2026-12-17|universitateacraiova|fccopenhagen",
       "selectionId": "v40:58ecc2aa2a1070d81c2c",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 3
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-17&toDate=2026-12-18&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050411"
       }
     },
     {
@@ -246,7 +253,14 @@
       "publicationKey": "2026-12-17|panathinaikosfc|brightonandhovealbion",
       "selectionId": "v40:1a3922b8527c43af4073",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 1
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-17&toDate=2026-12-18&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050406"
       }
     },
     {
@@ -281,7 +295,14 @@
       "publicationKey": "2026-12-17|pafosfc|hearts",
       "selectionId": "v40:4801060c9c8b7eebd98d",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 2
+        },
+        "source": "UEFA",
+        "sourceUrl": "https://match.uefa.com/v5/matches?competitionId=2019&seasonYear=2027&fromDate=2026-12-17&toDate=2026-12-18&order=ASC&limit=100&offset=0",
+        "sourceMatchId": "uefa:2050407"
       }
     },
     {
@@ -6066,6 +6087,6 @@
     ]
   },
   "editionDate": "2026-12-17",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-17T22:11:38.679714+00:00",
   "editionLocked": true
 }
