@@ -1,12 +1,12 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-15T10:08:31.119430+00:00",
-  "checkedAt": "2026-12-17T16:12:18.471900+00:00",
-  "checkedHour": "2026-12-17T16:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-17T17:57:10.249251+00:00",
+  "checkedAt": "2026-12-17T17:58:22.497718+00:00",
+  "checkedHour": "2026-12-17T17:00:00+00:00",
   "targetDate": "2026-12-17",
   "reason": "ready",
   "editionDate": "2026-12-17",
-  "editionGeneratedAt": "2026-12-17T00:14:34.089477+00:00",
+  "editionGeneratedAt": "2026-12-17T17:57:10.249251+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-17",
     "reason": "ready",
@@ -21,7 +21,7 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 33,
+        "read": 69,
         "matched": 5,
         "failedDates": []
       },
@@ -32,13 +32,13 @@
     "requestedLeagues": [
       "soccer_uefa_europa_conference_league"
     ],
-    "oddsCreditsRemaining": 375,
+    "oddsCreditsRemaining": 373,
     "budget": {
-      "remaining": 375,
-      "checkedAt": "2026-12-17T00:14:34.089477+00:00",
+      "remaining": 373,
+      "checkedAt": "2026-12-17T17:57:10.249251+00:00",
       "dailyCredits": {
-        "core": 2,
-        "requests": 2,
+        "core": 4,
+        "requests": 3,
         "extra": 2
       },
       "dailyLimits": {
@@ -46,12 +46,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-17T00:14:34.089477+00:00",
-    "runId": "49939360202"
+    "checkedAt": "2026-12-17T17:57:10.249251+00:00",
+    "runId": "50119864163"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-06",
@@ -118,11 +118,23 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "UEFA",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-17T16:12:14.770102+00:00",
+    "checkedAt": "2026-12-17T17:58:17.350564+00:00",
     "unresolved": 37,
-    "pending": 10
+    "pending": 13
   }
 }

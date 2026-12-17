@@ -7729,7 +7729,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:3c293caf5f59afaaa0c7c75137297798",
@@ -7804,7 +7805,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:41c7087b2fc732932a7f4fb1fbe9c949",
@@ -7886,7 +7888,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:161d35ff6d6df7a6b38137769b10291a",
@@ -7908,7 +7911,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:01a9f8664d7b121d0754ff42b160d224",
@@ -7952,7 +7956,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:487f146cdc481d4c4c0c0673d4d419a1",
@@ -7996,7 +8001,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "562006",
@@ -8955,6 +8961,72 @@
       "publicationRevision": "19a42f213adb655f08f8fc12",
       "sourceIds": [
         "odds:1bd7aa1e3f60563a1a32de29f80587e9"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:3c1656f648edd2a10ed8707c55655af2",
+      "home": "FC Lugano",
+      "away": "Sint Truiden",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.3,
+      "id": "063860e9e48eb2af4a042fe1",
+      "selectionKey": "2026-12-17|fclugano|sinttruiden|H",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T17:58:17.276000+00:00",
+      "publicationRevision": "9a0f5a27e18e32fef3e3fd80",
+      "sourceIds": [
+        "odds:3c1656f648edd2a10ed8707c55655af2"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:a0238702c5db76bd4be4524c5416f7e3",
+      "home": "FK Jablonec",
+      "away": "FC Iberia 1999",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.3,
+      "id": "861de6a9dd42f325636ff0de",
+      "selectionKey": "2026-12-17|fkjablonec|fciberia1999|H",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T17:58:17.276000+00:00",
+      "publicationRevision": "9a0f5a27e18e32fef3e3fd80",
+      "sourceIds": [
+        "odds:a0238702c5db76bd4be4524c5416f7e3"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:227b2860f45200bd1ffd98bf92f1b785",
+      "home": "Ajax",
+      "away": "Getafe",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.47,
+      "id": "9779ff879494a311b31fff26",
+      "selectionKey": "2026-12-17|ajax|getafe|H",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T17:58:17.276000+00:00",
+      "publicationRevision": "9a0f5a27e18e32fef3e3fd80",
+      "sourceIds": [
+        "odds:227b2860f45200bd1ffd98bf92f1b785"
       ],
       "result": {
         "status": "scheduled"
