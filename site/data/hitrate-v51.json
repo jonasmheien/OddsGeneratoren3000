@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-17T22:11:38.679714+00:00",
+  "generatedAt": "2026-12-17T23:34:21.235667+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 261,
@@ -8,8 +8,8 @@
     "losses": 131,
     "settled": 213,
     "voids": 0,
-    "unverified": 37,
-    "pending": 11,
+    "unverified": 48,
+    "pending": 0,
     "hitRatePct": 38.5
   },
   "categories": {
@@ -20,8 +20,8 @@
       "losses": 23,
       "settled": 65,
       "voids": 0,
-      "unverified": 23,
-      "pending": 6,
+      "unverified": 29,
+      "pending": 0,
       "hitRatePct": 64.6
     },
     "high": {
@@ -31,8 +31,8 @@
       "losses": 88,
       "settled": 117,
       "voids": 0,
-      "unverified": 14,
-      "pending": 5,
+      "unverified": 19,
+      "pending": 0,
       "hitRatePct": 24.8
     },
     "watch": {
@@ -57,8 +57,8 @@
           "losses": 1,
           "settled": 1,
           "voids": 0,
-          "unverified": 0,
-          "pending": 6,
+          "unverified": 6,
+          "pending": 0,
           "hitRatePct": 0.0
         },
         "high": {
@@ -67,8 +67,8 @@
           "losses": 2,
           "settled": 3,
           "voids": 0,
-          "unverified": 0,
-          "pending": 5,
+          "unverified": 5,
+          "pending": 0,
           "hitRatePct": 33.3
         },
         "watch": {
@@ -1134,7 +1134,7 @@
       "price": 2.32,
       "firstPublishedAt": "2026-12-17T19:46:44.751000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1149,7 +1149,7 @@
       "price": 1.3,
       "firstPublishedAt": "2026-12-17T17:58:17.276000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1164,7 +1164,7 @@
       "price": 2.3,
       "firstPublishedAt": "2026-12-17T17:58:17.276000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1223,7 +1223,7 @@
       "price": 1.21,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1238,7 +1238,7 @@
       "price": 2.21,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1275,7 +1275,7 @@
       "price": 1.18,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1290,7 +1290,7 @@
       "price": 1.22,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1305,7 +1305,7 @@
       "price": 2.26,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1320,7 +1320,7 @@
       "price": 1.15,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1335,7 +1335,7 @@
       "price": 2.22,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1350,7 +1350,7 @@
       "price": 1.18,
       "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6501,23 +6501,11 @@
       {
         "provider": "UEFA",
         "state": "checked",
-        "matchedFixtures": 4,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 4
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
