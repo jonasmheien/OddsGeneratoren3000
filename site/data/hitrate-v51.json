@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-15T07:38:38.695659+00:00",
+  "generatedAt": "2026-12-17T00:15:52.293355+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 246,
+    "total": 256,
     "wins": 81,
     "losses": 128,
     "settled": 209,
     "voids": 0,
     "unverified": 37,
-    "pending": 0,
+    "pending": 10,
     "hitRatePct": 38.8
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 87,
+      "total": 92,
       "wins": 42,
       "losses": 22,
       "settled": 64,
       "voids": 0,
       "unverified": 23,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 65.6
     },
     "high": {
       "label": "High Risk",
-      "total": 128,
+      "total": 133,
       "wins": 28,
       "losses": 86,
       "settled": 114,
       "voids": 0,
       "unverified": 14,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 24.6
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-17",
+      "categories": {
+        "safe": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-14",
       "categories": {
@@ -1065,6 +1100,156 @@
     }
   ],
   "tips": [
+    {
+      "id": "4809a9ca5a56470753f0c507",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "Universitatea Craiova",
+      "away": "FC Copenhagen",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.4,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "97734af0d90de466dc3cb76b",
+      "editionDate": "2026-12-17",
+      "category": "safe",
+      "home": "SC Braga",
+      "away": "KF Egnatia",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.21,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "f5dc964b55f53a7db7aa7fdc",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.21,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "372eca5f292c8444aa595bed",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "Pafos FC",
+      "away": "Hearts",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.3,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "fd31ba44d3abfa1b4f254805",
+      "editionDate": "2026-12-17",
+      "category": "safe",
+      "home": "Inter Club d'Escaldes",
+      "away": "AGF Aarhus",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.18,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "27f828442226b922af20ebe7",
+      "editionDate": "2026-12-17",
+      "category": "safe",
+      "home": "FK Kauno Žalgiris",
+      "away": "SC Freiburg",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.22,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "a53fe740bd0033a6b34d8497",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "FK Borac Banja Luka",
+      "away": "Riga FC",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.26,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "7a5bccdc88bd9eb8e9cb1c22",
+      "editionDate": "2026-12-17",
+      "category": "safe",
+      "home": "FC Twente Enschede",
+      "away": "FC Kairat",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.15,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "d0ce272b6c4d6a9aed8205a4",
+      "editionDate": "2026-12-17",
+      "category": "high",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.22,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "549da2f82c0010c0cbbb78f0",
+      "editionDate": "2026-12-17",
+      "category": "safe",
+      "home": "Atalanta BC",
+      "away": "Mjällby AIF",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.18,
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "d6b99e408fef1cce2c094d55",
       "editionDate": "2026-12-14",
@@ -6207,7 +6392,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 3,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -6223,19 +6408,19 @@
         "error": null
       },
       {
-        "provider": "football-data.org",
+        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
       {
-        "provider": "Sportmonks",
+        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 3
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,

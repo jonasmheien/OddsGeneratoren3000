@@ -519,7 +519,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "559638",
@@ -604,7 +604,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "565852",
@@ -1999,7 +1999,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:bf796f8b2085a46e0be2b6c6ece5c340",
@@ -2115,7 +2115,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:4288fbe018e6e6fb223e389bcf3e57dd",
@@ -2138,7 +2138,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "560639",
@@ -2193,7 +2193,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "559633",
@@ -2278,7 +2278,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-16"
+      "lastHistoricalCheckDay": "2026-12-17"
     },
     {
       "matchId": "odds:0d2e199bfba0db42871696c10037bad3",
@@ -8738,6 +8738,226 @@
         "sourceMatchId": "558497"
       },
       "settledAt": "2026-12-15T07:38:38.695659+00:00"
+    },
+    {
+      "matchId": "odds:85570e402012366d07aac06816743d91",
+      "home": "FK Kauno Žalgiris",
+      "away": "SC Freiburg",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.22,
+      "id": "27f828442226b922af20ebe7",
+      "selectionKey": "2026-12-17|fkkaunozalgiris|scfreiburg|B",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:85570e402012366d07aac06816743d91"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:41479351149319309a91b42fafd352b6",
+      "home": "Pafos FC",
+      "away": "Hearts",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.3,
+      "id": "372eca5f292c8444aa595bed",
+      "selectionKey": "2026-12-17|pafosfc|hearts|H",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:41479351149319309a91b42fafd352b6"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:250ed6ff49707e9c39e57916d695d6e7",
+      "home": "Universitatea Craiova",
+      "away": "FC Copenhagen",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.4,
+      "id": "4809a9ca5a56470753f0c507",
+      "selectionKey": "2026-12-17|universitateacraiova|fccopenhagen|H",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:250ed6ff49707e9c39e57916d695d6e7"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:6dc9acb91f2df51f94f63a8ddc2a6b3f",
+      "home": "Atalanta BC",
+      "away": "Mjällby AIF",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.18,
+      "id": "549da2f82c0010c0cbbb78f0",
+      "selectionKey": "2026-12-17|atalantabc|mjallbyaif|H",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:6dc9acb91f2df51f94f63a8ddc2a6b3f"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:769ad7f91029eea484eeac72017fe866",
+      "home": "FC Twente Enschede",
+      "away": "FC Kairat",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.15,
+      "id": "7a5bccdc88bd9eb8e9cb1c22",
+      "selectionKey": "2026-12-17|fctwenteenschede|fckairat|H",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:769ad7f91029eea484eeac72017fe866"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:1540d70c35405743fea662bf56aecd3b",
+      "home": "SC Braga",
+      "away": "KF Egnatia",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.21,
+      "id": "97734af0d90de466dc3cb76b",
+      "selectionKey": "2026-12-17|scbraga|kfegnatia|H",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:1540d70c35405743fea662bf56aecd3b"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:c4529f036d46ff186e78e6caad4e0852",
+      "home": "FK Borac Banja Luka",
+      "away": "Riga FC",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.26,
+      "id": "a53fe740bd0033a6b34d8497",
+      "selectionKey": "2026-12-17|fkboracbanjaluka|rigafc|U25",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:c4529f036d46ff186e78e6caad4e0852"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:9ad4edc5fa3c819130b3664c02160aff",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.22,
+      "id": "d0ce272b6c4d6a9aed8205a4",
+      "selectionKey": "2026-12-17|fcmidtjylland|hajduksplit|U25",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:9ad4edc5fa3c819130b3664c02160aff"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:5d6ee5c808bd63367280e97a4d7c4c5a",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.21,
+      "id": "f5dc964b55f53a7db7aa7fdc",
+      "selectionKey": "2026-12-17|redstarbelgrade|trabzonspor|H",
+      "category": "high",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:5d6ee5c808bd63367280e97a4d7c4c5a"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:1bd7aa1e3f60563a1a32de29f80587e9",
+      "home": "Inter Club d'Escaldes",
+      "away": "AGF Aarhus",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.18,
+      "id": "fd31ba44d3abfa1b4f254805",
+      "selectionKey": "2026-12-17|interclubdescaldes|agfaarhus|O15",
+      "category": "safe",
+      "editionDate": "2026-12-17",
+      "firstPublishedAt": "2026-12-17T00:15:52.199000+00:00",
+      "publicationRevision": "19a42f213adb655f08f8fc12",
+      "sourceIds": [
+        "odds:1bd7aa1e3f60563a1a32de29f80587e9"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

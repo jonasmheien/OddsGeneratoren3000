@@ -1,0 +1,2495 @@
+{
+  "version": 3,
+  "recommendations": [
+    {
+      "matchId": "558496",
+      "home": "Juventus",
+      "away": "Monza",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "homeCrest": "https://crests.football-data.org/109.png",
+      "awayCrest": "https://crests.football-data.org/5911.png",
+      "leagueCrest": "https://crests.football-data.org/c111.png",
+      "market": "B",
+      "label": "Borteseier",
+      "marketType": "winner",
+      "category": "high",
+      "price": 7.9,
+      "bookmakers": 24,
+      "oddsSource": "The Odds API · bookmaker-median",
+      "oddsUpdatedAt": "2026-12-14T05:42:35Z",
+      "probability": 0.2572,
+      "modelEdge": 0.0511,
+      "score": 5.11,
+      "probabilitySource": "uncalibrated_sensitivity_v20",
+      "evidenceLevel": "konservativt_scenario_ikke_validert",
+      "formHome": "WLWDWLWLDWLDWW",
+      "formAway": "WLWLLLLWLWLDLL",
+      "formSample": [
+        14,
+        14
+      ],
+      "rationale": [
+        "Statistisk scenario: 13.3 % etter usikkerhetsjustering",
+        "Beregnet verdi i scenarioet: +5.1 % (ikke historisk validert)",
+        "Nullpunkt i odds: 7.52 · pris: 7.90",
+        "Historiske resultater per lag: minst 9",
+        "Pris fra 24 bookmaker(e); siste oppdatering kontrolleres"
+      ],
+      "externalSupport": 0,
+      "conservativeProbability": 0.133,
+      "rawProbability": 0.2572,
+      "marketReferenceProbability": 0.1198,
+      "conservativeEdge": 0.0511,
+      "breakEvenOdds": 7.52,
+      "scenarioPenalty": 0.0664,
+      "valueEvidence": "foreløpig_estimat_ikke_validert",
+      "referenceMethod": "margin_normalized",
+      "sampleSize": 9,
+      "externalDisagreements": 0,
+      "sourceAgeHours": 0,
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "away"
+      },
+      "fixtureKey": "2026-12-14|juventus|monza",
+      "qualificationTier": "qualified",
+      "publicationKey": "2026-12-14|juventus|monza",
+      "selectionId": "v40:93dc83b75e1f740b862f",
+      "result": {
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-13&dateTo=2026-12-16",
+        "sourceMatchId": "558496"
+      }
+    }
+  ],
+  "safeBets": [],
+  "highRisk": [
+    {
+      "matchId": "558496",
+      "home": "Juventus",
+      "away": "Monza",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "homeCrest": "https://crests.football-data.org/109.png",
+      "awayCrest": "https://crests.football-data.org/5911.png",
+      "leagueCrest": "https://crests.football-data.org/c111.png",
+      "market": "B",
+      "label": "Borteseier",
+      "marketType": "winner",
+      "category": "high",
+      "price": 7.9,
+      "bookmakers": 24,
+      "oddsSource": "The Odds API · bookmaker-median",
+      "oddsUpdatedAt": "2026-12-14T05:42:35Z",
+      "probability": 0.2572,
+      "modelEdge": 0.0511,
+      "score": 5.11,
+      "probabilitySource": "uncalibrated_sensitivity_v20",
+      "evidenceLevel": "konservativt_scenario_ikke_validert",
+      "formHome": "WLWDWLWLDWLDWW",
+      "formAway": "WLWLLLLWLWLDLL",
+      "formSample": [
+        14,
+        14
+      ],
+      "rationale": [
+        "Statistisk scenario: 13.3 % etter usikkerhetsjustering",
+        "Beregnet verdi i scenarioet: +5.1 % (ikke historisk validert)",
+        "Nullpunkt i odds: 7.52 · pris: 7.90",
+        "Historiske resultater per lag: minst 9",
+        "Pris fra 24 bookmaker(e); siste oppdatering kontrolleres"
+      ],
+      "externalSupport": 0,
+      "conservativeProbability": 0.133,
+      "rawProbability": 0.2572,
+      "marketReferenceProbability": 0.1198,
+      "conservativeEdge": 0.0511,
+      "breakEvenOdds": 7.52,
+      "scenarioPenalty": 0.0664,
+      "valueEvidence": "foreløpig_estimat_ikke_validert",
+      "referenceMethod": "margin_normalized",
+      "sampleSize": 9,
+      "externalDisagreements": 0,
+      "sourceAgeHours": 0,
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "away"
+      },
+      "fixtureKey": "2026-12-14|juventus|monza",
+      "qualificationTier": "qualified",
+      "publicationKey": "2026-12-14|juventus|monza",
+      "selectionId": "v40:93dc83b75e1f740b862f",
+      "result": {
+        "status": "won",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-13&dateTo=2026-12-16",
+        "sourceMatchId": "558496"
+      }
+    },
+    {
+      "matchId": "558497",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "league": "Serie A",
+      "market": "B",
+      "marketType": "match_result",
+      "label": "Borteseier",
+      "price": 4.2,
+      "bookmakers": 24,
+      "oddsUpdatedAt": "2026-12-14T05:42:35Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.2928,
+      "category": "high",
+      "qualificationTier": "model",
+      "_candidateType": "model",
+      "rationale": [
+        "Modellkandidat: 29 % formanslag mot 23 % fra bookmakerodds.",
+        "Ikke historisk kalibrert eller godkjent som dokumentert verdiobjekt."
+      ],
+      "fixtureKey": "2026-12-14|atalanta|genoa",
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "away"
+      },
+      "publicationKey": "2026-12-14|atalanta|genoa",
+      "selectionId": "v40:dcfacb95d420e3a12fa2",
+      "result": {
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 0
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-13&dateTo=2026-12-16",
+        "sourceMatchId": "558497"
+      }
+    }
+  ],
+  "coverage": {
+    "upcomingMatches": 5,
+    "matchedOdds": 2,
+    "withModel": 5,
+    "oddsWithVerifiedForm": 2,
+    "nationalWithModel": 0,
+    "externalPredictions": 2,
+    "webPredictions": 2,
+    "manualPredictions": 0,
+    "apiPredictions": 0,
+    "safeFound": 0,
+    "highFound": 2,
+    "targetPerCategory": [
+      3,
+      5
+    ],
+    "qualified": 1
+  },
+  "sources": [
+    {
+      "name": "football-data.org",
+      "role": "Kampdata og form",
+      "state": "connected"
+    },
+    {
+      "name": "The Odds API",
+      "role": "Bookmakerodds",
+      "state": "connected"
+    },
+    {
+      "name": "API-Football Predictions",
+      "role": "Uavhengig modell",
+      "state": "not_connected"
+    },
+    {
+      "name": "Vitibet",
+      "role": "Fotballtips sammenholdt med verifisert lagform",
+      "state": "connected"
+    },
+    {
+      "name": "Eksterne prognoser",
+      "role": "Kildeangitte, manuelt innlagte vurderinger",
+      "state": "not_connected"
+    },
+    {
+      "name": "Sportmonks",
+      "role": "Verifisert kampform og oppsett i Danmark og Skottland",
+      "state": "connected"
+    }
+  ],
+  "visualAssets": {
+    "licensedCrests": false
+  },
+  "qualityGate": {
+    "minimumFormMatchesPerTeam": 5,
+    "minimumSpecialStatisticsPerTeam": 8,
+    "maximumOddsAgeHours": 6,
+    "oneBookmakerRequiresSamples": 8,
+    "minimumConservativeScenarioEdge": 0.02,
+    "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
+  },
+  "generatedAt": "2026-12-14T05:42:06.034455+00:00",
+  "localDate": "2026-12-14",
+  "dataStatus": {
+    "fixtures": "ok",
+    "odds": "ok",
+    "teamFormRequests": 0,
+    "fixtureCount": 599,
+    "sportmonks": {
+      "state": "ok",
+      "matches": 132,
+      "finished": 132,
+      "upcoming": 0,
+      "pages": 8,
+      "error": null
+    },
+    "matchdayDiscovery": {
+      "targetDate": "2026-12-14",
+      "catalogAvailable": true,
+      "matchesBySport": {
+        "soccer_epl": 1,
+        "soccer_italy_serie_a": 2,
+        "soccer_spain_la_liga": 1,
+        "soccer_portugal_primeira_liga": 1,
+        "soccer_spain_segunda_division": 1
+      },
+      "selected": [
+        "soccer_italy_serie_a",
+        "soccer_epl",
+        "soccer_portugal_primeira_liga",
+        "soccer_spain_la_liga"
+      ],
+      "errors": [],
+      "checkedSports": 14,
+      "failedSports": 0
+    },
+    "internationalSportsSelected": [],
+    "oddsCreditsRemaining": 379,
+    "oddsBudgetLimited": true,
+    "requestedLeagues": [
+      "soccer_italy_serie_a",
+      "soccer_epl",
+      "soccer_portugal_primeira_liga",
+      "soccer_spain_la_liga"
+    ],
+    "oddsMarketKeys": [
+      "h2h",
+      "totals"
+    ],
+    "extraMarketsSkippedQuota": true,
+    "extraEventsLoaded": 0,
+    "successfulOddsRequests": 1,
+    "failedOddsRequests": 0,
+    "oddsEventCount": 2,
+    "oddsBudget": {
+      "remaining": 379,
+      "checkedAt": "2026-12-14T05:42:06.034455+00:00",
+      "dailyCredits": {
+        "core": 6,
+        "requests": 4,
+        "extra": 4
+      },
+      "dailyLimits": {
+        "core": 6,
+        "preview": 2,
+        "extra": 4
+      },
+      "cacheHits": 1,
+      "denied": [
+        "core"
+      ],
+      "uncertainCredits": 0
+    },
+    "oddsFirstFixtures": 0,
+    "externalPredictionsStatus": "not_configured",
+    "vitibet": {
+      "state": "ok",
+      "read": 39,
+      "matched": 2,
+      "failedDates": []
+    },
+    "coverageByLeague": {
+      "SA": {
+        "upcoming": 2,
+        "withOdds": 2,
+        "withModel": 2,
+        "eligible": 1
+      },
+      "PD": {
+        "upcoming": 1,
+        "withOdds": 0,
+        "withModel": 1,
+        "eligible": 0
+      },
+      "PL": {
+        "upcoming": 1,
+        "withOdds": 0,
+        "withModel": 1,
+        "eligible": 0
+      },
+      "PPL": {
+        "upcoming": 1,
+        "withOdds": 0,
+        "withModel": 1,
+        "eligible": 0
+      }
+    },
+    "analysisReadiness": {
+      "upcoming": 5,
+      "matchedOdds": 2,
+      "withModel": 5,
+      "recommended": 1,
+      "safe": 0,
+      "highRisk": 2,
+      "message": "analysert"
+    }
+  },
+  "errors": [],
+  "method": "Konservativ ikke-kalibrert Poisson-baseline fra siste inntil 6 registrerte resultater. Screening er en hypotese, ikke dokumentert positiv forventningsverdi.",
+  "matches": [
+    {
+      "id": "558497",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "leagueCrest": "https://crests.football-data.org/c111.png",
+      "homeCrest": "https://crests.football-data.org/102.png",
+      "awayCrest": "https://crests.football-data.org/107.png",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "homeAliases": [
+        "Atalanta BC"
+      ],
+      "awayAliases": [
+        "Genoa CFC"
+      ],
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "status": "TIMED",
+      "formHome": "DWDWLDDLWLLLWW",
+      "formAway": "DLWLWWWLWLDLLL",
+      "formMatchesHome": [
+        {
+          "matchId": "558504",
+          "source": "football-data.org",
+          "sourceMatchId": "558504",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-12-06T14:00:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 110,
+            "name": "SS Lazio"
+          },
+          "awayTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "analyzedTeamId": 102,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "SS Lazio",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558516",
+          "source": "football-data.org",
+          "sourceMatchId": "558516",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-30T17:30:00Z",
+          "localDate": "2026-11-30",
+          "homeTeam": {
+            "id": 5890,
+            "name": "US Lecce"
+          },
+          "awayTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 102,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "US Lecce",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558520",
+          "source": "football-data.org",
+          "sourceMatchId": "558520",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-22T19:45:00Z",
+          "localDate": "2026-11-22",
+          "homeTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "awayTeam": {
+            "id": 108,
+            "name": "FC Internazionale Milano"
+          },
+          "homeGoals": 4,
+          "awayGoals": 4,
+          "analyzedTeamId": 102,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Internazionale Milano",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558538",
+          "source": "football-data.org",
+          "sourceMatchId": "558538",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-08T14:00:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "awayTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 102,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "AC Monza",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558545",
+          "source": "football-data.org",
+          "sourceMatchId": "558545",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-02T19:45:00Z",
+          "localDate": "2026-11-02",
+          "homeTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "awayTeam": {
+            "id": 112,
+            "name": "Parma Calcio 1913"
+          },
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "analyzedTeamId": 102,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "Parma Calcio 1913",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "558499",
+          "source": "football-data.org",
+          "sourceMatchId": "558499",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-12-06T11:30:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 107,
+            "name": "Genoa CFC"
+          },
+          "awayTeam": {
+            "id": 586,
+            "name": "Torino FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "analyzedTeamId": 107,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Torino FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558518",
+          "source": "football-data.org",
+          "sourceMatchId": "558518",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-28T19:45:00Z",
+          "localDate": "2026-11-28",
+          "homeTeam": {
+            "id": 108,
+            "name": "FC Internazionale Milano"
+          },
+          "awayTeam": {
+            "id": 107,
+            "name": "Genoa CFC"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 107,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "FC Internazionale Milano",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558524",
+          "source": "football-data.org",
+          "sourceMatchId": "558524",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-22T14:00:00Z",
+          "localDate": "2026-11-22",
+          "homeTeam": {
+            "id": 471,
+            "name": "US Sassuolo Calcio"
+          },
+          "awayTeam": {
+            "id": 107,
+            "name": "Genoa CFC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "analyzedTeamId": 107,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "US Sassuolo Calcio",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558536",
+          "source": "football-data.org",
+          "sourceMatchId": "558536",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-08T14:00:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 107,
+            "name": "Genoa CFC"
+          },
+          "awayTeam": {
+            "id": 98,
+            "name": "AC Milan"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 107,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "AC Milan",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558540",
+          "source": "football-data.org",
+          "sourceMatchId": "558540",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-01T17:00:00Z",
+          "localDate": "2026-11-01",
+          "homeTeam": {
+            "id": 5890,
+            "name": "US Lecce"
+          },
+          "awayTeam": {
+            "id": 107,
+            "name": "Genoa CFC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 107,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "US Lecce",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.4608,
+          "U": 0.2464,
+          "B": 0.2928,
+          "O25": 0.5372,
+          "U25": 0.4628,
+          "O35": 0.3143,
+          "BTTS": 0.5643,
+          "O15": 0.774,
+          "U15": 0.226,
+          "U35": 0.6853,
+          "BTTSN": 0.4357,
+          "THO05": 0.7981,
+          "THU05": 0.2019,
+          "THO15": 0.4751,
+          "THU15": 0.5249,
+          "THO25": 0.2166,
+          "THU25": 0.7834,
+          "TAO05": 0.7077,
+          "TAU05": 0.2923,
+          "TAO15": 0.3482,
+          "TAU15": 0.6518,
+          "TAO25": 0.1271,
+          "TAU25": 0.8729,
+          "H1O05": 0.8101,
+          "H1O15": 0.4946,
+          "H1U15": 0.5054
+        },
+        "expectedGoals": [
+          1.6,
+          1.23
+        ],
+        "sample": [
+          14,
+          14
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          9.51,
+          9.46
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {
+        "H": {
+          "price": 1.82,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "marathonbet"
+        },
+        "B": {
+          "price": 4.2,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "betclic_fr"
+        },
+        "U": {
+          "price": 3.8,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "winamax_de"
+        },
+        "O25": {
+          "price": 1.7,
+          "source": "The Odds API · bookmaker-median",
+          "books": 13,
+          "lastUpdated": "2026-12-14T05:42:27Z",
+          "sampleBook": "marathonbet"
+        },
+        "U25": {
+          "price": 2.14,
+          "source": "The Odds API · bookmaker-median",
+          "books": 13,
+          "lastUpdated": "2026-12-14T05:42:27Z",
+          "sampleBook": "leovegas_se"
+        }
+      },
+      "predictions": [
+        {
+          "source": "Vitibet",
+          "entry": "web",
+          "market": "H",
+          "probabilities": {
+            "H": 0.5
+          },
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1550227",
+          "observedAt": "2026-12-14T05:42:06.034455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "558496",
+      "league": "Serie A",
+      "leagueCode": "SA",
+      "leagueCrest": "https://crests.football-data.org/c111.png",
+      "homeCrest": "https://crests.football-data.org/109.png",
+      "awayCrest": "https://crests.football-data.org/5911.png",
+      "home": "Juventus",
+      "away": "Monza",
+      "homeAliases": [
+        "Juventus FC"
+      ],
+      "awayAliases": [
+        "AC Monza"
+      ],
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "status": "TIMED",
+      "formHome": "WLWDWLWLDWLDWW",
+      "formAway": "WLWLLLLWLWLDLL",
+      "formMatchesHome": [
+        {
+          "matchId": "558500",
+          "source": "football-data.org",
+          "sourceMatchId": "558500",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-12-06T17:00:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 109,
+            "name": "Juventus FC"
+          },
+          "awayTeam": {
+            "id": 115,
+            "name": "Udinese Calcio"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 109,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Udinese Calcio",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558511",
+          "source": "football-data.org",
+          "sourceMatchId": "558511",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-29T19:45:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 7397,
+            "name": "Como 1907"
+          },
+          "awayTeam": {
+            "id": 109,
+            "name": "Juventus FC"
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "analyzedTeamId": 109,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Como 1907",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558521",
+          "source": "football-data.org",
+          "sourceMatchId": "558521",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-22T11:30:00Z",
+          "localDate": "2026-11-22",
+          "homeTeam": {
+            "id": 109,
+            "name": "Juventus FC"
+          },
+          "awayTeam": {
+            "id": 454,
+            "name": "Venezia FC"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 109,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Venezia FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558529",
+          "source": "football-data.org",
+          "sourceMatchId": "558529",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-08T19:45:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 99,
+            "name": "ACF Fiorentina"
+          },
+          "awayTeam": {
+            "id": 109,
+            "name": "Juventus FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "analyzedTeamId": 109,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "ACF Fiorentina",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558547",
+          "source": "football-data.org",
+          "sourceMatchId": "558547",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-01T19:45:00Z",
+          "localDate": "2026-11-01",
+          "homeTeam": {
+            "id": 109,
+            "name": "Juventus FC"
+          },
+          "awayTeam": {
+            "id": 113,
+            "name": "SSC Napoli"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 109,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "SSC Napoli",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "558507",
+          "source": "football-data.org",
+          "sourceMatchId": "558507",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-12-05T14:00:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "awayTeam": {
+            "id": 7397,
+            "name": "Como 1907"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 5911,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Como 1907",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558512",
+          "source": "football-data.org",
+          "sourceMatchId": "558512",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-29T17:00:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 100,
+            "name": "AS Roma"
+          },
+          "awayTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 5911,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "AS Roma",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558519",
+          "source": "football-data.org",
+          "sourceMatchId": "558519",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-23T19:45:00Z",
+          "localDate": "2026-11-23",
+          "homeTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "awayTeam": {
+            "id": 99,
+            "name": "ACF Fiorentina"
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "analyzedTeamId": 5911,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "ACF Fiorentina",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558538",
+          "source": "football-data.org",
+          "sourceMatchId": "558538",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-11-08T14:00:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "awayTeam": {
+            "id": 102,
+            "name": "Atalanta BC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 5911,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "Atalanta BC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "558539",
+          "source": "football-data.org",
+          "sourceMatchId": "558539",
+          "competition": "Serie A",
+          "competitionCode": "SA",
+          "kickoffUtc": "2026-10-31T14:00:00Z",
+          "localDate": "2026-10-31",
+          "homeTeam": {
+            "id": 103,
+            "name": "Bologna FC 1909"
+          },
+          "awayTeam": {
+            "id": 5911,
+            "name": "AC Monza"
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "analyzedTeamId": 5911,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Bologna FC 1909",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.5029,
+          "U": 0.2399,
+          "B": 0.2572,
+          "O25": 0.5415,
+          "U25": 0.4585,
+          "O35": 0.3183,
+          "BTTS": 0.5576,
+          "O15": 0.7773,
+          "U15": 0.2227,
+          "U35": 0.6808,
+          "BTTSN": 0.4424,
+          "THO05": 0.8173,
+          "THU05": 0.1827,
+          "THO15": 0.5068,
+          "THU15": 0.4932,
+          "THO25": 0.2428,
+          "THU25": 0.7572,
+          "TAO05": 0.6834,
+          "TAU05": 0.3166,
+          "TAO15": 0.3192,
+          "TAU15": 0.6808,
+          "TAO25": 0.1099,
+          "TAU25": 0.8901,
+          "H1O05": 0.71,
+          "H1O15": 0.351,
+          "H1U15": 0.649
+        },
+        "expectedGoals": [
+          1.7,
+          1.15
+        ],
+        "sample": [
+          14,
+          14
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          9.49,
+          9.46
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {
+        "H": {
+          "price": 1.37,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "mybookieag"
+        },
+        "B": {
+          "price": 7.9,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "unibet_nl"
+        },
+        "U": {
+          "price": 5.0,
+          "source": "The Odds API · bookmaker-median",
+          "books": 24,
+          "lastUpdated": "2026-12-14T05:42:35Z",
+          "sampleBook": "marathonbet"
+        },
+        "O25": {
+          "price": 1.69,
+          "source": "The Odds API · bookmaker-median",
+          "books": 13,
+          "lastUpdated": "2026-12-14T05:42:27Z",
+          "sampleBook": "mybookieag"
+        },
+        "U25": {
+          "price": 2.16,
+          "source": "The Odds API · bookmaker-median",
+          "books": 13,
+          "lastUpdated": "2026-12-14T05:42:27Z",
+          "sampleBook": "marathonbet"
+        }
+      },
+      "predictions": [
+        {
+          "source": "Vitibet",
+          "entry": "web",
+          "market": "H",
+          "probabilities": {
+            "H": 0.63
+          },
+          "url": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1550231",
+          "observedAt": "2026-12-14T05:42:06.034455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "564778",
+      "league": "Primera Division",
+      "leagueCode": "PD",
+      "leagueCrest": "https://crests.football-data.org/laliga.png",
+      "homeCrest": "https://crests.football-data.org/80.png",
+      "awayCrest": "https://crests.football-data.org/558.png",
+      "home": "Espanyol",
+      "away": "Celta",
+      "homeAliases": [
+        "RCD Espanyol de Barcelona"
+      ],
+      "awayAliases": [
+        "RC Celta de Vigo"
+      ],
+      "kickoff": "2026-12-14T20:00:00+00:00",
+      "status": "TIMED",
+      "formHome": "DDWDWLLDLLWDLLW",
+      "formAway": "LLLDLDWDWDDDLLD",
+      "formMatchesHome": [
+        {
+          "matchId": "564770",
+          "source": "football-data.org",
+          "sourceMatchId": "564770",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-12-04T20:00:00Z",
+          "localDate": "2026-12-04",
+          "homeTeam": {
+            "id": 263,
+            "name": "Deportivo Alavés"
+          },
+          "awayTeam": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "analyzedTeamId": 80,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "Deportivo Alavés",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564763",
+          "source": "football-data.org",
+          "sourceMatchId": "564763",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-30T20:00:00Z",
+          "localDate": "2026-11-30",
+          "homeTeam": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "awayTeam": {
+            "id": 82,
+            "name": "Getafe CF"
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "analyzedTeamId": 80,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Getafe CF",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564748",
+          "source": "football-data.org",
+          "sourceMatchId": "564748",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-20T20:00:00Z",
+          "localDate": "2026-11-20",
+          "homeTeam": {
+            "id": 77,
+            "name": "Athletic Club"
+          },
+          "awayTeam": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 80,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Athletic Club",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564745",
+          "source": "football-data.org",
+          "sourceMatchId": "564745",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-07T15:15:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "awayTeam": {
+            "id": 560,
+            "name": "RC Deportivo La Coruña"
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "analyzedTeamId": 80,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "RC Deportivo La Coruña",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564737",
+          "source": "football-data.org",
+          "sourceMatchId": "564737",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-10-30T20:00:00Z",
+          "localDate": "2026-10-30",
+          "homeTeam": {
+            "id": 94,
+            "name": "Villarreal CF"
+          },
+          "awayTeam": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 80,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Villarreal CF",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "564773",
+          "source": "football-data.org",
+          "sourceMatchId": "564773",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-12-05T20:00:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 81,
+            "name": "FC Barcelona"
+          },
+          "awayTeam": {
+            "id": 558,
+            "name": "RC Celta de Vigo"
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "analyzedTeamId": 558,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "FC Barcelona",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564758",
+          "source": "football-data.org",
+          "sourceMatchId": "564758",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-29T17:30:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 558,
+            "name": "RC Celta de Vigo"
+          },
+          "awayTeam": {
+            "id": 94,
+            "name": "Villarreal CF"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 558,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "Villarreal CF",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564754",
+          "source": "football-data.org",
+          "sourceMatchId": "564754",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-21T20:00:00Z",
+          "localDate": "2026-11-21",
+          "homeTeam": {
+            "id": 86,
+            "name": "Real Madrid CF"
+          },
+          "awayTeam": {
+            "id": 558,
+            "name": "RC Celta de Vigo"
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "analyzedTeamId": 558,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Real Madrid CF",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564742",
+          "source": "football-data.org",
+          "sourceMatchId": "564742",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-11-08T17:30:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 558,
+            "name": "RC Celta de Vigo"
+          },
+          "awayTeam": {
+            "id": 88,
+            "name": "Levante UD"
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "analyzedTeamId": 558,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Levante UD",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "564735",
+          "source": "football-data.org",
+          "sourceMatchId": "564735",
+          "competition": "Primera Division",
+          "competitionCode": "PD",
+          "kickoffUtc": "2026-10-31T15:15:00Z",
+          "localDate": "2026-10-31",
+          "homeTeam": {
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid"
+          },
+          "awayTeam": {
+            "id": 558,
+            "name": "RC Celta de Vigo"
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "analyzedTeamId": 558,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Rayo Vallecano de Madrid",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 15,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 15,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.4354,
+          "U": 0.2898,
+          "B": 0.2748,
+          "O25": 0.3657,
+          "U25": 0.6343,
+          "O35": 0.1722,
+          "BTTS": 0.4268,
+          "O15": 0.6356,
+          "U15": 0.3644,
+          "U35": 0.8272,
+          "BTTSN": 0.5732,
+          "THO05": 0.7106,
+          "THU05": 0.2894,
+          "THO15": 0.3518,
+          "THU15": 0.6482,
+          "THO25": 0.1293,
+          "THU25": 0.8707,
+          "TAO05": 0.6015,
+          "TAU05": 0.3985,
+          "TAO15": 0.2348,
+          "TAU15": 0.7652,
+          "TAO25": 0.0662,
+          "TAU25": 0.9338,
+          "H1O05": 0.5966,
+          "H1O15": 0.2303,
+          "H1U15": 0.7697
+        },
+        "expectedGoals": [
+          1.24,
+          0.92
+        ],
+        "sample": [
+          15,
+          15
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          9.67,
+          9.71
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {},
+      "predictions": []
+    },
+    {
+      "id": "560684",
+      "league": "Premier League",
+      "leagueCode": "PL",
+      "leagueCrest": "https://crests.football-data.org/PL.png",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/73.png",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "homeAliases": [
+        "Hull City AFC"
+      ],
+      "awayAliases": [
+        "Tottenham Hotspur FC"
+      ],
+      "kickoff": "2026-12-14T20:00:00+00:00",
+      "status": "TIMED",
+      "formHome": "WDWWLDDLDLDDWW",
+      "formAway": "DDWWLWWWDLDDLL",
+      "formMatchesHome": [
+        {
+          "matchId": "560678",
+          "source": "football-data.org",
+          "sourceMatchId": "560678",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-12-05T15:00:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 1044,
+            "name": "AFC Bournemouth"
+          },
+          "awayTeam": {
+            "id": 322,
+            "name": "Hull City AFC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "analyzedTeamId": 322,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "AFC Bournemouth",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560664",
+          "source": "football-data.org",
+          "sourceMatchId": "560664",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-12-02T19:30:00Z",
+          "localDate": "2026-12-02",
+          "homeTeam": {
+            "id": 322,
+            "name": "Hull City AFC"
+          },
+          "awayTeam": {
+            "id": 351,
+            "name": "Nottingham Forest FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 322,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Nottingham Forest FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560661",
+          "source": "football-data.org",
+          "sourceMatchId": "560661",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-29T14:05:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 354,
+            "name": "Crystal Palace FC"
+          },
+          "awayTeam": {
+            "id": 322,
+            "name": "Hull City AFC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "analyzedTeamId": 322,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Crystal Palace FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560646",
+          "source": "football-data.org",
+          "sourceMatchId": "560646",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-22T14:00:00Z",
+          "localDate": "2026-11-22",
+          "homeTeam": {
+            "id": 322,
+            "name": "Hull City AFC"
+          },
+          "awayTeam": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 322,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Brighton & Hove Albion FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560640",
+          "source": "football-data.org",
+          "sourceMatchId": "560640",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-07T15:00:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 57,
+            "name": "Arsenal FC"
+          },
+          "awayTeam": {
+            "id": 322,
+            "name": "Hull City AFC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 322,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Arsenal FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "560672",
+          "source": "football-data.org",
+          "sourceMatchId": "560672",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-12-06T16:30:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC"
+          },
+          "awayTeam": {
+            "id": 57,
+            "name": "Arsenal FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 73,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Arsenal FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560662",
+          "source": "football-data.org",
+          "sourceMatchId": "560662",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-12-03T20:00:00Z",
+          "localDate": "2026-12-03",
+          "homeTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC"
+          },
+          "awayTeam": {
+            "id": 63,
+            "name": "Fulham FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 73,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Fulham FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560660",
+          "source": "football-data.org",
+          "sourceMatchId": "560660",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-29T14:05:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 71,
+            "name": "Sunderland AFC"
+          },
+          "awayTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "analyzedTeamId": 73,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Sunderland AFC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560648",
+          "source": "football-data.org",
+          "sourceMatchId": "560648",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-21T15:00:00Z",
+          "localDate": "2026-11-21",
+          "homeTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC"
+          },
+          "awayTeam": {
+            "id": 349,
+            "name": "Ipswich Town FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 73,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Ipswich Town FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "560632",
+          "source": "football-data.org",
+          "sourceMatchId": "560632",
+          "competition": "Premier League",
+          "competitionCode": "PL",
+          "kickoffUtc": "2026-11-07T12:30:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 341,
+            "name": "Leeds United FC"
+          },
+          "awayTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 73,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Leeds United FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.4215,
+          "U": 0.2862,
+          "B": 0.2923,
+          "O25": 0.3839,
+          "U25": 0.6161,
+          "O35": 0.1855,
+          "BTTS": 0.445,
+          "O15": 0.6503,
+          "U15": 0.3497,
+          "U35": 0.8154,
+          "BTTSN": 0.555,
+          "THO05": 0.7106,
+          "THU05": 0.2894,
+          "THO15": 0.3518,
+          "THU15": 0.6482,
+          "THO25": 0.1293,
+          "THU25": 0.8707,
+          "TAO05": 0.6247,
+          "TAU05": 0.3753,
+          "TAO15": 0.2569,
+          "TAU15": 0.7431,
+          "TAO25": 0.0767,
+          "TAU25": 0.9233,
+          "H1O05": 0.6424,
+          "H1O15": 0.2746,
+          "H1U15": 0.7254
+        },
+        "expectedGoals": [
+          1.24,
+          0.98
+        ],
+        "sample": [
+          14,
+          14
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          9.64,
+          9.65
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {},
+      "predictions": []
+    },
+    {
+      "id": "567381",
+      "league": "Primeira Liga",
+      "leagueCode": "PPL",
+      "leagueCrest": "https://crests.football-data.org/PPL.png",
+      "homeCrest": "https://crests.football-data.org/1903.png",
+      "awayCrest": "https://crests.football-data.org/5613.png",
+      "home": "SL Benfica",
+      "away": "Braga",
+      "homeAliases": [
+        "Sport Lisboa e Benfica"
+      ],
+      "awayAliases": [
+        "Sporting Clube de Braga"
+      ],
+      "kickoff": "2026-12-14T20:15:00+00:00",
+      "status": "TIMED",
+      "formHome": "WWWWWWLWWWWWD",
+      "formAway": "WDWWLLLDWLWWD",
+      "formMatchesHome": [
+        {
+          "matchId": "567369",
+          "source": "football-data.org",
+          "sourceMatchId": "567369",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-05T15:30:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 5529,
+            "name": "CD Nacional"
+          },
+          "awayTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "homeGoals": 0,
+          "awayGoals": 4,
+          "analyzedTeamId": 1903,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "CD Nacional",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567360",
+          "source": "football-data.org",
+          "sourceMatchId": "567360",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-30T20:15:00Z",
+          "localDate": "2026-11-30",
+          "homeTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "awayTeam": {
+            "id": 5531,
+            "name": "FC Famalicão"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 1903,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Famalicão",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567355",
+          "source": "football-data.org",
+          "sourceMatchId": "567355",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-08T20:30:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora"
+          },
+          "awayTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "analyzedTeamId": 1903,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "CF Estrela da Amadora",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567342",
+          "source": "football-data.org",
+          "sourceMatchId": "567342",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-02T20:15:00Z",
+          "localDate": "2026-11-02",
+          "homeTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "awayTeam": {
+            "id": 7822,
+            "name": "FC Alverca"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 1903,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Alverca",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567331",
+          "source": "football-data.org",
+          "sourceMatchId": "567331",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-10-26T18:45:00Z",
+          "localDate": "2026-10-26",
+          "homeTeam": {
+            "id": 5530,
+            "name": "CD Santa Clara"
+          },
+          "awayTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 1903,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "CD Santa Clara",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "567372",
+          "source": "football-data.org",
+          "sourceMatchId": "567372",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-05T20:30:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "awayTeam": {
+            "id": 712,
+            "name": "FC Arouca"
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Arouca",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567359",
+          "source": "football-data.org",
+          "sourceMatchId": "567359",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-30T20:15:00Z",
+          "localDate": "2026-11-30",
+          "homeTeam": {
+            "id": 6618,
+            "name": "Casa Pia AC"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "Casa Pia AC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567354",
+          "source": "football-data.org",
+          "sourceMatchId": "567354",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-08T20:30:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 496,
+            "name": "Rio Ave FC"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Rio Ave FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567339",
+          "source": "football-data.org",
+          "sourceMatchId": "567339",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-01T20:30:00Z",
+          "localDate": "2026-11-01",
+          "homeTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "awayTeam": {
+            "id": 5531,
+            "name": "FC Famalicão"
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Famalicão",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567334",
+          "source": "football-data.org",
+          "sourceMatchId": "567334",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-10-25T18:00:00Z",
+          "localDate": "2026-10-25",
+          "homeTeam": {
+            "id": 5529,
+            "name": "CD Nacional"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "CD Nacional",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 13,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 13,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.5584,
+          "U": 0.2322,
+          "B": 0.2094,
+          "O25": 0.5256,
+          "U25": 0.4744,
+          "O35": 0.3034,
+          "BTTS": 0.5247,
+          "O15": 0.7655,
+          "U15": 0.2345,
+          "U35": 0.6964,
+          "BTTSN": 0.4753,
+          "THO05": 0.8314,
+          "THU05": 0.1686,
+          "THO15": 0.5312,
+          "THU15": 0.4688,
+          "THO25": 0.264,
+          "THU25": 0.736,
+          "TAO05": 0.6321,
+          "TAU05": 0.3679,
+          "TAO15": 0.2642,
+          "TAU15": 0.7358,
+          "TAO25": 0.0803,
+          "TAU25": 0.9197,
+          "H1O05": 0.6711,
+          "H1O15": 0.3053,
+          "H1U15": 0.6947
+        },
+        "expectedGoals": [
+          1.78,
+          1.0
+        ],
+        "sample": [
+          13,
+          13
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          8.16,
+          8.39
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {},
+      "predictions": []
+    }
+  ],
+  "scorePredictions": {
+    "games": [
+      {
+        "matchId": "558496",
+        "home": "Juventus",
+        "away": "Monza",
+        "kickoff": "2026-12-14T19:45:00+00:00",
+        "league": "Serie A",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
+        "matchId": "558497",
+        "home": "Atalanta",
+        "away": "Genoa",
+        "kickoff": "2026-12-14T17:30:00+00:00",
+        "league": "Serie A",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
+        "matchId": "564778",
+        "home": "Espanyol",
+        "away": "Celta",
+        "kickoff": "2026-12-14T20:00:00+00:00",
+        "league": "Primera Division",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
+        "matchId": "560684",
+        "home": "Hull City",
+        "away": "Tottenham",
+        "kickoff": "2026-12-14T20:00:00+00:00",
+        "league": "Premier League",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
+        "matchId": "567381",
+        "home": "SL Benfica",
+        "away": "Braga",
+        "kickoff": "2026-12-14T20:15:00+00:00",
+        "league": "Primeira Liga",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      }
+    ],
+    "sourceForecasts": 0,
+    "fixturesWithConsensus": 0,
+    "issues": [],
+    "method": "Lik vekt for ulike, kildeangitte resultattips; krever minst to uavhengige kilder for samlet prognose",
+    "coverageNote": "Forebet, Vitibet, PredictZ og WinDrawWin kan inkluderes ved manuelt registrerte, datostemplede resultattips med kildelenker. Kildeinnholdet kontrolleres ikke automatisk. API-Football krever egen API-nøkkel. Egen modell holdes separat."
+  },
+  "observations": [
+    {
+      "matchId": "558497",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "market": "B",
+      "marketType": "winner",
+      "label": "Borteseier",
+      "price": 4.2,
+      "probability": 0.2928,
+      "oddsUpdatedAt": "2026-12-14T05:42:35Z",
+      "bookmakers": 24,
+      "status": "observation",
+      "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
+    }
+  ],
+  "modelVersion": "2.0-foundation",
+  "qualityAudit": {
+    "screened": 10,
+    "qualified": 1,
+    "topLimit": 5,
+    "observations": 1,
+    "rejections": {
+      "for_lav_konservativ_verdi": 9
+    },
+    "calibrated": false,
+    "method": "Eksplisitt sensitivitetsscenario, markedsforankring og usikkerhetstrekk; ikke validert som konfidensintervall",
+    "coverageLimit": "Tilgjengelige kilde-/bookmakerodds, ikke alle globale markeder",
+    "whyNoPicks": null
+  },
+  "interestingObjects": [],
+  "finalSelection": {
+    "version": 40,
+    "policy": "one_active_selection_per_real_fixture",
+    "rankedRecommendations": false,
+    "mainCategoriesOnly": true,
+    "categories": {
+      "safe": 0,
+      "high": 2,
+      "watch": 0
+    },
+    "target": [
+      3,
+      5
+    ],
+    "shortfalls": {
+      "safe": "For få konfliktfrie, kildebaserte kandidater.",
+      "high": "For få konfliktfrie, kildebaserte kandidater.",
+      "watch": "For få konfliktfrie, kildebaserte kandidater."
+    },
+    "rejected": {
+      "same_fixture_or_correlated_outcome": 1,
+      "previously_published_selection": 1
+    },
+    "trace": [
+      {
+        "fixture": "2026-12-14|juventus|monza",
+        "selectionId": "v40:93dc83b75e1f740b862f",
+        "market": "B",
+        "group": "qualified",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-14|juventus|monza",
+        "market": "B",
+        "reason": "same_fixture_or_correlated_outcome",
+        "selectedMarket": "B"
+      },
+      {
+        "fixture": "2026-12-14|atalanta|genoa",
+        "selectionId": "v40:dcfacb95d420e3a12fa2",
+        "market": "B",
+        "group": "high",
+        "reason": "selected"
+      },
+      {
+        "fixture": "2026-12-14|atalanta|genoa",
+        "market": "B",
+        "reason": "previously_published_selection",
+        "selectedMarket": "B"
+      }
+    ]
+  },
+  "editionDate": "2026-12-14",
+  "resultUpdatedAt": "2026-12-17T00:15:52.029903+00:00",
+  "editionLocked": true
+}

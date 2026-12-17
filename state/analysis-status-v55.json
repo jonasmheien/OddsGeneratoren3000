@@ -2,33 +2,39 @@
   "schemaVersion": 55,
   "attempts": {
     "core": {
-      "targetDate": "2026-12-16",
-      "reason": "no_fixtures",
+      "targetDate": "2026-12-17",
+      "reason": "ready",
       "coverage": {
-        "upcoming": 0,
-        "withOdds": 0,
+        "upcoming": 18,
+        "withOdds": 18,
         "withModel": 0
       },
       "providers": {
         "fixtures": "ok",
-        "odds": "empty",
+        "odds": "ok",
         "sportmonks": "ok",
         "vitibet": {
-          "state": "no_fixtures",
-          "read": 0,
-          "matched": 0,
+          "state": "ok",
+          "read": 33,
+          "matched": 5,
           "failedDates": []
         },
         "catalogAvailable": true,
         "failedEventLists": 0,
         "failedOddsRequests": 0
       },
-      "requestedLeagues": [],
-      "oddsCreditsRemaining": 379,
+      "requestedLeagues": [
+        "soccer_uefa_europa_conference_league"
+      ],
+      "oddsCreditsRemaining": 375,
       "budget": {
-        "remaining": 379,
-        "checkedAt": "2026-12-16T22:38:53.450499+00:00",
-        "dailyCredits": {},
+        "remaining": 375,
+        "checkedAt": "2026-12-17T00:14:34.089477+00:00",
+        "dailyCredits": {
+          "core": 2,
+          "requests": 2,
+          "extra": 2
+        },
         "dailyLimits": {
           "core": 6,
           "preview": 2,
@@ -38,8 +44,8 @@
         "denied": [],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-16T22:38:53.450499+00:00",
-      "runId": "49922933208"
+      "checkedAt": "2026-12-17T00:14:34.089477+00:00",
+      "runId": "49939360202"
     },
     "preview": {
       "targetDate": "2026-12-06",
