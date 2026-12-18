@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-18",
+  "revisions": [
+    {
+      "id": "b985f4f3519e8ffccbef5c8f",
+      "editionGeneratedAt": "2026-12-18T17:44:39.614894+00:00",
+      "recordedAt": "2026-12-18T17:45:57.975Z",
+      "summary": {
+        "total": 2,
+        "qualified": 0,
+        "high": 1,
+        "safe": 1,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 2
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "562021",
+            "home": "West Brom",
+            "away": "Sheffield Utd",
+            "league": "Championship",
+            "kickoff": "2026-12-18T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.59,
+            "probability": 0.2917,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-18T17:45:00Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDWWW",
+              "awayLastFive": "WDDDD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2917,
+              "bookmakerImpliedProbability": 0.2598862997438621,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:026080c40e97796947786400a5843ec9",
+            "home": "Bayern Munich",
+            "away": "Werder Bremen",
+            "league": "Bundesliga",
+            "kickoff": "2026-12-18T19:30:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.25,
+            "probability": 0.7592,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-18T17:44:37Z",
+            "bookmakerCount": 6,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7591522157996148,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}

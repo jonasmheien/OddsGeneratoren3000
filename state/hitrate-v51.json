@@ -9110,6 +9110,50 @@
       "result": {
         "status": "unverified"
       }
+    },
+    {
+      "matchId": "odds:026080c40e97796947786400a5843ec9",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.25,
+      "id": "65058573228edff4ab39fef4",
+      "selectionKey": "2026-12-18|bayern|bremen|O25",
+      "category": "safe",
+      "editionDate": "2026-12-18",
+      "firstPublishedAt": "2026-12-18T17:45:57.975000+00:00",
+      "publicationRevision": "b985f4f3519e8ffccbef5c8f",
+      "sourceIds": [
+        "odds:026080c40e97796947786400a5843ec9"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562021",
+      "home": "West Brom",
+      "away": "Sheffield Utd",
+      "league": "Championship",
+      "kickoff": "2026-12-18T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.59,
+      "id": "de5f2e627fc5a6bfb9622485",
+      "selectionKey": "2026-12-18|westbrom|sheffieldutd|B",
+      "category": "high",
+      "editionDate": "2026-12-18",
+      "firstPublishedAt": "2026-12-18T17:45:57.975000+00:00",
+      "publicationRevision": "b985f4f3519e8ffccbef5c8f",
+      "sourceIds": [
+        "562021"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

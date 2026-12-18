@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-17T23:34:21.235667+00:00",
+  "generatedAt": "2026-12-18T17:45:58.051142+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 261,
+    "total": 263,
     "wins": 82,
     "losses": 131,
     "settled": 213,
     "voids": 0,
     "unverified": 48,
-    "pending": 0,
+    "pending": 2,
     "hitRatePct": 38.5
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 94,
+      "total": 95,
       "wins": 42,
       "losses": 23,
       "settled": 65,
       "voids": 0,
       "unverified": 29,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 64.6
     },
     "high": {
       "label": "High Risk",
-      "total": 136,
+      "total": 137,
       "wins": 29,
       "losses": 88,
       "settled": 117,
       "voids": 0,
       "unverified": 19,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 24.8
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-18",
+      "categories": {
+        "safe": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "categories": {
@@ -1100,6 +1135,36 @@
     }
   ],
   "tips": [
+    {
+      "id": "de5f2e627fc5a6bfb9622485",
+      "editionDate": "2026-12-18",
+      "category": "high",
+      "home": "West Brom",
+      "away": "Sheffield Utd",
+      "kickoff": "2026-12-18T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.59,
+      "firstPublishedAt": "2026-12-18T17:45:57.975000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "65058573228edff4ab39fef4",
+      "editionDate": "2026-12-18",
+      "category": "safe",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.25,
+      "firstPublishedAt": "2026-12-18T17:45:57.975000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "1c32539690e893a5578e7ec9",
       "editionDate": "2026-12-17",
