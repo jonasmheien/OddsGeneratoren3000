@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-18T22:06:57.159793+00:00",
+  "generatedAt": "2026-12-18T22:58:48.705488+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 263,
@@ -8,8 +8,8 @@
     "losses": 132,
     "settled": 214,
     "voids": 0,
-    "unverified": 48,
-    "pending": 1,
+    "unverified": 49,
+    "pending": 0,
     "hitRatePct": 38.3
   },
   "categories": {
@@ -20,8 +20,8 @@
       "losses": 23,
       "settled": 65,
       "voids": 0,
-      "unverified": 29,
-      "pending": 1,
+      "unverified": 30,
+      "pending": 0,
       "hitRatePct": 64.6
     },
     "high": {
@@ -57,8 +57,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 1,
+          "unverified": 1,
+          "pending": 0,
           "hitRatePct": null
         },
         "high": {
@@ -1169,7 +1169,7 @@
       "price": 1.25,
       "firstPublishedAt": "2026-12-18T17:45:57.975000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -6567,7 +6567,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -6577,7 +6577,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
