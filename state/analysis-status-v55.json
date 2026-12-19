@@ -46,41 +46,41 @@
       "runId": "50541684601"
     },
     "preview": {
-      "targetDate": "2026-12-06",
-      "reason": "quota_limited",
+      "targetDate": "2026-12-20",
+      "reason": "source_error",
       "coverage": {
-        "upcoming": 32,
-        "withOdds": 5,
-        "withModel": 30
+        "upcoming": 27,
+        "withOdds": 0,
+        "withModel": 12
       },
       "providers": {
         "fixtures": "ok",
-        "odds": "ok",
+        "odds": "error",
         "sportmonks": "ok",
         "vitibet": {
           "state": "ok",
-          "read": 147,
-          "matched": 11,
+          "read": 97,
+          "matched": 7,
           "failedDates": []
         },
         "catalogAvailable": true,
         "failedEventLists": 0,
-        "failedOddsRequests": 0
+        "failedOddsRequests": 1
       },
       "requestedLeagues": [
-        "soccer_denmark_superliga",
-        "soccer_italy_serie_a"
+        "soccer_italy_serie_a",
+        "soccer_netherlands_eredivisie"
       ],
-      "oddsCreditsRemaining": 463,
+      "oddsCreditsRemaining": 352,
       "budget": {
-        "remaining": 463,
-        "checkedAt": "2026-12-05T22:07:30.949101+00:00",
+        "remaining": 352,
+        "checkedAt": "2026-12-19T22:58:16.676815+00:00",
         "dailyCredits": {
-          "core": 4,
-          "requests": 4,
-          "uncertainCredits": 2,
-          "extra": 4,
-          "preview": 2
+          "core": 6,
+          "requests": 5,
+          "extra": 3,
+          "preview": 2,
+          "uncertainCredits": 2
         },
         "dailyLimits": {
           "core": 6,
@@ -93,8 +93,8 @@
         ],
         "uncertainCredits": 2
       },
-      "checkedAt": "2026-12-05T22:07:30.949101+00:00",
-      "runId": "47575045637"
+      "checkedAt": "2026-12-19T22:58:16.676815+00:00",
+      "runId": "50550791638"
     }
   }
 }
