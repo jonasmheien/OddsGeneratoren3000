@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-18T22:58:48.705488+00:00",
+  "generatedAt": "2026-12-19T17:10:31.443997+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 263,
+    "total": 267,
     "wins": 82,
     "losses": 132,
     "settled": 214,
     "voids": 0,
     "unverified": 49,
-    "pending": 0,
+    "pending": 4,
     "hitRatePct": 38.3
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 137,
+      "total": 141,
       "wins": 29,
       "losses": 89,
       "settled": 118,
       "voids": 0,
       "unverified": 19,
-      "pending": 0,
+      "pending": 4,
       "hitRatePct": 24.6
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-19",
+      "categories": {
+        "safe": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 4,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 4,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "categories": {
@@ -1135,6 +1170,66 @@
     }
   ],
   "tips": [
+    {
+      "id": "9162584712cc355c33cc401b",
+      "editionDate": "2026-12-19",
+      "category": "high",
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "kickoff": "2026-12-19T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 2.34,
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "642893080b6e6f7111534a3e",
+      "editionDate": "2026-12-19",
+      "category": "high",
+      "home": "Sittard",
+      "away": "Sparta",
+      "kickoff": "2026-12-19T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.83,
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "4b20afebc6b54bb6816e525e",
+      "editionDate": "2026-12-19",
+      "category": "high",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "kickoff": "2026-12-19T20:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.53,
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "27afca5baf58cc6bc5b139fb",
+      "editionDate": "2026-12-19",
+      "category": "high",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "kickoff": "2026-12-19T18:00:00+00:00",
+      "market": "U15",
+      "label": "Under 1,5 mål",
+      "price": 3.25,
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "de5f2e627fc5a6bfb9622485",
       "editionDate": "2026-12-18",

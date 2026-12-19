@@ -9162,6 +9162,94 @@
         "sourceMatchId": "562021"
       },
       "settledAt": "2026-12-18T22:06:57.159793+00:00"
+    },
+    {
+      "matchId": "567388",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-19T18:00:00+00:00",
+      "market": "U15",
+      "label": "Under 1,5 mål",
+      "price": 3.25,
+      "id": "27afca5baf58cc6bc5b139fb",
+      "selectionKey": "2026-12-19|alverca|gilvicente|U15",
+      "category": "high",
+      "editionDate": "2026-12-19",
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "publicationRevision": "860389911325cddd68fe9340",
+      "sourceIds": [
+        "567388"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "567391",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-19T20:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.53,
+      "id": "4b20afebc6b54bb6816e525e",
+      "selectionKey": "2026-12-19|arouca|casapia|B",
+      "category": "high",
+      "editionDate": "2026-12-19",
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "publicationRevision": "860389911325cddd68fe9340",
+      "sourceIds": [
+        "567391"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558793",
+      "home": "Sittard",
+      "away": "Sparta",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-19T17:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.83,
+      "id": "642893080b6e6f7111534a3e",
+      "selectionKey": "2026-12-19|sittard|sparta|H",
+      "category": "high",
+      "editionDate": "2026-12-19",
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "publicationRevision": "860389911325cddd68fe9340",
+      "sourceIds": [
+        "558793"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558799",
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-19T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 2.34,
+      "id": "9162584712cc355c33cc401b",
+      "selectionKey": "2026-12-19|utrecht|heerenveen|B",
+      "category": "high",
+      "editionDate": "2026-12-19",
+      "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
+      "publicationRevision": "860389911325cddd68fe9340",
+      "sourceIds": [
+        "558799"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

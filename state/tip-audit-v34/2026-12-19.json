@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-19",
+  "revisions": [
+    {
+      "id": "860389911325cddd68fe9340",
+      "editionGeneratedAt": "2026-12-19T17:09:54.461714+00:00",
+      "recordedAt": "2026-12-19T17:10:31.370Z",
+      "summary": {
+        "total": 4,
+        "qualified": 0,
+        "high": 4,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 4,
+        "withFormModel": 4,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 4
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558793",
+            "home": "Sittard",
+            "away": "Sparta",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-19T17:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.83,
+            "probability": 0.3627,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-19T17:10:25Z",
+            "bookmakerCount": 22,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDLWD",
+              "awayLastFive": "LDLLW",
+              "modelSample": [
+                16,
+                15
+              ],
+              "formModelProbability": 0.5007,
+              "bookmakerImpliedProbability": 0.3304306393046679,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "558799",
+            "home": "Utrecht",
+            "away": "Heerenveen",
+            "league": "Eredivisie",
+            "kickoff": "2026-12-19T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 2.34,
+            "probability": 0.4524,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-19T17:10:25Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLWLL",
+              "awayLastFive": "WWWWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4524,
+              "bookmakerImpliedProbability": 0.3990769681578433,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "567388",
+            "home": "Alverca",
+            "away": "Gil Vicente",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-19T18:00:00+00:00",
+            "market": "U15",
+            "label": "Under 1,5 mål",
+            "price": 3.25,
+            "probability": 0.3084,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-19T17:10:11Z",
+            "bookmakerCount": 3,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWWDL",
+              "awayLastFive": "LLWWD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3084,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "567391",
+            "home": "Arouca",
+            "away": "Casa Pia",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-19T20:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.53,
+            "probability": 0.2614,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-19T17:10:20Z",
+            "bookmakerCount": 20,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLDLW",
+              "awayLastFive": "LDDDL",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2046,
+              "bookmakerImpliedProbability": 0.26143269901364946,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
+    }
+  ]
+}

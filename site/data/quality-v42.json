@@ -1,25 +1,25 @@
 {
   "schemaVersion": 42,
-  "editionDate": "2026-12-18",
-  "editionGeneratedAt": "2026-12-18T19:46:59.062532+00:00",
-  "checkedAt": "2026-12-19T15:27:44.356559+00:00",
-  "freshness": "not_published",
-  "analysisAgeHours": 19.68,
+  "editionDate": "2026-12-19",
+  "editionGeneratedAt": "2026-12-19T17:09:54.461714+00:00",
+  "checkedAt": "2026-12-19T17:10:32.849524+00:00",
+  "freshness": "current",
+  "analysisAgeHours": 0.01,
   "data": {
-    "upcomingMatches": 2,
-    "matchesWithOdds": 2,
-    "oddsCoveragePct": 100.0,
-    "withModel": 2,
-    "oddsFixturesWithLinkedForm": 2,
-    "externalPredictions": 1,
-    "qualifiedRecommendations": 0,
+    "upcomingMatches": 9,
+    "matchesWithOdds": 4,
+    "oddsCoveragePct": 44.4,
+    "withModel": 6,
+    "oddsFixturesWithLinkedForm": 4,
+    "externalPredictions": 6,
+    "qualifiedRecommendations": 1,
     "safeBets": 0,
-    "highRisk": 1,
+    "highRisk": 4,
     "interestingObjects": 0,
-    "oddsCreditsRemaining": 361
+    "oddsCreditsRemaining": 354
   },
   "issues": [
-    "Ingen dagsutgave publisert for i dag"
+    "Bookmakerodds er koblet til færre enn halvparten av kampene"
   ],
   "note": "Dekning og kildetilgang er ikke et mål på historisk kalibrering, avkastning eller positiv forventet verdi."
 }
