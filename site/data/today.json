@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-19|sittard|sparta",
       "selectionId": "v40:85149f005a5dc9160bbc",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     }
   ],
@@ -125,7 +130,12 @@
       "publicationKey": "2026-12-19|sittard|sparta",
       "selectionId": "v40:85149f005a5dc9160bbc",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -195,7 +205,12 @@
       "publicationKey": "2026-12-19|alverca|gilvicente",
       "selectionId": "v40:c39e5b66f8344ec691a0",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Pause",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -11609,6 +11624,6 @@
     ]
   },
   "editionDate": "2026-12-19",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-19T18:58:53.815249+00:00",
   "editionLocked": true
 }
