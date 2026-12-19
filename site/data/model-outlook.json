@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T19:08:00.009293+00:00",
-  "expiresAt": "2026-12-20T19:08:00.009293+00:00",
+  "generatedAt": "2026-12-19T21:26:04.059694+00:00",
+  "expiresAt": "2026-12-20T21:26:04.059694+00:00",
   "picks": [
     {
       "predictionSources": [
@@ -21,20 +21,6 @@
       "analysedAt": "2026-12-19T19:08:00.009293+00:00"
     },
     {
-      "fixtureKey": "2026-12-19|barca|realsociedad",
-      "publicationKey": "2026-12-19|barca|realsociedad",
-      "matchId": "564793",
-      "home": "Barça",
-      "away": "Real Sociedad",
-      "league": "Primera Division",
-      "kickoff": "2026-12-19T20:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.705,
-      "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
-    },
-    {
       "fixtureKey": "2026-12-20|cambuur|groningen",
       "publicationKey": "2026-12-20|cambuur|groningen",
       "matchId": "558792",
@@ -44,9 +30,9 @@
       "kickoff": "2026-12-20T13:30:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.6747,
+      "probability": 0.6746,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|psv|zwolle",
@@ -58,9 +44,9 @@
       "kickoff": "2026-12-20T19:00:00+00:00",
       "market": "H",
       "label": "Hjemmeseier",
-      "probability": 0.6174,
+      "probability": 0.6171,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|brightonhove|ipswichtown",
@@ -102,7 +88,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5915,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|feyenoord|twente",
@@ -116,7 +102,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5872,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|goahead|ajax",
@@ -128,9 +114,9 @@
       "kickoff": "2026-12-20T15:45:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5824,
+      "probability": 0.5819,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|torino|cagliari",
@@ -142,9 +128,9 @@
       "kickoff": "2026-12-20T14:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5728,
+      "probability": 0.5747,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|nottingham|everton",
@@ -186,7 +172,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5344,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|celta|atleti",
@@ -217,6 +203,20 @@
       "analysedAt": "2026-12-19T19:08:00.009293+00:00"
     },
     {
+      "fixtureKey": "2026-12-20|venezia|monza",
+      "publicationKey": "2026-12-20|venezia|monza",
+      "matchId": "558488",
+      "home": "Venezia FC",
+      "away": "Monza",
+      "league": "Serie A",
+      "kickoff": "2026-12-20T14:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5171,
+      "modelOnly": true,
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
+    },
+    {
       "fixtureKey": "2026-12-20|sunderland|crystalpalace",
       "publicationKey": "2026-12-20|sunderland|crystalpalace",
       "matchId": "560697",
@@ -231,18 +231,18 @@
       "analysedAt": "2026-12-19T19:08:00.009293+00:00"
     },
     {
-      "fixtureKey": "2026-12-20|venezia|monza",
-      "publicationKey": "2026-12-20|venezia|monza",
-      "matchId": "558488",
-      "home": "Venezia FC",
-      "away": "Monza",
+      "fixtureKey": "2026-12-20|genoa|udinese",
+      "publicationKey": "2026-12-20|genoa|udinese",
+      "matchId": "558485",
+      "home": "Genoa",
+      "away": "Udinese",
       "league": "Serie A",
-      "kickoff": "2026-12-20T14:00:00+00:00",
+      "kickoff": "2026-12-20T17:00:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5148,
+      "probability": 0.5129,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|nec|denhaag",
@@ -254,23 +254,23 @@
       "kickoff": "2026-12-20T11:15:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5121,
+      "probability": 0.5119,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
-      "fixtureKey": "2026-12-20|genoa|udinese",
-      "publicationKey": "2026-12-20|genoa|udinese",
-      "matchId": "558485",
-      "home": "Genoa",
-      "away": "Udinese",
+      "fixtureKey": "2026-12-20|atalanta|napoli",
+      "publicationKey": "2026-12-20|atalanta|napoli",
+      "matchId": "558483",
+      "home": "Atalanta",
+      "away": "Napoli",
       "league": "Serie A",
-      "kickoff": "2026-12-20T17:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5102,
+      "kickoff": "2026-12-20T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5111,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|alaves|elche",
@@ -296,9 +296,9 @@
       "kickoff": "2026-12-20T11:30:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.5044,
+      "probability": 0.505,
       "modelOnly": true,
-      "analysedAt": "2026-12-19T19:08:00.009293+00:00"
+      "analysedAt": "2026-12-19T21:26:04.059694+00:00"
     },
     {
       "fixtureKey": "2026-12-20|cdnacional|moreirense",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-19T19:08:47.186376+00:00",
+  "generatedAt": "2026-12-19T21:26:25.824977+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 268,
@@ -8,8 +8,8 @@
     "losses": 132,
     "settled": 214,
     "voids": 0,
-    "unverified": 49,
-    "pending": 5,
+    "unverified": 51,
+    "pending": 3,
     "hitRatePct": 38.3
   },
   "categories": {
@@ -31,8 +31,8 @@
       "losses": 89,
       "settled": 118,
       "voids": 0,
-      "unverified": 19,
-      "pending": 5,
+      "unverified": 21,
+      "pending": 3,
       "hitRatePct": 24.6
     },
     "watch": {
@@ -67,8 +67,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 5,
+          "unverified": 2,
+          "pending": 3,
           "hitRatePct": null
         },
         "watch": {
@@ -1212,12 +1212,7 @@
       "price": 2.83,
       "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
-        "score": {
-          "home": 1,
-          "away": 0
-        }
+        "status": "unverified"
       }
     },
     {
@@ -1247,12 +1242,7 @@
       "price": 3.25,
       "firstPublishedAt": "2026-12-19T17:10:31.370000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Pause",
-        "score": {
-          "home": 0,
-          "away": 0
-        }
+        "status": "unverified"
       }
     },
     {
@@ -6687,7 +6677,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 2,
+        "matchedFixtures": 5,
         "error": null
       },
       {
@@ -6697,7 +6687,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 2
+    "matchedFixtures": 5
   },
   "publicationPolicy": {
     "version": 53,
