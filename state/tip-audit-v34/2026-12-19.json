@@ -158,6 +158,64 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "469893ebe55f6a657cd7e40f",
+      "editionGeneratedAt": "2026-12-19T19:08:00.009293+00:00",
+      "recordedAt": "2026-12-19T19:08:47.090Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558481",
+            "home": "Roma",
+            "away": "Juventus",
+            "league": "Serie A",
+            "kickoff": "2026-12-19T19:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.55,
+            "probability": 0.2672,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-19T19:08:41Z",
+            "bookmakerCount": 25,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLWWW",
+              "awayLastFive": "LWLWD",
+              "modelSample": [
+                15,
+                15
+              ],
+              "formModelProbability": 0.2482,
+              "bookmakerImpliedProbability": 0.26718805813013474,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }

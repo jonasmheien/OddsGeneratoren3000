@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-19T18:58:53.815249+00:00",
+  "generatedAt": "2026-12-19T19:08:47.186376+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 267,
+    "total": 268,
     "wins": 82,
     "losses": 132,
     "settled": 214,
     "voids": 0,
     "unverified": 49,
-    "pending": 4,
+    "pending": 5,
     "hitRatePct": 38.3
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 141,
+      "total": 142,
       "wins": 29,
       "losses": 89,
       "settled": 118,
       "voids": 0,
       "unverified": 19,
-      "pending": 4,
+      "pending": 5,
       "hitRatePct": 24.6
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 4,
+          "total": 5,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 4,
+          "pending": 5,
           "hitRatePct": null
         },
         "watch": {
@@ -1170,6 +1170,21 @@
     }
   ],
   "tips": [
+    {
+      "id": "1a9e8916b939e29c062d7074",
+      "editionDate": "2026-12-19",
+      "category": "high",
+      "home": "Roma",
+      "away": "Juventus",
+      "kickoff": "2026-12-19T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.55,
+      "firstPublishedAt": "2026-12-19T19:08:47.090000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "9162584712cc355c33cc401b",
       "editionDate": "2026-12-19",
