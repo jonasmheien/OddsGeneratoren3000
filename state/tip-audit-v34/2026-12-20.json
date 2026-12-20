@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-20",
+  "revisions": [
+    {
+      "id": "4991dd4e2c9583474cfc1722",
+      "editionGeneratedAt": "2026-12-20T17:23:01.090695+00:00",
+      "recordedAt": "2026-12-20T17:24:10.959Z",
+      "summary": {
+        "total": 6,
+        "qualified": 0,
+        "high": 5,
+        "safe": 1,
+        "watch": 0,
+        "withBothFive": 4,
+        "withFormModel": 4,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 1,
+        "unverifiedResults": 6
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "564796",
+            "home": "Deportivo",
+            "away": "Real Madrid",
+            "league": "Primera Division",
+            "kickoff": "2026-12-20T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 13.25,
+            "probability": 0.1348,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-20T17:23:13Z",
+            "bookmakerCount": 21,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DWLLD",
+              "awayLastFive": "WDWLW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2818,
+              "bookmakerImpliedProbability": 0.07145163894719844,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "form_model_market_gap_over_20_percentage_points"
+              ]
+            }
+          },
+          {
+            "matchId": "564789",
+            "home": "Getafe",
+            "away": "Levante",
+            "league": "Primera Division",
+            "kickoff": "2026-12-20T17:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.35,
+            "probability": 0.3949,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-20T17:23:13Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLDLL",
+              "awayLastFive": "DLLDD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3949,
+              "bookmakerImpliedProbability": 0.2827121332275971,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "567389",
+            "home": "Santa Clara",
+            "away": "Vitória SC",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-20T20:30:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 2.5,
+            "probability": 0.4485,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-20T17:23:10Z",
+            "bookmakerCount": 20,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDWLW",
+              "awayLastFive": "WDDLD",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.4485,
+              "bookmakerImpliedProbability": 0.3697478991596639,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "564790",
+            "home": "Alavés",
+            "away": "Elche",
+            "league": "Primera Division",
+            "kickoff": "2026-12-20T17:30:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.5,
+            "probability": 0.2842,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-20T17:23:13Z",
+            "bookmakerCount": 21,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DDWWD",
+              "awayLastFive": "DLLDL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.2842,
+              "bookmakerImpliedProbability": 0.2109851787271142,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:c19707b1c9aa31f54b1c19e3f646a8fe",
+            "home": "CF Estrela",
+            "away": "CS Maritimo",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-20T18:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.25,
+            "probability": 0.2835,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-20T17:23:10Z",
+            "bookmakerCount": 19,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "LLLLL",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.28350674770783973,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:f39ad3b2d7ee539f8c661ce41b931a29",
+            "home": "Deportivo La Coruña",
+            "away": "Real Madrid",
+            "league": "La Liga",
+            "kickoff": "2026-12-20T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 1.18,
+            "probability": 0.8023,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-20T17:23:13Z",
+            "bookmakerCount": 21,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.8023171322460843,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}

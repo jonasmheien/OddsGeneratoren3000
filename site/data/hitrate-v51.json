@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-19T22:58:36.386613+00:00",
+  "generatedAt": "2026-12-20T17:24:11.040307+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 268,
+    "total": 274,
     "wins": 84,
     "losses": 135,
     "settled": 219,
     "voids": 0,
     "unverified": 49,
-    "pending": 0,
+    "pending": 6,
     "hitRatePct": 38.4
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 95,
+      "total": 96,
       "wins": 42,
       "losses": 23,
       "settled": 65,
       "voids": 0,
       "unverified": 30,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 64.6
     },
     "high": {
       "label": "High Risk",
-      "total": 142,
+      "total": 147,
       "wins": 31,
       "losses": 92,
       "settled": 123,
       "voids": 0,
       "unverified": 19,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 25.2
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-20",
+      "categories": {
+        "safe": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-19",
       "categories": {
@@ -1170,6 +1205,96 @@
     }
   ],
   "tips": [
+    {
+      "id": "b85a39534e9557ff3c5453d6",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "Santa Clara",
+      "away": "Vitória SC",
+      "kickoff": "2026-12-20T20:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.5,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "1c9388d09215a612e4684f0c",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "Getafe",
+      "away": "Levante",
+      "kickoff": "2026-12-20T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.35,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "83a583e8ffce5a5b8df41bd0",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-20T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 13.25,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "87b6d14b7419350500a4cfe7",
+      "editionDate": "2026-12-20",
+      "category": "safe",
+      "home": "Deportivo La Coruña",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-20T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.18,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "2d42e5710842ab0cc9ca3ade",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "CF Estrela",
+      "away": "CS Maritimo",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.25,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "886801b8d2fecfb015a97f90",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "Alavés",
+      "away": "Elche",
+      "kickoff": "2026-12-20T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.5,
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "1a9e8916b939e29c062d7074",
       "editionDate": "2026-12-19",
@@ -6712,7 +6837,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 5,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -6722,7 +6847,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 5
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,

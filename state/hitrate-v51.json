@@ -9313,6 +9313,138 @@
         "sourceMatchId": "558481"
       },
       "settledAt": "2026-12-19T22:58:36.386613+00:00"
+    },
+    {
+      "matchId": "564789",
+      "home": "Getafe",
+      "away": "Levante",
+      "league": "Primera Division",
+      "kickoff": "2026-12-20T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.35,
+      "id": "1c9388d09215a612e4684f0c",
+      "selectionKey": "2026-12-20|getafe|levante|B",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "564789"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:c19707b1c9aa31f54b1c19e3f646a8fe",
+      "home": "CF Estrela",
+      "away": "CS Maritimo",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.25,
+      "id": "2d42e5710842ab0cc9ca3ade",
+      "selectionKey": "2026-12-20|cfestrela|csmaritimo|B",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "odds:c19707b1c9aa31f54b1c19e3f646a8fe"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "564796",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "league": "Primera Division",
+      "kickoff": "2026-12-20T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 13.25,
+      "id": "83a583e8ffce5a5b8df41bd0",
+      "selectionKey": "2026-12-20|deportivo|realmadrid|H",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "564796"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:f39ad3b2d7ee539f8c661ce41b931a29",
+      "home": "Deportivo La Coruña",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-20T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 1.18,
+      "id": "87b6d14b7419350500a4cfe7",
+      "selectionKey": "2026-12-20|deportivolacoruna|realmadrid|B",
+      "category": "safe",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "odds:f39ad3b2d7ee539f8c661ce41b931a29"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "564790",
+      "home": "Alavés",
+      "away": "Elche",
+      "league": "Primera Division",
+      "kickoff": "2026-12-20T17:30:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.5,
+      "id": "886801b8d2fecfb015a97f90",
+      "selectionKey": "2026-12-20|alaves|elche|B",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "564790"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "567389",
+      "home": "Santa Clara",
+      "away": "Vitória SC",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-20T20:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 2.5,
+      "id": "b85a39534e9557ff3c5453d6",
+      "selectionKey": "2026-12-20|santaclara|vitoriasc|H",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T17:24:10.959000+00:00",
+      "publicationRevision": "4991dd4e2c9583474cfc1722",
+      "sourceIds": [
+        "567389"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }
