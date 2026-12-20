@@ -9333,13 +9333,16 @@
         "564789"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-22",
+        "sourceMatchId": "564789"
+      },
+      "settledAt": "2026-12-20T21:42:49.286658+00:00"
     },
     {
       "matchId": "odds:c19707b1c9aa31f54b1c19e3f646a8fe",
@@ -9360,13 +9363,16 @@
         "odds:c19707b1c9aa31f54b1c19e3f646a8fe"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
           "away": 1
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-22",
+        "sourceMatchId": "567386"
+      },
+      "settledAt": "2026-12-20T21:42:49.286658+00:00"
     },
     {
       "matchId": "564796",
@@ -9387,7 +9393,12 @@
         "564796"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 3
+        }
       }
     },
     {
@@ -9431,13 +9442,16 @@
         "564790"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
           "away": 0
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-22",
+        "sourceMatchId": "564790"
+      },
+      "settledAt": "2026-12-20T21:42:49.286658+00:00"
     },
     {
       "matchId": "567389",
@@ -9458,7 +9472,12 @@
         "567389"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -9480,7 +9499,12 @@
         "558483"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 2
+        }
       }
     }
   ]

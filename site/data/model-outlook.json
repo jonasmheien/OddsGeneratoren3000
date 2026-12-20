@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-20T19:21:46.203386+00:00",
-  "expiresAt": "2026-12-21T19:21:46.203386+00:00",
+  "generatedAt": "2026-12-20T21:42:23.450641+00:00",
+  "expiresAt": "2026-12-21T21:42:23.450641+00:00",
   "picks": [
+    {
+      "fixtureKey": "2026-12-21|chelsea|astonvilla",
+      "publicationKey": "2026-12-21|chelsea|astonvilla",
+      "matchId": "560701",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league": "Premier League",
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.6289,
+      "modelOnly": true,
+      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
+    },
     {
       "fixtureKey": "2026-12-21|rioave|slbenfica",
       "publicationKey": "2026-12-21|rioave|slbenfica",
@@ -10,11 +24,25 @@
       "away": "SL Benfica",
       "league": "Primeira Liga",
       "kickoff": "2026-12-21T18:45:00+00:00",
-      "market": "B",
-      "label": "Borteseier",
-      "probability": 0.5614,
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.562,
       "modelOnly": true,
-      "analysedAt": "2026-12-20T19:21:46.203386+00:00"
+      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-21|famalicao|porto",
+      "publicationKey": "2026-12-21|famalicao|porto",
+      "matchId": "567387",
+      "home": "Famalicão",
+      "away": "Porto",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-21T20:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5187,
+      "modelOnly": true,
+      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
     }
   ]
 }
