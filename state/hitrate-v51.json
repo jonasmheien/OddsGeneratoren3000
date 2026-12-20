@@ -9333,7 +9333,12 @@
         "564789"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -9355,7 +9360,12 @@
         "odds:c19707b1c9aa31f54b1c19e3f646a8fe"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -9421,7 +9431,12 @@
         "564790"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {

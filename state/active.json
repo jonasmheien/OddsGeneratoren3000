@@ -196,7 +196,12 @@
       "publicationKey": "2026-12-20|getafe|levante",
       "selectionId": "v40:9c301056462b1837b5c6",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -266,7 +271,12 @@
       "publicationKey": "2026-12-20|alaves|elche",
       "selectionId": "v40:6f5f94879b247b96fee2",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -301,7 +311,12 @@
       "publicationKey": "2026-12-20|cfestrela|csmaritimo",
       "selectionId": "v40:36c8a98d38f96a9256dc",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     }
   ],
@@ -8569,6 +8584,6 @@
     ]
   },
   "editionDate": "2026-12-20",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-20T18:59:39.227916+00:00",
   "editionLocked": true
 }
