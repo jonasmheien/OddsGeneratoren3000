@@ -9363,7 +9363,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 1
         }
       }
@@ -9434,7 +9434,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 1,
+          "home": 2,
           "away": 0
         }
       }
@@ -9456,6 +9456,28 @@
       "publicationRevision": "4991dd4e2c9583474cfc1722",
       "sourceIds": [
         "567389"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "558483",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "league": "Serie A",
+      "kickoff": "2026-12-20T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.91,
+      "id": "961f42801fd0ea4d2d93e1aa",
+      "selectionKey": "2026-12-20|atalanta|napoli|U25",
+      "category": "high",
+      "editionDate": "2026-12-20",
+      "firstPublishedAt": "2026-12-20T19:22:18.237000+00:00",
+      "publicationRevision": "ecbfc0bb49f115be504a0c37",
+      "sourceIds": [
+        "558483"
       ],
       "result": {
         "status": "scheduled"

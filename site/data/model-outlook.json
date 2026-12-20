@@ -1,62 +1,20 @@
 {
-  "generatedAt": "2026-12-20T17:23:01.090695+00:00",
-  "expiresAt": "2026-12-21T17:23:01.090695+00:00",
+  "generatedAt": "2026-12-20T19:21:46.203386+00:00",
+  "expiresAt": "2026-12-21T19:21:46.203386+00:00",
   "picks": [
     {
-      "fixtureKey": "2026-12-20|psv|zwolle",
-      "publicationKey": "2026-12-20|psv|zwolle",
-      "matchId": "558795",
-      "home": "PSV",
-      "away": "Zwolle",
-      "league": "Eredivisie",
-      "kickoff": "2026-12-20T19:00:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.6163,
-      "modelOnly": true,
-      "analysedAt": "2026-12-20T17:23:01.090695+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-20|amadora|maritimo",
-      "publicationKey": "2026-12-20|amadora|maritimo",
-      "matchId": "567386",
-      "home": "Amadora",
-      "away": "Marítimo",
+      "fixtureKey": "2026-12-21|rioave|slbenfica",
+      "publicationKey": "2026-12-21|rioave|slbenfica",
+      "matchId": "567383",
+      "home": "Rio Ave",
+      "away": "SL Benfica",
       "league": "Primeira Liga",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5938,
+      "kickoff": "2026-12-21T18:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "probability": 0.5614,
       "modelOnly": true,
-      "analysedAt": "2026-12-20T17:23:01.090695+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-20|schalke|monchengladbach",
-      "publicationKey": "2026-12-20|schalke|monchengladbach",
-      "matchId": "565893",
-      "home": "Schalke",
-      "away": "M'gladbach",
-      "league": "Bundesliga",
-      "kickoff": "2026-12-20T18:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5301,
-      "modelOnly": true,
-      "analysedAt": "2026-12-20T17:23:01.090695+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-20|atalanta|napoli",
-      "publicationKey": "2026-12-20|atalanta|napoli",
-      "matchId": "558483",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "league": "Serie A",
-      "kickoff": "2026-12-20T19:45:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5089,
-      "modelOnly": true,
-      "analysedAt": "2026-12-20T17:23:01.090695+00:00"
+      "analysedAt": "2026-12-20T19:21:46.203386+00:00"
     }
   ]
 }

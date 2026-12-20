@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-20T18:59:39.227916+00:00",
+  "generatedAt": "2026-12-20T19:22:18.313866+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 274,
+    "total": 275,
     "wins": 84,
     "losses": 135,
     "settled": 219,
     "voids": 0,
     "unverified": 49,
-    "pending": 6,
+    "pending": 7,
     "hitRatePct": 38.4
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 147,
+      "total": 148,
       "wins": 31,
       "losses": 92,
       "settled": 123,
       "voids": 0,
       "unverified": 19,
-      "pending": 5,
+      "pending": 6,
       "hitRatePct": 25.2
     },
     "watch": {
@@ -62,13 +62,13 @@
           "hitRatePct": null
         },
         "high": {
-          "total": 5,
+          "total": 6,
           "wins": 0,
           "losses": 0,
           "settled": 0,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
+          "pending": 6,
           "hitRatePct": null
         },
         "watch": {
@@ -1206,6 +1206,21 @@
   ],
   "tips": [
     {
+      "id": "961f42801fd0ea4d2d93e1aa",
+      "editionDate": "2026-12-20",
+      "category": "high",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "kickoff": "2026-12-20T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.91,
+      "firstPublishedAt": "2026-12-20T19:22:18.237000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "id": "b85a39534e9557ff3c5453d6",
       "editionDate": "2026-12-20",
       "category": "high",
@@ -1285,7 +1300,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 1
         }
       }
@@ -1305,7 +1320,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 1,
+          "home": 2,
           "away": 0
         }
       }

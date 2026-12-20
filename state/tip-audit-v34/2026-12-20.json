@@ -228,6 +228,66 @@
         ],
         "watch": []
       }
+    },
+    {
+      "id": "ecbfc0bb49f115be504a0c37",
+      "editionGeneratedAt": "2026-12-20T19:21:46.203386+00:00",
+      "recordedAt": "2026-12-20T19:22:18.237Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 1,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "558483",
+            "home": "Atalanta",
+            "away": "Napoli",
+            "league": "Serie A",
+            "kickoff": "2026-12-20T19:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.91,
+            "probability": 0.3622,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-20T19:22:00Z",
+            "bookmakerCount": 2,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WDWDW",
+              "awayLastFive": "DLDWD",
+              "modelSample": [
+                15,
+                15
+              ],
+              "formModelProbability": 0.4913,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
