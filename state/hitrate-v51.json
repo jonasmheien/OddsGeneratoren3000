@@ -9393,13 +9393,16 @@
         "564796"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 3
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-22",
+        "sourceMatchId": "564796"
+      },
+      "settledAt": "2026-12-20T22:13:22.604682+00:00"
     },
     {
       "matchId": "odds:f39ad3b2d7ee539f8c661ce41b931a29",
@@ -9476,7 +9479,7 @@
         "phase": "Live",
         "score": {
           "home": 0,
-          "away": 0
+          "away": 1
         }
       }
     },
@@ -9499,13 +9502,16 @@
         "558483"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
           "away": 2
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-22",
+        "sourceMatchId": "558483"
+      },
+      "settledAt": "2026-12-20T22:13:22.604682+00:00"
     }
   ]
 }
