@@ -1,48 +1,34 @@
 {
-  "generatedAt": "2026-12-20T21:42:23.450641+00:00",
-  "expiresAt": "2026-12-21T21:42:23.450641+00:00",
+  "generatedAt": "2026-12-21T21:07:54.967895+00:00",
+  "expiresAt": "2026-12-22T21:07:54.967895+00:00",
   "picks": [
     {
-      "fixtureKey": "2026-12-21|chelsea|astonvilla",
-      "publicationKey": "2026-12-21|chelsea|astonvilla",
-      "matchId": "560701",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.6289,
+      "fixtureKey": "2026-12-22|sportingcp|estorilpraia",
+      "publicationKey": "2026-12-22|sportinglisbon|estorilpraia",
+      "matchId": "567385",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.6158,
       "modelOnly": true,
-      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
+      "analysedAt": "2026-12-21T21:07:54.967895+00:00"
     },
     {
-      "fixtureKey": "2026-12-21|rioave|slbenfica",
-      "publicationKey": "2026-12-21|rioave|slbenfica",
-      "matchId": "567383",
-      "home": "Rio Ave",
-      "away": "SL Benfica",
+      "fixtureKey": "2026-12-22|braga|acadviseu",
+      "publicationKey": "2026-12-22|braga|acadviseu",
+      "matchId": "567384",
+      "home": "Braga",
+      "away": "Acad. Viseu",
       "league": "Primeira Liga",
-      "kickoff": "2026-12-21T18:45:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.562,
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.513,
       "modelOnly": true,
-      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-21|famalicao|porto",
-      "publicationKey": "2026-12-21|famalicao|porto",
-      "matchId": "567387",
-      "home": "Famalicão",
-      "away": "Porto",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-21T20:45:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5187,
-      "modelOnly": true,
-      "analysedAt": "2026-12-20T21:42:23.450641+00:00"
+      "analysedAt": "2026-12-21T21:07:54.967895+00:00"
     }
   ]
 }
