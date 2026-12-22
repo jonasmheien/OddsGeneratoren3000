@@ -9557,13 +9557,16 @@
         "567384"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 2
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-16&dateTo=2026-12-24",
+        "sourceMatchId": "567384"
+      },
+      "settledAt": "2026-12-22T20:52:28.348151+00:00"
     },
     {
       "matchId": "odds:a93e4f2c350026246c0a25c01fc0ee76",
