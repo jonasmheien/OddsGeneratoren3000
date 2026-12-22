@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-22",
+  "revisions": [
+    {
+      "id": "22ed52a2cfe0e1bd5461002b",
+      "editionGeneratedAt": "2026-12-22T00:44:19.820526+00:00",
+      "recordedAt": "2026-12-22T00:45:54.153Z",
+      "summary": {
+        "total": 3,
+        "qualified": 0,
+        "high": 1,
+        "safe": 2,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 3
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "567384",
+            "home": "Braga",
+            "away": "Acad. Viseu",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-22T18:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 7.15,
+            "probability": 0.1521,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-22T00:44:31Z",
+            "bookmakerCount": 20,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWDWW",
+              "awayLastFive": "DLLLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2957,
+              "bookmakerImpliedProbability": 0.12898918413673385,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:4f1841a9aef77583f8479fb1c91b014b",
+            "home": "Sporting Lisbon",
+            "away": "Estoril",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-22T20:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.15,
+            "probability": 0.7979,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-22T00:44:31Z",
+            "bookmakerCount": 19,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.7978505396420603,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:a93e4f2c350026246c0a25c01fc0ee76",
+            "home": "Braga",
+            "away": "Académico de Viseu",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-22T18:45:00+00:00",
+            "market": "O15",
+            "label": "Over 1,5 mål",
+            "price": 1.21,
+            "probability": 0.7804,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-22T00:44:31Z",
+            "bookmakerCount": 3,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "",
+              "awayLastFive": "DLLLW",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
+    }
+  ]
+}

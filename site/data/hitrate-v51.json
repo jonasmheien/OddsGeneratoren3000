@@ -1,38 +1,38 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-20T23:26:27.038586+00:00",
+  "generatedAt": "2026-12-22T00:45:54.226454+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 275,
+    "total": 278,
     "wins": 84,
     "losses": 141,
     "settled": 225,
     "voids": 0,
     "unverified": 50,
-    "pending": 0,
+    "pending": 3,
     "hitRatePct": 37.3
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 96,
+      "total": 98,
       "wins": 42,
       "losses": 23,
       "settled": 65,
       "voids": 0,
       "unverified": 31,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 64.6
     },
     "high": {
       "label": "High Risk",
-      "total": 148,
+      "total": 149,
       "wins": 31,
       "losses": 98,
       "settled": 129,
       "voids": 0,
       "unverified": 19,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 24.0
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-22",
+      "categories": {
+        "safe": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-20",
       "categories": {
@@ -1205,6 +1240,51 @@
     }
   ],
   "tips": [
+    {
+      "id": "5e832702c5a1755e170c03a2",
+      "editionDate": "2026-12-22",
+      "category": "safe",
+      "home": "Sporting Lisbon",
+      "away": "Estoril",
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.15,
+      "firstPublishedAt": "2026-12-22T00:45:54.153000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "9c4fb296c9ba1511c57572e6",
+      "editionDate": "2026-12-22",
+      "category": "high",
+      "home": "Braga",
+      "away": "Acad. Viseu",
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.15,
+      "firstPublishedAt": "2026-12-22T00:45:54.153000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "d2bac2caa38e5042c16dce2a",
+      "editionDate": "2026-12-22",
+      "category": "safe",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.21,
+      "firstPublishedAt": "2026-12-22T00:45:54.153000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "961f42801fd0ea4d2d93e1aa",
       "editionDate": "2026-12-20",
@@ -6894,7 +6974,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 1,
+        "matchedFixtures": 0,
         "error": null
       },
       {
@@ -6902,9 +6982,27 @@
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
       }
     ],
-    "matchedFixtures": 1
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,
