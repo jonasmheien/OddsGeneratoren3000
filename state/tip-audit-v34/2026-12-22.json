@@ -127,6 +127,65 @@
         ],
         "watch": []
       }
+    },
+    {
+      "id": "0395157e6f43b16bc1d11a35",
+      "editionGeneratedAt": "2026-12-22T19:24:39.336543+00:00",
+      "recordedAt": "2026-12-22T19:25:40.410Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 0,
+        "safe": 1,
+        "watch": 0,
+        "withBothFive": 0,
+        "withFormModel": 0,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [],
+        "safe": [
+          {
+            "matchId": "odds:4f1841a9aef77583f8479fb1c91b014b",
+            "home": "Sporting Lisbon",
+            "away": "Estoril",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-22T20:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.16,
+            "probability": 0.8039,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-22T19:24:50Z",
+            "bookmakerCount": 19,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.803924802110818,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-22T00:44:19.820526+00:00",
-  "checkedAt": "2026-12-22T17:21:01.829096+00:00",
-  "checkedHour": "2026-12-22T17:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-22T19:24:39.336543+00:00",
+  "checkedAt": "2026-12-22T19:25:43.413358+00:00",
+  "checkedHour": "2026-12-22T19:00:00+00:00",
   "targetDate": "2026-12-22",
   "reason": "ready",
   "editionDate": "2026-12-22",
-  "editionGeneratedAt": "2026-12-22T00:44:19.820526+00:00",
+  "editionGeneratedAt": "2026-12-22T19:24:39.336543+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-22",
     "reason": "ready",
     "coverage": {
-      "upcoming": 4,
-      "withOdds": 3,
-      "withModel": 2
+      "upcoming": 2,
+      "withOdds": 1,
+      "withModel": 1
     },
     "providers": {
       "fixtures": "ok",
@@ -21,7 +21,7 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "empty",
-        "read": 18,
+        "read": 3,
         "matched": 0,
         "failedDates": []
       },
@@ -32,13 +32,13 @@
     "requestedLeagues": [
       "soccer_portugal_primeira_liga"
     ],
-    "oddsCreditsRemaining": 337,
+    "oddsCreditsRemaining": 335,
     "budget": {
-      "remaining": 337,
-      "checkedAt": "2026-12-22T00:44:19.820526+00:00",
+      "remaining": 335,
+      "checkedAt": "2026-12-22T19:24:39.336543+00:00",
       "dailyCredits": {
-        "core": 2,
-        "requests": 2,
+        "core": 4,
+        "requests": 3,
         "extra": 3
       },
       "dailyLimits": {
@@ -46,12 +46,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-22T00:44:19.820526+00:00",
-    "runId": "50937797046"
+    "checkedAt": "2026-12-22T19:24:39.336543+00:00",
+    "runId": "51148354174"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -110,7 +110,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 1,
         "error": null
       },
       {
@@ -120,8 +120,8 @@
         "error": null
       }
     ],
-    "matchedFixtures": 0,
-    "checkedAt": "2026-12-22T17:20:58.261799+00:00",
+    "matchedFixtures": 1,
+    "checkedAt": "2026-12-22T19:25:40.517066+00:00",
     "unresolved": 50,
     "pending": 3
   }

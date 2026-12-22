@@ -1,69 +1,6 @@
 {
   "version": 3,
-  "recommendations": [
-    {
-      "matchId": "567384",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "homeCrest": "https://crests.football-data.org/5613.png",
-      "awayCrest": "https://crests.football-data.org/5527.png",
-      "leagueCrest": "https://crests.football-data.org/PPL.png",
-      "market": "B",
-      "label": "Borteseier",
-      "marketType": "winner",
-      "category": "high",
-      "price": 7.15,
-      "bookmakers": 20,
-      "oddsSource": "The Odds API · bookmaker-median",
-      "oddsUpdatedAt": "2026-12-22T00:44:31Z",
-      "probability": 0.2957,
-      "modelEdge": 0.0877,
-      "score": 8.77,
-      "probabilitySource": "uncalibrated_sensitivity_v20",
-      "evidenceLevel": "konservativt_scenario_ikke_validert",
-      "formHome": "LWDWWLLLDWLWWD",
-      "formAway": "DLLLWWWWWWLDLD",
-      "formSample": [
-        14,
-        14
-      ],
-      "rationale": [
-        "Statistisk scenario: 15.2 % etter usikkerhetsjustering",
-        "Beregnet verdi i scenarioet: +8.8 % (ikke historisk validert)",
-        "Nullpunkt i odds: 6.57 · pris: 7.15",
-        "Historiske resultater per lag: minst 8",
-        "Pris fra 20 bookmaker(e); siste oppdatering kontrolleres"
-      ],
-      "externalSupport": 0,
-      "conservativeProbability": 0.1521,
-      "rawProbability": 0.2957,
-      "marketReferenceProbability": 0.129,
-      "conservativeEdge": 0.0877,
-      "breakEvenOdds": 6.57,
-      "scenarioPenalty": 0.0694,
-      "valueEvidence": "foreløpig_estimat_ikke_validert",
-      "referenceMethod": "margin_normalized",
-      "sampleSize": 8,
-      "externalDisagreements": 0,
-      "sourceAgeHours": 0,
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "away"
-      },
-      "fixtureKey": "2026-12-22|braga|acadviseu",
-      "qualificationTier": "qualified",
-      "publicationKey": "2026-12-22|braga|acadviseu",
-      "selectionId": "v40:1d70c48bfbcf1f497f2d",
-      "result": {
-        "status": "scheduled"
-      }
-    }
-  ],
+  "recommendations": [],
   "safeBets": [
     {
       "matchId": "odds:4f1841a9aef77583f8479fb1c91b014b",
@@ -74,11 +11,11 @@
       "market": "H",
       "marketType": "match_result",
       "label": "Hjemmeseier",
-      "price": 1.15,
+      "price": 1.16,
       "bookmakers": 19,
-      "oddsUpdatedAt": "2026-12-22T00:44:31Z",
+      "oddsUpdatedAt": "2026-12-22T19:24:50Z",
       "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7979,
+      "probability": 0.8039,
       "category": "safe",
       "qualificationTier": "market",
       "_candidateType": "market",
@@ -99,124 +36,26 @@
       "result": {
         "status": "scheduled"
       }
-    },
-    {
-      "matchId": "odds:a93e4f2c350026246c0a25c01fc0ee76",
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "league": "Primeira Liga",
-      "market": "O15",
-      "marketType": "total_goals",
-      "label": "Over 1,5 mål",
-      "price": 1.21,
-      "bookmakers": 3,
-      "oddsUpdatedAt": "2026-12-22T00:44:31Z",
-      "oddsSource": "The Odds API · bookmaker-median",
-      "probability": 0.7804,
-      "category": "safe",
-      "qualificationTier": "market",
-      "_candidateType": "market",
-      "rationale": [
-        "Markedsbasert kandidat: omtrent 78 % etter bookmaker-marginkorreksjon.",
-        "Pris fra 3 bookmakere. Ikke dokumentert spillverdi."
-      ],
-      "fixtureKey": "2026-12-22|braga|academicodeviseu",
-      "marketIdentity": {
-        "family": "total_goals",
-        "period": "full_time",
-        "line": 1.5,
-        "subject": null,
-        "outcome": "over"
-      },
-      "publicationKey": "2026-12-22|braga|academicodeviseu",
-      "selectionId": "v40:a4ceaecf9b780e5953fa",
-      "result": {
-        "status": "scheduled"
-      }
     }
   ],
-  "highRisk": [
-    {
-      "matchId": "567384",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "homeCrest": "https://crests.football-data.org/5613.png",
-      "awayCrest": "https://crests.football-data.org/5527.png",
-      "leagueCrest": "https://crests.football-data.org/PPL.png",
-      "market": "B",
-      "label": "Borteseier",
-      "marketType": "winner",
-      "category": "high",
-      "price": 7.15,
-      "bookmakers": 20,
-      "oddsSource": "The Odds API · bookmaker-median",
-      "oddsUpdatedAt": "2026-12-22T00:44:31Z",
-      "probability": 0.2957,
-      "modelEdge": 0.0877,
-      "score": 8.77,
-      "probabilitySource": "uncalibrated_sensitivity_v20",
-      "evidenceLevel": "konservativt_scenario_ikke_validert",
-      "formHome": "LWDWWLLLDWLWWD",
-      "formAway": "DLLLWWWWWWLDLD",
-      "formSample": [
-        14,
-        14
-      ],
-      "rationale": [
-        "Statistisk scenario: 15.2 % etter usikkerhetsjustering",
-        "Beregnet verdi i scenarioet: +8.8 % (ikke historisk validert)",
-        "Nullpunkt i odds: 6.57 · pris: 7.15",
-        "Historiske resultater per lag: minst 8",
-        "Pris fra 20 bookmaker(e); siste oppdatering kontrolleres"
-      ],
-      "externalSupport": 0,
-      "conservativeProbability": 0.1521,
-      "rawProbability": 0.2957,
-      "marketReferenceProbability": 0.129,
-      "conservativeEdge": 0.0877,
-      "breakEvenOdds": 6.57,
-      "scenarioPenalty": 0.0694,
-      "valueEvidence": "foreløpig_estimat_ikke_validert",
-      "referenceMethod": "margin_normalized",
-      "sampleSize": 8,
-      "externalDisagreements": 0,
-      "sourceAgeHours": 0,
-      "marketIdentity": {
-        "family": "match_result",
-        "period": "full_time",
-        "line": null,
-        "subject": null,
-        "outcome": "away"
-      },
-      "fixtureKey": "2026-12-22|braga|acadviseu",
-      "qualificationTier": "qualified",
-      "publicationKey": "2026-12-22|braga|acadviseu",
-      "selectionId": "v40:1d70c48bfbcf1f497f2d",
-      "result": {
-        "status": "scheduled"
-      }
-    }
-  ],
+  "highRisk": [],
   "coverage": {
-    "upcomingMatches": 4,
-    "matchedOdds": 3,
-    "withModel": 2,
-    "oddsWithVerifiedForm": 1,
+    "upcomingMatches": 2,
+    "matchedOdds": 1,
+    "withModel": 1,
+    "oddsWithVerifiedForm": 0,
     "nationalWithModel": 0,
     "externalPredictions": 0,
     "webPredictions": 0,
     "manualPredictions": 0,
     "apiPredictions": 0,
-    "safeFound": 2,
-    "highFound": 1,
+    "safeFound": 1,
+    "highFound": 0,
     "targetPerCategory": [
       3,
       5
     ],
-    "qualified": 1
+    "qualified": 0
   },
   "sources": [
     {
@@ -261,13 +100,13 @@
     "minimumConservativeScenarioEdge": 0.02,
     "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
   },
-  "generatedAt": "2026-12-22T00:44:19.820526+00:00",
+  "generatedAt": "2026-12-22T19:24:39.336543+00:00",
   "localDate": "2026-12-22",
   "dataStatus": {
     "fixtures": "ok",
     "odds": "ok",
     "teamFormRequests": 0,
-    "fixtureCount": 2832,
+    "fixtureCount": 2831,
     "sportmonks": {
       "state": "ok",
       "matches": 128,
@@ -280,7 +119,7 @@
       "targetDate": "2026-12-22",
       "catalogAvailable": true,
       "matchesBySport": {
-        "soccer_portugal_primeira_liga": 2
+        "soccer_portugal_primeira_liga": 1
       },
       "selected": [
         "soccer_portugal_primeira_liga"
@@ -290,7 +129,7 @@
       "failedSports": 0
     },
     "internationalSportsSelected": [],
-    "oddsCreditsRemaining": 337,
+    "oddsCreditsRemaining": 335,
     "oddsBudgetLimited": false,
     "requestedLeagues": [
       "soccer_portugal_primeira_liga"
@@ -299,16 +138,17 @@
       "h2h",
       "totals"
     ],
-    "extraEventsLoaded": 1,
+    "extraMarketsSkippedQuota": true,
+    "extraEventsLoaded": 0,
     "successfulOddsRequests": 1,
     "failedOddsRequests": 0,
     "oddsEventCount": 2,
     "oddsBudget": {
-      "remaining": 337,
-      "checkedAt": "2026-12-22T00:44:19.820526+00:00",
+      "remaining": 335,
+      "checkedAt": "2026-12-22T19:24:39.336543+00:00",
       "dailyCredits": {
-        "core": 2,
-        "requests": 2,
+        "core": 4,
+        "requests": 3,
         "extra": 3
       },
       "dailyLimits": {
@@ -316,37 +156,23 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
     "oddsFixtureSource": "The Odds API (bookmaker listings)",
-    "oddsFirstFixtures": 2,
+    "oddsFirstFixtures": 1,
     "officialFormBridge": {
       "historyFixturesAvailable": 1167,
-      "matchedOddsTeams": 3,
-      "oddsFixturesWithBothTeamsMatched": 1
+      "matchedOddsTeams": 1,
+      "oddsFixturesWithBothTeamsMatched": 0
     },
     "additionalFormBridge": {
-      "mode": "fetched",
+      "mode": "cached",
       "sourceCount": 12,
       "completedFixtures": 1533,
       "lastAttempt": "2026-12-22T00:44:19.820526+00:00",
       "errors": [],
-      "attemptedSources": [
-        "B1",
-        "T1",
-        "G1",
-        "SC0",
-        "NOR",
-        "SWE",
-        "DNK",
-        "POL",
-        "AUT",
-        "FIN",
-        "SWZ",
-        "ROU"
-      ],
       "teamsLinked": 0,
       "fixturesTouched": 0,
       "historyMatches": 1533
@@ -354,32 +180,32 @@
     "externalPredictionsStatus": "not_configured",
     "vitibet": {
       "state": "empty",
-      "read": 18,
+      "read": 3,
       "matched": 0,
       "failedDates": []
     },
     "coverageByLeague": {
       "PPL": {
-        "upcoming": 2,
-        "withOdds": 1,
-        "withModel": 2,
-        "eligible": 1
+        "upcoming": 1,
+        "withOdds": 0,
+        "withModel": 1,
+        "eligible": 0
       },
       "ODDS-PPL": {
-        "upcoming": 2,
-        "withOdds": 2,
+        "upcoming": 1,
+        "withOdds": 1,
         "withModel": 0,
         "eligible": 0
       }
     },
     "analysisReadiness": {
-      "upcoming": 4,
-      "matchedOdds": 3,
-      "withModel": 2,
-      "recommended": 1,
-      "safe": 2,
-      "highRisk": 1,
-      "message": "analysert"
+      "upcoming": 2,
+      "matchedOdds": 1,
+      "withModel": 1,
+      "recommended": 0,
+      "safe": 1,
+      "highRisk": 0,
+      "message": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
     }
   },
   "errors": [],
@@ -401,7 +227,7 @@
         "Académico de Viseu FC"
       ],
       "kickoff": "2026-12-22T18:45:00+00:00",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "formHome": "LWDWWLLLDWLWWD",
       "formAway": "DLLLWWWWWWLDLD",
       "formMatchesHome": [
@@ -757,372 +583,39 @@
       },
       "odds": {
         "B": {
-          "price": 7.15,
+          "price": 6.75,
           "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "winamax_de"
         },
         "H": {
-          "price": 1.38,
+          "price": 1.54,
           "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "pinnacle"
         },
         "U": {
-          "price": 4.55,
+          "price": 3.3,
           "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
           "sampleBook": "nordicbet"
-        },
-        "O25": {
-          "price": 1.67,
-          "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
-          "price": 2.15,
-          "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "leovegas_se"
-        },
-        "O35": {
-          "price": 2.7,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
         },
         "O15": {
-          "price": 1.21,
+          "price": 1.6,
           "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "U35": {
-          "price": 1.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
+          "books": 9,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "tipico_de"
         },
         "U15": {
-          "price": 4.3,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "BTTS": {
-          "price": 1.94,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-22T00:44:24Z",
-          "sampleBook": "matchbook"
-        },
-        "BTTSN": {
-          "price": 1.9,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-22T00:44:24Z",
-          "sampleBook": "williamhill"
-        },
-        "H1O15": {
-          "price": 2.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-22T00:44:07Z",
-          "sampleBook": "gtbets"
-        },
-        "H1U15": {
-          "price": 1.51,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-22T00:44:07Z",
-          "sampleBook": "gtbets"
-        }
-      },
-      "predictions": []
-    },
-    {
-      "id": "odds:a93e4f2c350026246c0a25c01fc0ee76",
-      "league": "Primeira Liga",
-      "leagueCode": "ODDS-PPL",
-      "leagueCrest": null,
-      "homeCrest": null,
-      "awayCrest": null,
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "homeAliases": [
-        "Braga"
-      ],
-      "awayAliases": [
-        "Académico de Viseu"
-      ],
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "status": "SCHEDULED",
-      "formHome": "",
-      "formAway": "DLLLWWWWWWLDLD",
-      "formMatchesHome": [],
-      "formMatchesAway": [
-        {
-          "matchId": "567375",
-          "source": "football-data.org",
-          "sourceMatchId": "567375",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "kickoffUtc": "2026-12-11T20:15:00Z",
-          "localDate": "2026-12-11",
-          "homeTeam": {
-            "id": 5527,
-            "name": "Académico de Viseu FC"
-          },
-          "awayTeam": {
-            "id": 712,
-            "name": "FC Arouca"
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "analyzedTeamId": 5527,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "D",
-          "venueLabel": "Hjemme",
-          "opponent": "FC Arouca",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "567373",
-          "source": "football-data.org",
-          "sourceMatchId": "567373",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "kickoffUtc": "2026-12-06T20:30:00Z",
-          "localDate": "2026-12-06",
-          "homeTeam": {
-            "id": 5531,
-            "name": "FC Famalicão"
-          },
-          "awayTeam": {
-            "id": 5527,
-            "name": "Académico de Viseu FC"
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "analyzedTeamId": 5527,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 3,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "FC Famalicão",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "567364",
-          "source": "football-data.org",
-          "sourceMatchId": "567364",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "kickoffUtc": "2026-11-28T18:00:00Z",
-          "localDate": "2026-11-28",
-          "homeTeam": {
-            "id": 5527,
-            "name": "Académico de Viseu FC"
-          },
-          "awayTeam": {
-            "id": 7822,
-            "name": "FC Alverca"
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "analyzedTeamId": 5527,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 1,
-          "opponentGoals": 2,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Hjemme",
-          "opponent": "FC Alverca",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "567352",
-          "source": "football-data.org",
-          "sourceMatchId": "567352",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "kickoffUtc": "2026-11-08T15:30:00Z",
-          "localDate": "2026-11-08",
-          "homeTeam": {
-            "id": 5529,
-            "name": "CD Nacional"
-          },
-          "awayTeam": {
-            "id": 5527,
-            "name": "Académico de Viseu FC"
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "analyzedTeamId": 5527,
-          "analyzedTeamSide": "away",
-          "analyzedTeamGoals": 0,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "L",
-          "venueLabel": "Borte",
-          "opponent": "CD Nacional",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        },
-        {
-          "matchId": "567345",
-          "source": "football-data.org",
-          "sourceMatchId": "567345",
-          "competition": "Primeira Liga",
-          "competitionCode": "PPL",
-          "kickoffUtc": "2026-11-01T18:00:00Z",
-          "localDate": "2026-11-01",
-          "homeTeam": {
-            "id": 5527,
-            "name": "Académico de Viseu FC"
-          },
-          "awayTeam": {
-            "id": 496,
-            "name": "Rio Ave FC"
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "analyzedTeamId": 5527,
-          "analyzedTeamSide": "home",
-          "analyzedTeamGoals": 2,
-          "opponentGoals": 1,
-          "resultForAnalyzedTeam": "W",
-          "venueLabel": "Hjemme",
-          "opponent": "Rio Ave FC",
-          "status": "FINISHED",
-          "verified": true,
-          "displayComplete": true
-        }
-      ],
-      "formHistoryDiagnostics": {
-        "home": {
-          "verified": 0,
-          "displayable": 0,
-          "issues": [
-            "team_match_uncertain"
-          ]
-        },
-        "away": {
-          "verified": 14,
-          "displayable": 5,
-          "issues": []
-        }
-      },
-      "model": null,
-      "odds": {
-        "B": {
-          "price": 7.15,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
-        },
-        "H": {
-          "price": 1.38,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
-        },
-        "U": {
-          "price": 4.55,
-          "source": "The Odds API · bookmaker-median",
-          "books": 20,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
-        },
-        "O25": {
-          "price": 1.67,
-          "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "nordicbet"
-        },
-        "U25": {
           "price": 2.15,
           "source": "The Odds API · bookmaker-median",
-          "books": 12,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "leovegas_se"
-        },
-        "O35": {
-          "price": 2.7,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "O15": {
-          "price": 1.21,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "U35": {
-          "price": 1.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "U15": {
-          "price": 4.3,
-          "source": "The Odds API · bookmaker-median",
-          "books": 3,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "coolbet"
-        },
-        "BTTS": {
-          "price": 1.94,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-22T00:44:24Z",
-          "sampleBook": "matchbook"
-        },
-        "BTTSN": {
-          "price": 1.9,
-          "source": "The Odds API · bookmaker-median",
-          "books": 2,
-          "lastUpdated": "2026-12-22T00:44:24Z",
-          "sampleBook": "williamhill"
-        },
-        "H1O15": {
-          "price": 2.45,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-22T00:44:07Z",
-          "sampleBook": "gtbets"
-        },
-        "H1U15": {
-          "price": 1.51,
-          "source": "The Odds API · bookmaker-median",
-          "books": 1,
-          "lastUpdated": "2026-12-22T00:44:07Z",
-          "sampleBook": "gtbets"
+          "books": 9,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "betsson"
         }
       },
       "predictions": []
@@ -1538,52 +1031,52 @@
       "model": null,
       "odds": {
         "B": {
-          "price": 12.0,
+          "price": 13.0,
           "source": "The Odds API · bookmaker-median",
           "books": 19,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "williamhill"
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "unibet_fr"
         },
         "H": {
-          "price": 1.15,
+          "price": 1.16,
           "source": "The Odds API · bookmaker-median",
           "books": 19,
-          "lastUpdated": "2026-12-22T00:44:31Z",
+          "lastUpdated": "2026-12-22T19:24:50Z",
           "sampleBook": "betsson"
         },
         "U": {
-          "price": 7.3,
+          "price": 7.5,
           "source": "The Odds API · bookmaker-median",
           "books": 19,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "marathonbet"
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "williamhill"
         },
         "O35": {
-          "price": 1.88,
+          "price": 1.8,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-22T00:44:31Z",
-          "sampleBook": "unibet_nl"
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "marathonbet"
         },
         "U35": {
-          "price": 1.85,
+          "price": 1.94,
           "source": "The Odds API · bookmaker-median",
           "books": 10,
-          "lastUpdated": "2026-12-22T00:44:31Z",
+          "lastUpdated": "2026-12-22T19:24:50Z",
           "sampleBook": "marathonbet"
         },
         "O25": {
-          "price": 1.35,
+          "price": 1.32,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-22T00:43:55Z",
+          "lastUpdated": "2026-12-22T19:24:19Z",
           "sampleBook": "betsson"
         },
         "U25": {
-          "price": 3.05,
+          "price": 3.35,
           "source": "The Odds API · bookmaker-median",
           "books": 2,
-          "lastUpdated": "2026-12-22T00:43:55Z",
+          "lastUpdated": "2026-12-22T19:24:19Z",
           "sampleBook": "betsson"
         }
       },
@@ -1592,30 +1085,6 @@
   ],
   "scorePredictions": {
     "games": [
-      {
-        "matchId": "567384",
-        "home": "Braga",
-        "away": "Acad. Viseu",
-        "kickoff": "2026-12-22T18:45:00+00:00",
-        "league": "Primeira Liga",
-        "sources": [],
-        "consensus": null,
-        "ownModel": {
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
-        }
-      },
-      {
-        "matchId": "odds:a93e4f2c350026246c0a25c01fc0ee76",
-        "home": "Braga",
-        "away": "Académico de Viseu",
-        "kickoff": "2026-12-22T18:45:00+00:00",
-        "league": "Primeira Liga",
-        "sources": [],
-        "consensus": null,
-        "ownModel": null
-      },
       {
         "matchId": "567385",
         "home": "Sporting CP",
@@ -1647,55 +1116,21 @@
     "method": "Lik vekt for ulike, kildeangitte resultattips; krever minst to uavhengige kilder for samlet prognose",
     "coverageNote": "Forebet, Vitibet, PredictZ og WinDrawWin kan inkluderes ved manuelt registrerte, datostemplede resultattips med kildelenker. Kildeinnholdet kontrolleres ikke automatisk. API-Football krever egen API-nøkkel. Egen modell holdes separat."
   },
-  "observations": [
-    {
-      "matchId": "567384",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "market": "U15",
-      "marketType": "goals",
-      "label": "Under 1,5 mål",
-      "price": 4.3,
-      "probability": 0.2635,
-      "oddsUpdatedAt": "2026-12-22T00:44:31Z",
-      "bookmakers": 3,
-      "status": "observation",
-      "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
-    },
-    {
-      "matchId": "567384",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "market": "H1U15",
-      "marketType": "first_half",
-      "label": "1. omgang under 1,5 mål",
-      "price": 1.51,
-      "probability": 0.7133,
-      "oddsUpdatedAt": "2026-12-22T00:44:07Z",
-      "bookmakers": 1,
-      "status": "observation",
-      "reason": "Foreløpig statistisk signal, men usikkerhet eller datagrunnlag oppfyller ikke anbefalingskravene"
-    }
-  ],
+  "observations": [],
   "modelVersion": "2.0-foundation",
   "qualityAudit": {
-    "screened": 33,
-    "qualified": 1,
+    "screened": 12,
+    "qualified": 0,
     "topLimit": 5,
-    "observations": 2,
+    "observations": 0,
     "rejections": {
-      "stort_modell_marked_avvik": 1,
-      "for_lav_konservativ_verdi": 11,
-      "manglende_kamphistorikk": 20
+      "kamp_ikke_kommende": 5,
+      "manglende_kamphistorikk": 7
     },
     "calibrated": false,
     "method": "Eksplisitt sensitivitetsscenario, markedsforankring og usikkerhetstrekk; ikke validert som konfidensintervall",
     "coverageLimit": "Tilgjengelige kilde-/bookmakerodds, ikke alle globale markeder",
-    "whyNoPicks": null
+    "whyNoPicks": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
   },
   "interestingObjects": [],
   "finalSelection": {
@@ -1704,8 +1139,8 @@
     "rankedRecommendations": false,
     "mainCategoriesOnly": true,
     "categories": {
-      "safe": 2,
-      "high": 1,
+      "safe": 1,
+      "high": 0,
       "watch": 0
     },
     "target": [
@@ -1717,72 +1152,14 @@
       "high": "For få konfliktfrie, kildebaserte kandidater.",
       "watch": "For få konfliktfrie, kildebaserte kandidater."
     },
-    "rejected": {
-      "same_fixture_or_correlated_outcome": 7
-    },
+    "rejected": {},
     "trace": [
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "selectionId": "v40:1d70c48bfbcf1f497f2d",
-        "market": "B",
-        "group": "qualified",
-        "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "market": "B",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "B"
-      },
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "market": "U15",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "B"
-      },
       {
         "fixture": "2026-12-22|sportinglisbon|estoril",
         "selectionId": "v40:9883ce9d42c10834fc08",
         "market": "H",
         "group": "safe",
         "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "market": "O15",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "B"
-      },
-      {
-        "fixture": "2026-12-22|braga|academicodeviseu",
-        "selectionId": "v40:a4ceaecf9b780e5953fa",
-        "market": "O15",
-        "group": "safe",
-        "reason": "selected"
-      },
-      {
-        "fixture": "2026-12-22|braga|academicodeviseu",
-        "market": "H",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "O15"
-      },
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "market": "U35",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "B"
-      },
-      {
-        "fixture": "2026-12-22|braga|academicodeviseu",
-        "market": "U35",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "O15"
-      },
-      {
-        "fixture": "2026-12-22|braga|acadviseu",
-        "market": "U15",
-        "reason": "same_fixture_or_correlated_outcome",
-        "selectedMarket": "B"
       }
     ]
   },
