@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-22T20:52:19.878403+00:00",
-  "checkedAt": "2026-12-24T18:52:28.047436+00:00",
-  "checkedHour": "2026-12-24T18:00:00+00:00",
+  "checkedAt": "2026-12-24T20:26:08.278629+00:00",
+  "checkedHour": "2026-12-24T20:00:00+00:00",
   "targetDate": "2026-12-24",
   "reason": "no_fixtures",
   "editionDate": "2026-12-22",
@@ -108,6 +108,12 @@
         "error": null
       },
       {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
         "provider": "UEFA",
         "state": "checked",
         "matchedFixtures": 0,
@@ -115,7 +121,7 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-24T18:52:25.299653+00:00",
+    "checkedAt": "2026-12-24T20:26:02.699534+00:00",
     "unresolved": 52,
     "pending": 0
   }
