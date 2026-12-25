@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-22T20:52:19.878403+00:00",
-  "checkedAt": "2026-12-25T17:14:08.638278+00:00",
-  "checkedHour": "2026-12-25T17:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-25T18:46:39.644527+00:00",
+  "checkedAt": "2026-12-25T18:47:04.773029+00:00",
+  "checkedHour": "2026-12-25T18:00:00+00:00",
   "targetDate": "2026-12-25",
   "reason": "no_fixtures",
   "editionDate": "2026-12-22",
@@ -20,9 +20,9 @@
       "odds": "empty",
       "sportmonks": "ok",
       "vitibet": {
-        "state": "no_fixtures",
-        "read": 0,
-        "matched": 0,
+        "state": "ok",
+        "read": 83,
+        "matched": 6,
         "failedDates": []
       },
       "catalogAvailable": true,
@@ -33,19 +33,19 @@
     "oddsCreditsRemaining": 335,
     "budget": {
       "remaining": 335,
-      "checkedAt": "2026-12-24T23:01:42.540329+00:00",
+      "checkedAt": "2026-12-25T18:46:39.644527+00:00",
       "dailyCredits": {},
       "dailyLimits": {
         "core": 6,
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-24T23:01:42.540329+00:00",
-    "runId": "51682773208"
+    "checkedAt": "2026-12-25T18:46:39.644527+00:00",
+    "runId": "51831450930"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -109,7 +109,7 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-25T17:14:05.930959+00:00",
+    "checkedAt": "2026-12-25T18:47:02.428349+00:00",
     "unresolved": 52,
     "pending": 0
   }

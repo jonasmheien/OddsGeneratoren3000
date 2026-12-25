@@ -14,9 +14,9 @@
         "odds": "empty",
         "sportmonks": "ok",
         "vitibet": {
-          "state": "no_fixtures",
-          "read": 0,
-          "matched": 0,
+          "state": "ok",
+          "read": 83,
+          "matched": 6,
           "failedDates": []
         },
         "catalogAvailable": true,
@@ -27,19 +27,19 @@
       "oddsCreditsRemaining": 335,
       "budget": {
         "remaining": 335,
-        "checkedAt": "2026-12-24T23:01:42.540329+00:00",
+        "checkedAt": "2026-12-25T18:46:39.644527+00:00",
         "dailyCredits": {},
         "dailyLimits": {
           "core": 6,
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 1,
+        "cacheHits": 0,
         "denied": [],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-24T23:01:42.540329+00:00",
-      "runId": "51682773208"
+      "checkedAt": "2026-12-25T18:46:39.644527+00:00",
+      "runId": "51831450930"
     },
     "preview": {
       "targetDate": "2026-12-20",
