@@ -1,23 +1,23 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-25T20:35:25.965434+00:00",
-  "checkedAt": "2026-12-25T20:35:48.551957+00:00",
-  "checkedHour": "2026-12-25T20:00:00+00:00",
-  "targetDate": "2026-12-25",
-  "reason": "no_fixtures",
-  "editionDate": "2026-12-22",
-  "editionGeneratedAt": "2026-12-22T19:24:39.336543+00:00",
+  "outlookGeneratedAt": "2026-12-25T23:00:32.635878+00:00",
+  "checkedAt": "2026-12-25T23:01:43.858244+00:00",
+  "checkedHour": "2026-12-25T23:00:00+00:00",
+  "targetDate": "2026-12-26",
+  "reason": "ready",
+  "editionDate": "2026-12-26",
+  "editionGeneratedAt": "2026-12-25T23:00:32.635878+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-25",
-    "reason": "no_fixtures",
+    "targetDate": "2026-12-26",
+    "reason": "ready",
     "coverage": {
-      "upcoming": 0,
-      "withOdds": 0,
-      "withModel": 0
+      "upcoming": 37,
+      "withOdds": 32,
+      "withModel": 36
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "empty",
+      "odds": "ok",
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
@@ -29,12 +29,19 @@
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [],
-    "oddsCreditsRemaining": 335,
+    "requestedLeagues": [
+      "soccer_efl_champ",
+      "soccer_epl"
+    ],
+    "oddsCreditsRemaining": 327,
     "budget": {
-      "remaining": 335,
-      "checkedAt": "2026-12-25T20:35:25.965434+00:00",
-      "dailyCredits": {},
+      "remaining": 327,
+      "checkedAt": "2026-12-25T23:00:32.635878+00:00",
+      "dailyCredits": {
+        "core": 4,
+        "requests": 3,
+        "extra": 4
+      },
       "dailyLimits": {
         "core": 6,
         "preview": 2,
@@ -44,8 +51,8 @@
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-25T20:35:25.965434+00:00",
-    "runId": "51844371848"
+    "checkedAt": "2026-12-25T23:00:32.635878+00:00",
+    "runId": "51861063444"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -109,8 +116,8 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-25T20:35:46.622771+00:00",
+    "checkedAt": "2026-12-25T23:01:41.985582+00:00",
     "unresolved": 52,
-    "pending": 0
+    "pending": 10
   }
 }

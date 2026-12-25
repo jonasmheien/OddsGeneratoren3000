@@ -1,81 +1,7 @@
 {
-  "generatedAt": "2026-12-25T20:35:25.965434+00:00",
-  "expiresAt": "2026-12-26T20:35:25.965434+00:00",
+  "generatedAt": "2026-12-25T23:00:32.635878+00:00",
+  "expiresAt": "2026-12-26T23:00:32.635878+00:00",
   "picks": [
-    {
-      "predictionSources": [
-        "Vitibet"
-      ],
-      "predictionSourceUrl": "https://www.vitibet.com/index.php?clanek=match-detail&sekce=fotbal&lang=en&fixture_id=1563354",
-      "fixtureKey": "2026-12-26|qpr|bristolcity",
-      "publicationKey": "2026-12-26|qpr|bristolcity",
-      "matchId": "562031",
-      "home": "QPR",
-      "away": "Bristol City",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "H",
-      "label": "Hjemmeseier",
-      "probability": 0.5363,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|bolton|burnley",
-      "publicationKey": "2026-12-26|bolton|burnley",
-      "matchId": "562025",
-      "home": "Bolton",
-      "away": "Burnley",
-      "league": "Championship",
-      "kickoff": "2026-12-26T12:30:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.6107,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|cardiff|millwall",
-      "publicationKey": "2026-12-26|cardiff|millwall",
-      "matchId": "562033",
-      "home": "Cardiff",
-      "away": "Millwall",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5908,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|tottenham|bournemouth",
-      "publicationKey": "2026-12-26|tottenham|bournemouth",
-      "matchId": "560709",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5837,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|westham|norwich",
-      "publicationKey": "2026-12-26|westham|norwich",
-      "matchId": "562029",
-      "home": "West Ham",
-      "away": "Norwich",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5783,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
     {
       "fixtureKey": "2026-12-26|stjohnstone|aberdeen",
       "publicationKey": "2026-12-26|stjohnstone|aberdeen",
@@ -88,91 +14,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5774,
       "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|hullcity|liverpool",
-      "publicationKey": "2026-12-26|hullcity|liverpool",
-      "matchId": "560710",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T17:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5774,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|stoke|wrexham",
-      "publicationKey": "2026-12-26|stoke|wrexham",
-      "matchId": "562032",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5747,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|fulham|brightonhove",
-      "publicationKey": "2026-12-26|fulham|brightonhove",
-      "matchId": "560708",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.573,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|portsmouth|watford",
-      "publicationKey": "2026-12-26|portsmouth|watford",
-      "matchId": "562027",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5702,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|newcastle|mancity",
-      "publicationKey": "2026-12-26|newcastle|mancity",
-      "matchId": "560707",
-      "home": "Newcastle",
-      "away": "Man City",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T20:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5679,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|everton|sunderland",
-      "publicationKey": "2026-12-26|everton|sunderland",
-      "matchId": "560705",
-      "home": "Everton",
-      "away": "Sunderland",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5625,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
+      "analysedAt": "2026-12-25T23:00:32.635878+00:00"
     },
     {
       "fixtureKey": "2026-12-26|kilmarnock|rangers",
@@ -186,35 +28,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5619,
       "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|prestonne|derbycounty",
-      "publicationKey": "2026-12-26|prestonne|derbycounty",
-      "matchId": "562035",
-      "home": "Preston NE",
-      "away": "Derby County",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.554,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|astonvilla|leedsunited",
-      "publicationKey": "2026-12-26|astonvilla|leedsunited",
-      "matchId": "560702",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T12:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5514,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
+      "analysedAt": "2026-12-25T23:00:32.635878+00:00"
     },
     {
       "fixtureKey": "2026-12-26|dundee|stmirren",
@@ -228,21 +42,7 @@
       "label": "Over 2,5 mål",
       "probability": 0.5439,
       "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|ipswichtown|brentford",
-      "publicationKey": "2026-12-26|ipswichtown|brentford",
-      "matchId": "560711",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "league": "Premier League",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5435,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
+      "analysedAt": "2026-12-25T23:00:32.635878+00:00"
     },
     {
       "fixtureKey": "2026-12-26|celtic|motherwell",
@@ -256,77 +56,7 @@
       "label": "Hjemmeseier",
       "probability": 0.5354,
       "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|lincolncity|westbrom",
-      "publicationKey": "2026-12-26|lincolncity|westbrom",
-      "matchId": "562034",
-      "home": "Lincoln City",
-      "away": "West Brom",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5324,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|charlton|southampton",
-      "publicationKey": "2026-12-26|charlton|southampton",
-      "matchId": "562036",
-      "home": "Charlton",
-      "away": "Southampton",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5306,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|blackburn|birmingham",
-      "publicationKey": "2026-12-26|blackburn|birmingham",
-      "matchId": "562028",
-      "home": "Blackburn",
-      "away": "Birmingham",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "O25",
-      "label": "Over 2,5 mål",
-      "probability": 0.5276,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|sheffieldutd|middlesbrough",
-      "publicationKey": "2026-12-26|sheffieldutd|middlesbrough",
-      "matchId": "562026",
-      "home": "Sheffield Utd",
-      "away": "Middlesbrough",
-      "league": "Championship",
-      "kickoff": "2026-12-26T12:30:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.517,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
-    },
-    {
-      "fixtureKey": "2026-12-26|wolverhampton|swansea",
-      "publicationKey": "2026-12-26|wolverhampton|swansea",
-      "matchId": "562030",
-      "home": "Wolverhampton",
-      "away": "Swansea",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00+00:00",
-      "market": "U25",
-      "label": "Under 2,5 mål",
-      "probability": 0.5116,
-      "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
+      "analysedAt": "2026-12-25T23:00:32.635878+00:00"
     },
     {
       "fixtureKey": "2026-12-26|falkirk|dundeeunited",
@@ -340,7 +70,7 @@
       "label": "Under 2,5 mål",
       "probability": 0.5084,
       "modelOnly": true,
-      "analysedAt": "2026-12-25T20:35:25.965434+00:00"
+      "analysedAt": "2026-12-25T23:00:32.635878+00:00"
     }
   ]
 }

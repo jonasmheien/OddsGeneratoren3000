@@ -1,53 +1,88 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-23T00:24:39.475757+00:00",
+  "generatedAt": "2026-12-25T23:01:41.985582+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 278,
+    "total": 288,
     "wins": 84,
     "losses": 142,
     "settled": 226,
     "voids": 0,
     "unverified": 52,
-    "pending": 0,
+    "pending": 10,
     "hitRatePct": 37.2
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 98,
+      "total": 102,
       "wins": 42,
       "losses": 23,
       "settled": 65,
       "voids": 0,
       "unverified": 33,
-      "pending": 0,
+      "pending": 4,
       "hitRatePct": 64.6
     },
     "high": {
       "label": "High Risk",
-      "total": 149,
+      "total": 154,
       "wins": 31,
       "losses": 99,
       "settled": 130,
       "voids": 0,
       "unverified": 19,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 23.8
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 31,
+      "total": 32,
       "wins": 11,
       "losses": 20,
       "settled": 31,
       "voids": 0,
       "unverified": 0,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 35.5
     }
   },
   "days": [
+    {
+      "date": "2026-12-26",
+      "categories": {
+        "safe": {
+          "total": 4,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 4,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "categories": {
@@ -1240,6 +1275,156 @@
     }
   ],
   "tips": [
+    {
+      "id": "156acb994e303edce44d78eb",
+      "editionDate": "2026-12-26",
+      "category": "high",
+      "home": "Wolverhampton",
+      "away": "Swansea",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.83,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "74bcf2f9b0ae343a124fe77a",
+      "editionDate": "2026-12-26",
+      "category": "high",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.83,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "c548d7660fa1eb47bc520c72",
+      "editionDate": "2026-12-26",
+      "category": "safe",
+      "home": "West Ham",
+      "away": "Norwich",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.58,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "1590033f4c507dd2ef878a7b",
+      "editionDate": "2026-12-26",
+      "category": "safe",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 1.53,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "93e010f93ba96ee2db997894",
+      "editionDate": "2026-12-26",
+      "category": "high",
+      "home": "Newcastle",
+      "away": "Man City",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.65,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "a2f36c67290fa3afa2d1e210",
+      "editionDate": "2026-12-26",
+      "category": "high",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.65,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "2172bfe736fd47cf6ca77316",
+      "editionDate": "2026-12-26",
+      "category": "safe",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.59,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "37ccc5de944d10f9db889338",
+      "editionDate": "2026-12-26",
+      "category": "high",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.48,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "fa15274a9905eb4e09ab9ea6",
+      "editionDate": "2026-12-26",
+      "category": "safe",
+      "home": "Bolton",
+      "away": "Burnley",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.18,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "93617c20fc0164db056a5723",
+      "editionDate": "2026-12-26",
+      "category": "watch",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.38,
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "5e832702c5a1755e170c03a2",
       "editionDate": "2026-12-22",
@@ -6978,30 +7163,6 @@
   "resultFeed": {
     "state": "checked",
     "sources": [
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "UEFA",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
       {
         "provider": "football-data.org",
         "state": "checked",

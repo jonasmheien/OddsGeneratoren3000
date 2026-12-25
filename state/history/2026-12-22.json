@@ -1,0 +1,1169 @@
+{
+  "version": 3,
+  "recommendations": [],
+  "safeBets": [
+    {
+      "matchId": "odds:4f1841a9aef77583f8479fb1c91b014b",
+      "home": "Sporting Lisbon",
+      "away": "Estoril",
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "league": "Primeira Liga",
+      "market": "H",
+      "marketType": "match_result",
+      "label": "Hjemmeseier",
+      "price": 1.16,
+      "bookmakers": 19,
+      "oddsUpdatedAt": "2026-12-22T19:24:50Z",
+      "oddsSource": "The Odds API · bookmaker-median",
+      "probability": 0.8039,
+      "category": "safe",
+      "qualificationTier": "market",
+      "_candidateType": "market",
+      "rationale": [
+        "Markedsbasert kandidat: omtrent 80 % etter bookmaker-marginkorreksjon.",
+        "Pris fra 19 bookmakere. Ikke dokumentert spillverdi."
+      ],
+      "fixtureKey": "2026-12-22|sportinglisbon|estoril",
+      "marketIdentity": {
+        "family": "match_result",
+        "period": "full_time",
+        "line": null,
+        "subject": null,
+        "outcome": "home"
+      },
+      "publicationKey": "2026-12-22|sportinglisbon|estoril",
+      "selectionId": "v40:9883ce9d42c10834fc08",
+      "result": {
+        "status": "scheduled"
+      }
+    }
+  ],
+  "highRisk": [],
+  "coverage": {
+    "upcomingMatches": 2,
+    "matchedOdds": 1,
+    "withModel": 1,
+    "oddsWithVerifiedForm": 0,
+    "nationalWithModel": 0,
+    "externalPredictions": 0,
+    "webPredictions": 0,
+    "manualPredictions": 0,
+    "apiPredictions": 0,
+    "safeFound": 1,
+    "highFound": 0,
+    "targetPerCategory": [
+      3,
+      5
+    ],
+    "qualified": 0
+  },
+  "sources": [
+    {
+      "name": "football-data.org",
+      "role": "Kampdata og form",
+      "state": "connected"
+    },
+    {
+      "name": "The Odds API",
+      "role": "Bookmakerodds",
+      "state": "connected"
+    },
+    {
+      "name": "API-Football Predictions",
+      "role": "Uavhengig modell",
+      "state": "not_connected"
+    },
+    {
+      "name": "Vitibet",
+      "role": "Fotballtips sammenholdt med verifisert lagform",
+      "state": "empty"
+    },
+    {
+      "name": "Eksterne prognoser",
+      "role": "Kildeangitte, manuelt innlagte vurderinger",
+      "state": "not_connected"
+    },
+    {
+      "name": "Sportmonks",
+      "role": "Verifisert kampform og oppsett i Danmark og Skottland",
+      "state": "connected"
+    }
+  ],
+  "visualAssets": {
+    "licensedCrests": false
+  },
+  "qualityGate": {
+    "minimumFormMatchesPerTeam": 5,
+    "minimumSpecialStatisticsPerTeam": 8,
+    "maximumOddsAgeHours": 6,
+    "oneBookmakerRequiresSamples": 8,
+    "minimumConservativeScenarioEdge": 0.02,
+    "explanation": "Ukalibrert sannsynlighetsmodell. Kun positiv forventet verdi i et konservativt scenario, ikke påvist langsiktig avkastning."
+  },
+  "generatedAt": "2026-12-22T19:24:39.336543+00:00",
+  "localDate": "2026-12-22",
+  "dataStatus": {
+    "fixtures": "ok",
+    "odds": "ok",
+    "teamFormRequests": 0,
+    "fixtureCount": 2831,
+    "sportmonks": {
+      "state": "ok",
+      "matches": 128,
+      "finished": 128,
+      "upcoming": 0,
+      "pages": 7,
+      "error": null
+    },
+    "matchdayDiscovery": {
+      "targetDate": "2026-12-22",
+      "catalogAvailable": true,
+      "matchesBySport": {
+        "soccer_portugal_primeira_liga": 1
+      },
+      "selected": [
+        "soccer_portugal_primeira_liga"
+      ],
+      "errors": [],
+      "checkedSports": 13,
+      "failedSports": 0
+    },
+    "internationalSportsSelected": [],
+    "oddsCreditsRemaining": 335,
+    "oddsBudgetLimited": false,
+    "requestedLeagues": [
+      "soccer_portugal_primeira_liga"
+    ],
+    "oddsMarketKeys": [
+      "h2h",
+      "totals"
+    ],
+    "extraMarketsSkippedQuota": true,
+    "extraEventsLoaded": 0,
+    "successfulOddsRequests": 1,
+    "failedOddsRequests": 0,
+    "oddsEventCount": 2,
+    "oddsBudget": {
+      "remaining": 335,
+      "checkedAt": "2026-12-22T19:24:39.336543+00:00",
+      "dailyCredits": {
+        "core": 4,
+        "requests": 3,
+        "extra": 3
+      },
+      "dailyLimits": {
+        "core": 6,
+        "preview": 2,
+        "extra": 4
+      },
+      "cacheHits": 0,
+      "denied": [],
+      "uncertainCredits": 0
+    },
+    "oddsFixtureSource": "The Odds API (bookmaker listings)",
+    "oddsFirstFixtures": 1,
+    "officialFormBridge": {
+      "historyFixturesAvailable": 1167,
+      "matchedOddsTeams": 1,
+      "oddsFixturesWithBothTeamsMatched": 0
+    },
+    "additionalFormBridge": {
+      "mode": "cached",
+      "sourceCount": 12,
+      "completedFixtures": 1533,
+      "lastAttempt": "2026-12-22T00:44:19.820526+00:00",
+      "errors": [],
+      "teamsLinked": 0,
+      "fixturesTouched": 0,
+      "historyMatches": 1533
+    },
+    "externalPredictionsStatus": "not_configured",
+    "vitibet": {
+      "state": "empty",
+      "read": 3,
+      "matched": 0,
+      "failedDates": []
+    },
+    "coverageByLeague": {
+      "PPL": {
+        "upcoming": 1,
+        "withOdds": 0,
+        "withModel": 1,
+        "eligible": 0
+      },
+      "ODDS-PPL": {
+        "upcoming": 1,
+        "withOdds": 1,
+        "withModel": 0,
+        "eligible": 0
+      }
+    },
+    "analysisReadiness": {
+      "upcoming": 2,
+      "matchedOdds": 1,
+      "withModel": 1,
+      "recommended": 0,
+      "safe": 1,
+      "highRisk": 0,
+      "message": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
+    }
+  },
+  "errors": [],
+  "method": "Konservativ ikke-kalibrert Poisson-baseline fra siste inntil 6 registrerte resultater. Screening er en hypotese, ikke dokumentert positiv forventningsverdi.",
+  "matches": [
+    {
+      "id": "567384",
+      "league": "Primeira Liga",
+      "leagueCode": "PPL",
+      "leagueCrest": "https://crests.football-data.org/PPL.png",
+      "homeCrest": "https://crests.football-data.org/5613.png",
+      "awayCrest": "https://crests.football-data.org/5527.png",
+      "home": "Braga",
+      "away": "Acad. Viseu",
+      "homeAliases": [
+        "Sporting Clube de Braga"
+      ],
+      "awayAliases": [
+        "Académico de Viseu FC"
+      ],
+      "kickoff": "2026-12-22T18:45:00+00:00",
+      "status": "IN_PLAY",
+      "formHome": "LWDWWLLLDWLWWD",
+      "formAway": "DLLLWWWWWWLDLD",
+      "formMatchesHome": [
+        {
+          "matchId": "567381",
+          "source": "football-data.org",
+          "sourceMatchId": "567381",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-14T20:15:00Z",
+          "localDate": "2026-12-14",
+          "homeTeam": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Sport Lisboa e Benfica",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567372",
+          "source": "football-data.org",
+          "sourceMatchId": "567372",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-05T20:30:00Z",
+          "localDate": "2026-12-05",
+          "homeTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "awayTeam": {
+            "id": 712,
+            "name": "FC Arouca"
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Arouca",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567359",
+          "source": "football-data.org",
+          "sourceMatchId": "567359",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-30T20:15:00Z",
+          "localDate": "2026-11-30",
+          "homeTeam": {
+            "id": 6618,
+            "name": "Casa Pia AC"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Borte",
+          "opponent": "Casa Pia AC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567354",
+          "source": "football-data.org",
+          "sourceMatchId": "567354",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-08T20:30:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 496,
+            "name": "Rio Ave FC"
+          },
+          "awayTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Rio Ave FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567339",
+          "source": "football-data.org",
+          "sourceMatchId": "567339",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-01T20:30:00Z",
+          "localDate": "2026-11-01",
+          "homeTeam": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga"
+          },
+          "awayTeam": {
+            "id": 5531,
+            "name": "FC Famalicão"
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "analyzedTeamId": 5613,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Famalicão",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "567375",
+          "source": "football-data.org",
+          "sourceMatchId": "567375",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-11T20:15:00Z",
+          "localDate": "2026-12-11",
+          "homeTeam": {
+            "id": 5527,
+            "name": "Académico de Viseu FC"
+          },
+          "awayTeam": {
+            "id": 712,
+            "name": "FC Arouca"
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "analyzedTeamId": 5527,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Arouca",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567373",
+          "source": "football-data.org",
+          "sourceMatchId": "567373",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-06T20:30:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 5531,
+            "name": "FC Famalicão"
+          },
+          "awayTeam": {
+            "id": 5527,
+            "name": "Académico de Viseu FC"
+          },
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "analyzedTeamId": 5527,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "FC Famalicão",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567364",
+          "source": "football-data.org",
+          "sourceMatchId": "567364",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-28T18:00:00Z",
+          "localDate": "2026-11-28",
+          "homeTeam": {
+            "id": 5527,
+            "name": "Académico de Viseu FC"
+          },
+          "awayTeam": {
+            "id": 7822,
+            "name": "FC Alverca"
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "analyzedTeamId": 5527,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "FC Alverca",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567352",
+          "source": "football-data.org",
+          "sourceMatchId": "567352",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-08T15:30:00Z",
+          "localDate": "2026-11-08",
+          "homeTeam": {
+            "id": 5529,
+            "name": "CD Nacional"
+          },
+          "awayTeam": {
+            "id": 5527,
+            "name": "Académico de Viseu FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 5527,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "CD Nacional",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567345",
+          "source": "football-data.org",
+          "sourceMatchId": "567345",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-01T18:00:00Z",
+          "localDate": "2026-11-01",
+          "homeTeam": {
+            "id": 5527,
+            "name": "Académico de Viseu FC"
+          },
+          "awayTeam": {
+            "id": 496,
+            "name": "Rio Ave FC"
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "analyzedTeamId": 5527,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 1,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Rio Ave FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.445,
+          "U": 0.2592,
+          "B": 0.2957,
+          "O25": 0.4845,
+          "U25": 0.5155,
+          "O35": 0.2666,
+          "BTTS": 0.5246,
+          "O15": 0.7365,
+          "U15": 0.2635,
+          "U35": 0.7316,
+          "BTTSN": 0.4754,
+          "THO05": 0.7701,
+          "THU05": 0.2299,
+          "THO15": 0.4321,
+          "THU15": 0.5679,
+          "THO25": 0.1837,
+          "THU25": 0.8163,
+          "TAO05": 0.6834,
+          "TAU05": 0.3166,
+          "TAO15": 0.3192,
+          "TAU15": 0.6808,
+          "TAO25": 0.1099,
+          "TAU25": 0.8901,
+          "H1O05": 0.6539,
+          "H1O15": 0.2867,
+          "H1U15": 0.7133
+        },
+        "expectedGoals": [
+          1.47,
+          1.15
+        ],
+        "sample": [
+          14,
+          14
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          8.88,
+          8.56
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {
+        "B": {
+          "price": 6.75,
+          "source": "The Odds API · bookmaker-median",
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "winamax_de"
+        },
+        "H": {
+          "price": 1.54,
+          "source": "The Odds API · bookmaker-median",
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "pinnacle"
+        },
+        "U": {
+          "price": 3.3,
+          "source": "The Odds API · bookmaker-median",
+          "books": 18,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "nordicbet"
+        },
+        "O15": {
+          "price": 1.6,
+          "source": "The Odds API · bookmaker-median",
+          "books": 9,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "tipico_de"
+        },
+        "U15": {
+          "price": 2.15,
+          "source": "The Odds API · bookmaker-median",
+          "books": 9,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "betsson"
+        }
+      },
+      "predictions": []
+    },
+    {
+      "id": "567385",
+      "league": "Primeira Liga",
+      "leagueCode": "PPL",
+      "leagueCrest": "https://crests.football-data.org/PPL.png",
+      "homeCrest": "https://crests.football-data.org/498.png",
+      "awayCrest": "https://crests.football-data.org/582.png",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "homeAliases": [
+        "Sporting Clube de Portugal"
+      ],
+      "awayAliases": [
+        "GD Estoril Praia"
+      ],
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "status": "TIMED",
+      "formHome": "WWLWWLWDDWWWWD",
+      "formAway": "WDLLLLLLDLLLD",
+      "formMatchesHome": [
+        {
+          "matchId": "567376",
+          "source": "football-data.org",
+          "sourceMatchId": "567376",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-12T20:30:00Z",
+          "localDate": "2026-12-12",
+          "homeTeam": {
+            "id": 5533,
+            "name": "Gil Vicente FC"
+          },
+          "awayTeam": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal"
+          },
+          "homeGoals": 0,
+          "awayGoals": 4,
+          "analyzedTeamId": 498,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 4,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Gil Vicente FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567365",
+          "source": "football-data.org",
+          "sourceMatchId": "567365",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-04T20:15:00Z",
+          "localDate": "2026-12-04",
+          "homeTeam": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal"
+          },
+          "awayTeam": {
+            "id": 5575,
+            "name": "CS Marítimo"
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "analyzedTeamId": 498,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 3,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "CS Marítimo",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567358",
+          "source": "football-data.org",
+          "sourceMatchId": "567358",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-29T20:30:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 503,
+            "name": "FC Porto"
+          },
+          "awayTeam": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 498,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 2,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "FC Porto",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567350",
+          "source": "football-data.org",
+          "sourceMatchId": "567350",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-07T20:30:00Z",
+          "localDate": "2026-11-07",
+          "homeTeam": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal"
+          },
+          "awayTeam": {
+            "id": 583,
+            "name": "Moreirense FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "analyzedTeamId": 498,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "Moreirense FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567344",
+          "source": "football-data.org",
+          "sourceMatchId": "567344",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-10-30T20:15:00Z",
+          "localDate": "2026-10-30",
+          "homeTeam": {
+            "id": 6618,
+            "name": "Casa Pia AC"
+          },
+          "awayTeam": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal"
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "analyzedTeamId": 498,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Borte",
+          "opponent": "Casa Pia AC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formMatchesAway": [
+        {
+          "matchId": "567380",
+          "source": "football-data.org",
+          "sourceMatchId": "567380",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-12T15:30:00Z",
+          "localDate": "2026-12-12",
+          "homeTeam": {
+            "id": 582,
+            "name": "GD Estoril Praia"
+          },
+          "awayTeam": {
+            "id": 5530,
+            "name": "CD Santa Clara"
+          },
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "analyzedTeamId": 582,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 2,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "W",
+          "venueLabel": "Hjemme",
+          "opponent": "CD Santa Clara",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567370",
+          "source": "football-data.org",
+          "sourceMatchId": "567370",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-12-06T18:00:00Z",
+          "localDate": "2026-12-06",
+          "homeTeam": {
+            "id": 582,
+            "name": "GD Estoril Praia"
+          },
+          "awayTeam": {
+            "id": 5543,
+            "name": "Vitória SC"
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "analyzedTeamId": 582,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 0,
+          "resultForAnalyzedTeam": "D",
+          "venueLabel": "Hjemme",
+          "opponent": "Vitória SC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567363",
+          "source": "football-data.org",
+          "sourceMatchId": "567363",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-11-29T18:00:00Z",
+          "localDate": "2026-11-29",
+          "homeTeam": {
+            "id": 5533,
+            "name": "Gil Vicente FC"
+          },
+          "awayTeam": {
+            "id": 582,
+            "name": "GD Estoril Praia"
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "analyzedTeamId": 582,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "Gil Vicente FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567338",
+          "source": "football-data.org",
+          "sourceMatchId": "567338",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-10-31T20:30:00Z",
+          "localDate": "2026-10-31",
+          "homeTeam": {
+            "id": 503,
+            "name": "FC Porto"
+          },
+          "awayTeam": {
+            "id": 582,
+            "name": "GD Estoril Praia"
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "analyzedTeamId": 582,
+          "analyzedTeamSide": "away",
+          "analyzedTeamGoals": 0,
+          "opponentGoals": 4,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Borte",
+          "opponent": "FC Porto",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        },
+        {
+          "matchId": "567336",
+          "source": "football-data.org",
+          "sourceMatchId": "567336",
+          "competition": "Primeira Liga",
+          "competitionCode": "PPL",
+          "kickoffUtc": "2026-10-25T15:30:00Z",
+          "localDate": "2026-10-25",
+          "homeTeam": {
+            "id": 582,
+            "name": "GD Estoril Praia"
+          },
+          "awayTeam": {
+            "id": 583,
+            "name": "Moreirense FC"
+          },
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "analyzedTeamId": 582,
+          "analyzedTeamSide": "home",
+          "analyzedTeamGoals": 1,
+          "opponentGoals": 3,
+          "resultForAnalyzedTeam": "L",
+          "venueLabel": "Hjemme",
+          "opponent": "Moreirense FC",
+          "status": "FINISHED",
+          "verified": true,
+          "displayComplete": true
+        }
+      ],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 14,
+          "displayable": 5,
+          "issues": []
+        },
+        "away": {
+          "verified": 13,
+          "displayable": 5,
+          "issues": []
+        }
+      },
+      "model": {
+        "probabilities": {
+          "H": 0.6159,
+          "U": 0.2149,
+          "B": 0.1692,
+          "O25": 0.5402,
+          "U25": 0.4598,
+          "O35": 0.3172,
+          "BTTS": 0.509,
+          "O15": 0.7756,
+          "U15": 0.2244,
+          "U35": 0.683,
+          "BTTSN": 0.491,
+          "THO05": 0.8563,
+          "THU05": 0.1437,
+          "THO15": 0.5775,
+          "THU15": 0.4225,
+          "THO25": 0.3071,
+          "THU25": 0.6929,
+          "TAO05": 0.5934,
+          "TAU05": 0.4066,
+          "TAO15": 0.2275,
+          "TAU15": 0.7725,
+          "TAO25": 0.0629,
+          "TAU25": 0.9371,
+          "H1O05": 0.6867,
+          "H1O15": 0.3231,
+          "H1U15": 0.6769
+        },
+        "expectedGoals": [
+          1.94,
+          0.9
+        ],
+        "sample": [
+          14,
+          13
+        ],
+        "quality": "basic",
+        "effectiveSample": [
+          8.53,
+          7.84
+        ],
+        "modelMethod": "strength_adjusted_v21",
+        "historyWindowDays": 180
+      },
+      "odds": {},
+      "predictions": []
+    },
+    {
+      "id": "odds:4f1841a9aef77583f8479fb1c91b014b",
+      "league": "Primeira Liga",
+      "leagueCode": "ODDS-PPL",
+      "leagueCrest": null,
+      "homeCrest": null,
+      "awayCrest": null,
+      "home": "Sporting Lisbon",
+      "away": "Estoril",
+      "homeAliases": [
+        "Sporting Lisbon"
+      ],
+      "awayAliases": [
+        "Estoril"
+      ],
+      "kickoff": "2026-12-22T20:45:00+00:00",
+      "status": "SCHEDULED",
+      "formHome": "",
+      "formAway": "",
+      "formMatchesHome": [],
+      "formMatchesAway": [],
+      "formHistoryDiagnostics": {
+        "home": {
+          "verified": 0,
+          "displayable": 0,
+          "issues": [
+            "team_match_uncertain"
+          ]
+        },
+        "away": {
+          "verified": 0,
+          "displayable": 0,
+          "issues": []
+        }
+      },
+      "model": null,
+      "odds": {
+        "B": {
+          "price": 13.0,
+          "source": "The Odds API · bookmaker-median",
+          "books": 19,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "unibet_fr"
+        },
+        "H": {
+          "price": 1.16,
+          "source": "The Odds API · bookmaker-median",
+          "books": 19,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "betsson"
+        },
+        "U": {
+          "price": 7.5,
+          "source": "The Odds API · bookmaker-median",
+          "books": 19,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "williamhill"
+        },
+        "O35": {
+          "price": 1.8,
+          "source": "The Odds API · bookmaker-median",
+          "books": 10,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "marathonbet"
+        },
+        "U35": {
+          "price": 1.94,
+          "source": "The Odds API · bookmaker-median",
+          "books": 10,
+          "lastUpdated": "2026-12-22T19:24:50Z",
+          "sampleBook": "marathonbet"
+        },
+        "O25": {
+          "price": 1.32,
+          "source": "The Odds API · bookmaker-median",
+          "books": 2,
+          "lastUpdated": "2026-12-22T19:24:19Z",
+          "sampleBook": "betsson"
+        },
+        "U25": {
+          "price": 3.35,
+          "source": "The Odds API · bookmaker-median",
+          "books": 2,
+          "lastUpdated": "2026-12-22T19:24:19Z",
+          "sampleBook": "betsson"
+        }
+      },
+      "predictions": []
+    }
+  ],
+  "scorePredictions": {
+    "games": [
+      {
+        "matchId": "567385",
+        "home": "Sporting CP",
+        "away": "Estoril Praia",
+        "kickoff": "2026-12-22T20:45:00+00:00",
+        "league": "Primeira Liga",
+        "sources": [],
+        "consensus": null,
+        "ownModel": {
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "method": "Uavhengig Poisson-modell fra registrerte kampresultater"
+        }
+      },
+      {
+        "matchId": "odds:4f1841a9aef77583f8479fb1c91b014b",
+        "home": "Sporting Lisbon",
+        "away": "Estoril",
+        "kickoff": "2026-12-22T20:45:00+00:00",
+        "league": "Primeira Liga",
+        "sources": [],
+        "consensus": null,
+        "ownModel": null
+      }
+    ],
+    "sourceForecasts": 0,
+    "fixturesWithConsensus": 0,
+    "issues": [],
+    "method": "Lik vekt for ulike, kildeangitte resultattips; krever minst to uavhengige kilder for samlet prognose",
+    "coverageNote": "Forebet, Vitibet, PredictZ og WinDrawWin kan inkluderes ved manuelt registrerte, datostemplede resultattips med kildelenker. Kildeinnholdet kontrolleres ikke automatisk. API-Football krever egen API-nøkkel. Egen modell holdes separat."
+  },
+  "observations": [],
+  "modelVersion": "2.0-foundation",
+  "qualityAudit": {
+    "screened": 12,
+    "qualified": 0,
+    "topLimit": 5,
+    "observations": 0,
+    "rejections": {
+      "kamp_ikke_kommende": 5,
+      "manglende_kamphistorikk": 7
+    },
+    "calibrated": false,
+    "method": "Eksplisitt sensitivitetsscenario, markedsforankring og usikkerhetstrekk; ikke validert som konfidensintervall",
+    "coverageLimit": "Tilgjengelige kilde-/bookmakerodds, ikke alle globale markeder",
+    "whyNoPicks": "Vanligste avvisning skyldtes manglende verifisert kamphistorikk."
+  },
+  "interestingObjects": [],
+  "finalSelection": {
+    "version": 40,
+    "policy": "one_active_selection_per_real_fixture",
+    "rankedRecommendations": false,
+    "mainCategoriesOnly": true,
+    "categories": {
+      "safe": 1,
+      "high": 0,
+      "watch": 0
+    },
+    "target": [
+      3,
+      5
+    ],
+    "shortfalls": {
+      "safe": "For få konfliktfrie, kildebaserte kandidater.",
+      "high": "For få konfliktfrie, kildebaserte kandidater.",
+      "watch": "For få konfliktfrie, kildebaserte kandidater."
+    },
+    "rejected": {},
+    "trace": [
+      {
+        "fixture": "2026-12-22|sportinglisbon|estoril",
+        "selectionId": "v40:9883ce9d42c10834fc08",
+        "market": "H",
+        "group": "safe",
+        "reason": "selected"
+      }
+    ]
+  },
+  "editionDate": "2026-12-22",
+  "resultUpdatedAt": null,
+  "editionLocked": true
+}

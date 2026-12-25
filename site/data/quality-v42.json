@@ -1,27 +1,23 @@
 {
   "schemaVersion": 42,
-  "editionDate": "2026-12-22",
-  "editionGeneratedAt": "2026-12-22T19:24:39.336543+00:00",
-  "checkedAt": "2026-12-25T20:35:48.478502+00:00",
-  "freshness": "not_published",
-  "analysisAgeHours": 73.19,
+  "editionDate": "2026-12-26",
+  "editionGeneratedAt": "2026-12-25T23:00:32.635878+00:00",
+  "checkedAt": "2026-12-25T23:01:43.797702+00:00",
+  "freshness": "current",
+  "analysisAgeHours": 0.02,
   "data": {
-    "upcomingMatches": 2,
-    "matchesWithOdds": 1,
-    "oddsCoveragePct": 50.0,
-    "withModel": 1,
-    "oddsFixturesWithLinkedForm": 0,
-    "externalPredictions": 0,
-    "qualifiedRecommendations": 0,
-    "safeBets": 1,
-    "highRisk": 0,
-    "interestingObjects": 0,
-    "oddsCreditsRemaining": 335
+    "upcomingMatches": 37,
+    "matchesWithOdds": 32,
+    "oddsCoveragePct": 86.5,
+    "withModel": 36,
+    "oddsFixturesWithLinkedForm": 31,
+    "externalPredictions": 7,
+    "qualifiedRecommendations": 3,
+    "safeBets": 4,
+    "highRisk": 5,
+    "interestingObjects": 1,
+    "oddsCreditsRemaining": 327
   },
-  "issues": [
-    "Ingen dagsutgave publisert for i dag",
-    "Ingen odds-kamper har fullstendig koblet ekstern laghistorikk",
-    "Ingen eksterne prognoser er koblet til analysen"
-  ],
+  "issues": [],
   "note": "Dekning og kildetilgang er ikke et mål på historisk kalibrering, avkastning eller positiv forventet verdi."
 }

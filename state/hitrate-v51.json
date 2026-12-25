@@ -9601,6 +9601,226 @@
       "result": {
         "status": "unverified"
       }
+    },
+    {
+      "matchId": "562030",
+      "home": "Wolverhampton",
+      "away": "Swansea",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.83,
+      "id": "156acb994e303edce44d78eb",
+      "selectionKey": "2026-12-26|wolverhampton|swansea|B",
+      "category": "high",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "562030"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562032",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 1.53,
+      "id": "1590033f4c507dd2ef878a7b",
+      "selectionKey": "2026-12-26|stoke|wrexham|U25",
+      "category": "safe",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "562032"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560711",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.59,
+      "id": "2172bfe736fd47cf6ca77316",
+      "selectionKey": "2026-12-26|ipswichtown|brentford|O25",
+      "category": "safe",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "560711"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560710",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T17:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.48,
+      "id": "37ccc5de944d10f9db889338",
+      "selectionKey": "2026-12-26|hullcity|liverpool|U25",
+      "category": "high",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "560710"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:9f478edaec4fc063be0265735992857e",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.83,
+      "id": "74bcf2f9b0ae343a124fe77a",
+      "selectionKey": "2026-12-26|wolverhampton|swanseacity|B",
+      "category": "high",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "odds:9f478edaec4fc063be0265735992857e"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562028",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.38,
+      "id": "93617c20fc0164db056a5723",
+      "selectionKey": "2026-12-26|blackburn|birmingham|H",
+      "category": "watch",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "562028"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560707",
+      "home": "Newcastle",
+      "away": "Man City",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.65,
+      "id": "93e010f93ba96ee2db997894",
+      "selectionKey": "2026-12-26|newcastle|mancity|H",
+      "category": "high",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "560707"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:ea74062cacb8d0c5b9267b578f2c63db",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.65,
+      "id": "a2f36c67290fa3afa2d1e210",
+      "selectionKey": "2026-12-26|newcastleunited|mancity|H",
+      "category": "high",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "odds:ea74062cacb8d0c5b9267b578f2c63db"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562029",
+      "home": "West Ham",
+      "away": "Norwich",
+      "league": "Championship",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.58,
+      "id": "c548d7660fa1eb47bc520c72",
+      "selectionKey": "2026-12-26|westham|norwich|O25",
+      "category": "safe",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "562029"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562025",
+      "home": "Bolton",
+      "away": "Burnley",
+      "league": "Championship",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.18,
+      "id": "fa15274a9905eb4e09ab9ea6",
+      "selectionKey": "2026-12-26|bolton|burnley|O15",
+      "category": "safe",
+      "editionDate": "2026-12-26",
+      "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
+      "publicationRevision": "717f6d5d1b81f220d2e66b5a",
+      "sourceIds": [
+        "562025"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }
