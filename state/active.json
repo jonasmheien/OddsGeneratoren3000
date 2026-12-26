@@ -221,7 +221,14 @@
       "publicationKey": "2026-12-26|bolton|burnley",
       "selectionId": "v40:2a61235cf21ed2feb7ad",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-19&dateTo=2026-12-28",
+        "sourceMatchId": "562025"
       }
     },
     {
@@ -18266,6 +18273,6 @@
     ]
   },
   "editionDate": "2026-12-26",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-26T14:51:20.860236+00:00",
   "editionLocked": true
 }
