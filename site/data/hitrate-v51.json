@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-26T15:12:59.163805+00:00",
+  "generatedAt": "2026-12-26T15:42:54.354185+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 288,
@@ -1290,7 +1290,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
         }
       }
@@ -1322,7 +1322,12 @@
       "price": 1.58,
       "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -1341,7 +1346,7 @@
         "phase": "Live",
         "score": {
           "home": 0,
-          "away": 0
+          "away": 1
         }
       }
     },
@@ -7198,12 +7203,6 @@
       },
       {
         "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null

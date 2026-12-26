@@ -267,7 +267,7 @@
         "phase": "Live",
         "score": {
           "home": 0,
-          "away": 0
+          "away": 1
         }
       }
     },
@@ -343,7 +343,12 @@
       "publicationKey": "2026-12-26|westham|norwich",
       "selectionId": "v40:80ecc57d948afd9b3131",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     }
   ],
@@ -569,7 +574,7 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
         }
       }
@@ -18293,6 +18298,6 @@
     ]
   },
   "editionDate": "2026-12-26",
-  "resultUpdatedAt": "2026-12-26T15:12:59.163805+00:00",
+  "resultUpdatedAt": "2026-12-26T15:42:54.354185+00:00",
   "editionLocked": true
 }
