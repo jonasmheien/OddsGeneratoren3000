@@ -897,6 +897,97 @@
         "safe": [],
         "watch": []
       }
+    },
+    {
+      "id": "1844c1d5c0ea31bcfac483d6",
+      "editionGeneratedAt": "2026-12-26T19:26:10.471863+00:00",
+      "recordedAt": "2026-12-26T19:27:19.287Z",
+      "summary": {
+        "total": 2,
+        "qualified": 0,
+        "high": 2,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 2,
+        "withFormModel": 2,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 2
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560707",
+            "home": "Newcastle",
+            "away": "Man City",
+            "league": "Premier League",
+            "kickoff": "2026-12-26T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.7,
+            "probability": 0.2837,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-26T19:26:26Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "WDDWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4065,
+              "bookmakerImpliedProbability": 0.2574597306575125,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:ea74062cacb8d0c5b9267b578f2c63db",
+            "home": "Newcastle United",
+            "away": "Manchester City",
+            "league": "Premier League",
+            "kickoff": "2026-12-26T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.7,
+            "probability": 0.2837,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-26T19:26:26Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "WDDWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4065,
+              "bookmakerImpliedProbability": 0.2574597306575125,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }
