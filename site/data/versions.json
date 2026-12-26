@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-26",
+    "before": "2026-12-25T23:00:32.635878+00:00",
+    "after": "2026-12-26T17:43:35.815856+00:00",
+    "added": [],
+    "removed": [
+      {
+        "matchId": "560710",
+        "market": "U25",
+        "home": "Hull City",
+        "away": "Liverpool",
+        "label": "Under 2,5 mål",
+        "price": 2.48,
+        "category": "high",
+        "kickoff": "2026-12-26T17:30:00+00:00",
+        "reason": "Ikke kvalifisert i den nye analysen; årsak ikke bekreftet"
+      }
+    ],
+    "repriced": [
+      {
+        "matchId": "560707",
+        "market": "H",
+        "oldPrice": 3.65,
+        "newPrice": 3.7
+      },
+      {
+        "matchId": "odds:ea74062cacb8d0c5b9267b578f2c63db",
+        "market": "H",
+        "oldPrice": 3.65,
+        "newPrice": 3.7
+      }
+    ],
+    "changeCounts": {
+      "removed": 1,
+      "added": 0,
+      "repriced": 2
+    }
+  },
+  {
     "date": "2026-12-22",
     "before": "2026-12-22T00:44:19.820526+00:00",
     "after": "2026-12-22T19:24:39.336543+00:00",
@@ -660,19 +698,6 @@
     "date": "2026-11-11",
     "before": "2026-11-11T19:07:46.422431+00:00",
     "after": "2026-11-11T19:14:05.989391+00:00",
-    "added": [],
-    "removed": [],
-    "repriced": [],
-    "changeCounts": {
-      "removed": 0,
-      "added": 0,
-      "repriced": 0
-    }
-  },
-  {
-    "date": "2026-11-11",
-    "before": "2026-11-11T16:09:20.817660+00:00",
-    "after": "2026-11-11T19:07:46.422431+00:00",
     "added": [],
     "removed": [],
     "repriced": [],
