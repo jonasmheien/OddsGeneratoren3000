@@ -682,6 +682,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "7ec0f46f6475a442fe4d3a26",
+      "editionGeneratedAt": "2026-12-25T23:00:32.635878+00:00",
+      "recordedAt": "2026-12-26T15:12:59.044Z",
+      "summary": {
+        "total": 3,
+        "qualified": 0,
+        "high": 3,
+        "safe": 0,
+        "watch": 0,
+        "withBothFive": 3,
+        "withFormModel": 3,
+        "marketBased": 0,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 3
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560710",
+            "home": "Hull City",
+            "away": "Liverpool",
+            "league": "Premier League",
+            "kickoff": "2026-12-26T17:30:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.48,
+            "probability": 0.4355,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-25T23:00:48Z",
+            "bookmakerCount": 6,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWWDW",
+              "awayLastFive": "WDLWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5774,
+              "bookmakerImpliedProbability": 0.38,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "560707",
+            "home": "Newcastle",
+            "away": "Man City",
+            "league": "Premier League",
+            "kickoff": "2026-12-26T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.65,
+            "probability": 0.2847,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-25T23:00:48Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "WDDWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4065,
+              "bookmakerImpliedProbability": 0.2600710387247682,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "odds:ea74062cacb8d0c5b9267b578f2c63db",
+            "home": "Newcastle United",
+            "away": "Manchester City",
+            "league": "Premier League",
+            "kickoff": "2026-12-26T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 3.65,
+            "probability": 0.2847,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-25T23:00:48Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWW",
+              "awayLastFive": "WDDWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4065,
+              "bookmakerImpliedProbability": 0.2600710387247682,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [],
+        "watch": []
+      }
     }
   ]
 }

@@ -263,7 +263,12 @@
       "publicationKey": "2026-12-26|stoke|wrexham",
       "selectionId": "v40:5249640fd5be792a9a1b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -298,7 +303,12 @@
       "publicationKey": "2026-12-26|ipswichtown|brentford",
       "selectionId": "v40:1f2510d0c361b6eb29e5",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -556,7 +566,12 @@
       "publicationKey": "2026-12-26|wolverhampton|swansea",
       "selectionId": "v40:21b9b0de5a01a339c518",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -17998,7 +18013,12 @@
       "publicationKey": "2026-12-26|blackburn|birmingham",
       "selectionId": "v40:4e8b58bbda33134881cf",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -18273,6 +18293,6 @@
     ]
   },
   "editionDate": "2026-12-26",
-  "resultUpdatedAt": "2026-12-26T14:51:20.860236+00:00",
+  "resultUpdatedAt": "2026-12-26T15:12:59.163805+00:00",
   "editionLocked": true
 }
