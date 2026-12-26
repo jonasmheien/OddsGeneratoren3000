@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-26|newcastle|mancity",
       "selectionId": "v40:e4d2744bf9f762048374",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 2
+        }
       }
     },
     {
@@ -187,7 +192,12 @@
       "publicationKey": "2026-12-26|newcastle|mancity",
       "selectionId": "v40:e4d2744bf9f762048374",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 2
+        }
       }
     },
     {
@@ -5656,6 +5666,6 @@
     ]
   },
   "editionDate": "2026-12-26",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-26T21:58:19.466553+00:00",
   "editionLocked": true
 }
