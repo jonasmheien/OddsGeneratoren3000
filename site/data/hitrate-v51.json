@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-26T21:58:19.466553+00:00",
+  "generatedAt": "2026-12-26T22:50:12.222403+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 288,
     "wins": 86,
-    "losses": 147,
-    "settled": 233,
+    "losses": 148,
+    "settled": 234,
     "voids": 0,
     "unverified": 53,
-    "pending": 2,
-    "hitRatePct": 36.9
+    "pending": 1,
+    "hitRatePct": 36.8
   },
   "categories": {
     "safe": {
@@ -28,12 +28,12 @@
       "label": "High Risk",
       "total": 154,
       "wins": 32,
-      "losses": 100,
-      "settled": 132,
+      "losses": 101,
+      "settled": 133,
       "voids": 0,
       "unverified": 20,
-      "pending": 2,
-      "hitRatePct": 24.2
+      "pending": 1,
+      "hitRatePct": 24.1
     },
     "watch": {
       "label": "Interessante objekter",
@@ -64,12 +64,12 @@
         "high": {
           "total": 5,
           "wins": 1,
-          "losses": 1,
-          "settled": 2,
+          "losses": 2,
+          "settled": 3,
           "voids": 0,
           "unverified": 1,
-          "pending": 2,
-          "hitRatePct": 50.0
+          "pending": 1,
+          "hitRatePct": 33.3
         },
         "watch": {
           "total": 1,
@@ -1368,12 +1368,14 @@
       "price": 3.65,
       "firstPublishedAt": "2026-12-25T23:01:41.911000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-19&dateTo=2026-12-28",
+        "sourceMatchId": "560707"
       }
     },
     {
@@ -7220,11 +7222,11 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 2,
+        "matchedFixtures": 1,
         "error": null
       }
     ],
-    "matchedFixtures": 2
+    "matchedFixtures": 1
   },
   "publicationPolicy": {
     "version": 53,

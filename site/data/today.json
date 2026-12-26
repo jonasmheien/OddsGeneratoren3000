@@ -60,12 +60,14 @@
       "publicationKey": "2026-12-26|newcastle|mancity",
       "selectionId": "v40:e4d2744bf9f762048374",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-19&dateTo=2026-12-28",
+        "sourceMatchId": "560707"
       }
     },
     {
@@ -192,12 +194,14 @@
       "publicationKey": "2026-12-26|newcastle|mancity",
       "selectionId": "v40:e4d2744bf9f762048374",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 1,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-19&dateTo=2026-12-28",
+        "sourceMatchId": "560707"
       }
     },
     {
@@ -5666,6 +5670,6 @@
     ]
   },
   "editionDate": "2026-12-26",
-  "resultUpdatedAt": "2026-12-26T21:58:19.466553+00:00",
+  "resultUpdatedAt": "2026-12-26T22:50:12.222403+00:00",
   "editionLocked": true
 }
