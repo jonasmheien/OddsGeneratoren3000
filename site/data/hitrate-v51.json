@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-26T23:36:59.292615+00:00",
+  "generatedAt": "2026-12-27T18:07:20.854079+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 288,
+    "total": 289,
     "wins": 86,
     "losses": 148,
     "settled": 234,
     "voids": 0,
     "unverified": 54,
-    "pending": 0,
+    "pending": 1,
     "hitRatePct": 36.8
   },
   "categories": {
@@ -26,13 +26,13 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 154,
+      "total": 155,
       "wins": 32,
       "losses": 101,
       "settled": 133,
       "voids": 0,
       "unverified": 21,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 24.1
     },
     "watch": {
@@ -48,6 +48,41 @@
     }
   },
   "days": [
+    {
+      "date": "2026-12-27",
+      "categories": {
+        "safe": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "categories": {
@@ -1275,6 +1310,21 @@
     }
   ],
   "tips": [
+    {
+      "id": "48fb7e4db525847ab2e05134",
+      "editionDate": "2026-12-27",
+      "category": "high",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 7.2,
+      "firstPublishedAt": "2026-12-27T18:07:20.764000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "156acb994e303edce44d78eb",
       "editionDate": "2026-12-26",
