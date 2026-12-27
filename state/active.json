@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-27|crystalpalace|arsenal",
       "selectionId": "v40:97401b304af4b2d33acf",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -125,7 +130,12 @@
       "publicationKey": "2026-12-27|crystalpalace|arsenal",
       "selectionId": "v40:97401b304af4b2d33acf",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -2521,6 +2531,6 @@
     ]
   },
   "editionDate": "2026-12-27",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-27T19:22:53.374877+00:00",
   "editionLocked": true
 }
