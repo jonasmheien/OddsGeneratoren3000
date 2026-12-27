@@ -1,27 +1,27 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-27T18:06:57.287224+00:00",
-  "checkedAt": "2026-12-27T19:22:56.566566+00:00",
+  "outlookGeneratedAt": "2026-12-27T19:49:47.157754+00:00",
+  "checkedAt": "2026-12-27T19:50:12.904910+00:00",
   "checkedHour": "2026-12-27T19:00:00+00:00",
   "targetDate": "2026-12-27",
-  "reason": "ready",
+  "reason": "no_fixtures",
   "editionDate": "2026-12-27",
   "editionGeneratedAt": "2026-12-27T18:06:57.287224+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-27",
-    "reason": "ready",
+    "reason": "no_fixtures",
     "coverage": {
-      "upcoming": 1,
-      "withOdds": 1,
-      "withModel": 1
+      "upcoming": 0,
+      "withOdds": 0,
+      "withModel": 0
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "ok",
+      "odds": "empty",
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 34,
+        "read": 31,
         "matched": 2,
         "failedDates": []
       },
@@ -29,13 +29,11 @@
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [
-      "soccer_epl"
-    ],
+    "requestedLeagues": [],
     "oddsCreditsRemaining": 315,
     "budget": {
       "remaining": 315,
-      "checkedAt": "2026-12-27T18:06:57.287224+00:00",
+      "checkedAt": "2026-12-27T19:49:47.157754+00:00",
       "dailyCredits": {
         "core": 2,
         "requests": 2,
@@ -46,12 +44,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
+      "cacheHits": 1,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-27T18:06:57.287224+00:00",
-    "runId": "52149780233"
+    "checkedAt": "2026-12-27T19:49:47.157754+00:00",
+    "runId": "52162284533"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -115,7 +113,7 @@
       }
     ],
     "matchedFixtures": 1,
-    "checkedAt": "2026-12-27T19:22:53.374877+00:00",
+    "checkedAt": "2026-12-27T19:50:02.856025+00:00",
     "unresolved": 54,
     "pending": 1
   }
