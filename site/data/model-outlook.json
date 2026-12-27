@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:49:47.157754+00:00",
-  "expiresAt": "2026-12-28T19:49:47.157754+00:00",
+  "generatedAt": "2026-12-27T22:23:40.787660+00:00",
+  "expiresAt": "2026-12-28T22:23:40.787660+00:00",
   "picks": [
     {
       "fixtureKey": "2026-12-28|gilvicente|arouca",
@@ -12,9 +12,23 @@
       "kickoff": "2026-12-28T18:45:00+00:00",
       "market": "U25",
       "label": "Under 2,5 mål",
-      "probability": 0.6607,
+      "probability": 0.6602,
       "modelOnly": true,
-      "analysedAt": "2026-12-27T19:49:47.157754+00:00"
+      "analysedAt": "2026-12-27T22:23:40.787660+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-28|porto|cdnacional",
+      "publicationKey": "2026-12-28|porto|cdnacional",
+      "matchId": "567394",
+      "home": "Porto",
+      "away": "CD Nacional",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-28T20:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "probability": 0.6207,
+      "modelOnly": true,
+      "analysedAt": "2026-12-27T22:23:40.787660+00:00"
     },
     {
       "fixtureKey": "2026-12-28|maritimo|braga",
@@ -26,9 +40,9 @@
       "kickoff": "2026-12-28T18:00:00+00:00",
       "market": "O25",
       "label": "Over 2,5 mål",
-      "probability": 0.5265,
+      "probability": 0.5272,
       "modelOnly": true,
-      "analysedAt": "2026-12-27T19:49:47.157754+00:00"
+      "analysedAt": "2026-12-27T22:23:40.787660+00:00"
     }
   ]
 }

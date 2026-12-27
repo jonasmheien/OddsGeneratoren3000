@@ -1,16 +1,16 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-27T19:22:53.374877+00:00",
+  "generatedAt": "2026-12-27T22:23:56.363385+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 289,
     "wins": 86,
-    "losses": 148,
-    "settled": 234,
+    "losses": 149,
+    "settled": 235,
     "voids": 0,
     "unverified": 54,
-    "pending": 1,
-    "hitRatePct": 36.8
+    "pending": 0,
+    "hitRatePct": 36.6
   },
   "categories": {
     "safe": {
@@ -28,12 +28,12 @@
       "label": "High Risk",
       "total": 155,
       "wins": 32,
-      "losses": 101,
-      "settled": 133,
+      "losses": 102,
+      "settled": 134,
       "voids": 0,
       "unverified": 21,
-      "pending": 1,
-      "hitRatePct": 24.1
+      "pending": 0,
+      "hitRatePct": 23.9
     },
     "watch": {
       "label": "Interessante objekter",
@@ -64,12 +64,12 @@
         "high": {
           "total": 1,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 1,
-          "hitRatePct": null
+          "pending": 0,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 0,
@@ -1322,12 +1322,14 @@
       "price": 7.2,
       "firstPublishedAt": "2026-12-27T18:07:20.764000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 0,
-          "away": 0
-        }
+          "home": 1,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-21&dateTo=2026-12-29",
+        "sourceMatchId": "560704"
       }
     },
     {
@@ -7278,6 +7280,12 @@
         "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 1,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
         "error": null
       }
     ],
