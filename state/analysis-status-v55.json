@@ -2,7 +2,7 @@
   "schemaVersion": 55,
   "attempts": {
     "core": {
-      "targetDate": "2026-12-27",
+      "targetDate": "2026-12-28",
       "reason": "no_fixtures",
       "coverage": {
         "upcoming": 0,
@@ -15,8 +15,8 @@
         "sportmonks": "ok",
         "vitibet": {
           "state": "ok",
-          "read": 31,
-          "matched": 2,
+          "read": 33,
+          "matched": 6,
           "failedDates": []
         },
         "catalogAvailable": true,
@@ -27,23 +27,19 @@
       "oddsCreditsRemaining": 315,
       "budget": {
         "remaining": 315,
-        "checkedAt": "2026-12-27T22:23:40.787660+00:00",
-        "dailyCredits": {
-          "core": 2,
-          "requests": 2,
-          "extra": 4
-        },
+        "checkedAt": "2026-12-28T22:36:59.652619+00:00",
+        "dailyCredits": {},
         "dailyLimits": {
           "core": 6,
           "preview": 2,
           "extra": 4
         },
-        "cacheHits": 1,
+        "cacheHits": 0,
         "denied": [],
         "uncertainCredits": 0
       },
-      "checkedAt": "2026-12-27T22:23:40.787660+00:00",
-      "runId": "52180664575"
+      "checkedAt": "2026-12-28T22:36:59.652619+00:00",
+      "runId": "52400516316"
     },
     "preview": {
       "targetDate": "2026-12-20",
