@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:12:53.323638+00:00",
-  "expiresAt": "2026-12-30T00:12:53.323638+00:00",
+  "generatedAt": "2026-12-29T01:58:18.693987+00:00",
+  "expiresAt": "2026-12-30T01:58:18.693987+00:00",
   "picks": [
     {
       "fixtureKey": "2026-12-29|slbenfica|sportingcp",
@@ -15,6 +15,62 @@
       "probability": 0.6032,
       "modelOnly": true,
       "analysedAt": "2026-12-29T00:12:53.323638+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-29|bristolcity|stoke",
+      "publicationKey": "2026-12-29|bristolcity|stoke",
+      "matchId": "562047",
+      "home": "Bristol City",
+      "away": "Stoke",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5723,
+      "modelOnly": true,
+      "analysedAt": "2026-12-29T01:58:18.693987+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-29|derbycounty|sheffieldutd",
+      "publicationKey": "2026-12-29|derbycounty|sheffieldutd",
+      "matchId": "562038",
+      "home": "Derby County",
+      "away": "Sheffield Utd",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "probability": 0.5467,
+      "modelOnly": true,
+      "analysedAt": "2026-12-29T01:58:18.693987+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-29|swansea|qpr",
+      "publicationKey": "2026-12-29|swansea|qpr",
+      "matchId": "562039",
+      "home": "Swansea",
+      "away": "QPR",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5412,
+      "modelOnly": true,
+      "analysedAt": "2026-12-29T01:58:18.693987+00:00"
+    },
+    {
+      "fixtureKey": "2026-12-29|burnley|lincolncity",
+      "publicationKey": "2026-12-29|burnley|lincolncity",
+      "matchId": "562043",
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "probability": 0.5326,
+      "modelOnly": true,
+      "analysedAt": "2026-12-29T01:58:18.693987+00:00"
     }
   ]
 }
