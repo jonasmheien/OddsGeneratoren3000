@@ -4,12 +4,18 @@
     {
       "provider": "football-data.org",
       "state": "checked",
+      "matchedFixtures": 9,
+      "error": null
+    },
+    {
+      "provider": "football-data.org",
+      "state": "checked",
       "matchedFixtures": 0,
       "error": null
     }
   ],
-  "matchedFixtures": 0,
-  "checkedAt": "2026-12-29T17:17:13.964071+00:00",
+  "matchedFixtures": 9,
+  "checkedAt": "2026-12-29T20:06:02.274329+00:00",
   "unresolved": 54,
-  "pending": 12
+  "pending": 11
 }

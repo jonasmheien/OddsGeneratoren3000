@@ -1,8 +1,8 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-29T01:58:18.693987+00:00",
-  "checkedAt": "2026-12-29T17:17:15.844910+00:00",
-  "checkedHour": "2026-12-29T17:00:00+00:00",
+  "outlookGeneratedAt": "2026-12-29T20:05:37.603041+00:00",
+  "checkedAt": "2026-12-29T20:06:08.693536+00:00",
+  "checkedHour": "2026-12-29T20:00:00+00:00",
   "targetDate": "2026-12-29",
   "reason": "quota_limited",
   "editionDate": "2026-12-29",
@@ -11,9 +11,9 @@
     "targetDate": "2026-12-29",
     "reason": "quota_limited",
     "coverage": {
-      "upcoming": 17,
+      "upcoming": 3,
       "withOdds": 0,
-      "withModel": 15
+      "withModel": 2
     },
     "providers": {
       "fixtures": "ok",
@@ -21,7 +21,7 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 32,
+        "read": 28,
         "matched": 6,
         "failedDates": []
       },
@@ -36,7 +36,7 @@
     "oddsCreditsRemaining": 305,
     "budget": {
       "remaining": 305,
-      "checkedAt": "2026-12-29T01:58:18.693987+00:00",
+      "checkedAt": "2026-12-29T20:05:37.603041+00:00",
       "dailyCredits": {
         "core": 6,
         "requests": 4,
@@ -47,14 +47,14 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 1,
+      "cacheHits": 0,
       "denied": [
         "core"
       ],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-29T01:58:18.693987+00:00",
-    "runId": "52429229481"
+    "checkedAt": "2026-12-29T20:05:37.603041+00:00",
+    "runId": "52603034236"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -113,13 +113,19 @@
       {
         "provider": "football-data.org",
         "state": "checked",
+        "matchedFixtures": 9,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 0,
-    "checkedAt": "2026-12-29T17:17:13.964071+00:00",
+    "matchedFixtures": 9,
+    "checkedAt": "2026-12-29T20:06:02.274329+00:00",
     "unresolved": 54,
-    "pending": 12
+    "pending": 11
   }
 }

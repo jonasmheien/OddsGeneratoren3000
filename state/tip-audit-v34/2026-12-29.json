@@ -427,6 +427,137 @@
           }
         ]
       }
+    },
+    {
+      "id": "85104fe8bce579122f38c52d",
+      "editionGeneratedAt": "2026-12-29T00:12:53.323638+00:00",
+      "recordedAt": "2026-12-29T20:06:02.196Z",
+      "summary": {
+        "total": 3,
+        "qualified": 0,
+        "high": 1,
+        "safe": 2,
+        "watch": 0,
+        "withBothFive": 2,
+        "withFormModel": 2,
+        "marketBased": 2,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 3
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560720",
+            "home": "Everton",
+            "away": "Man City",
+            "league": "Premier League",
+            "kickoff": "2026-12-29T20:15:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 5.04,
+            "probability": 0.2144,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-29T00:13:09Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LLLDL",
+              "awayLastFive": "WWDDW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3273,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": false,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "quote_outdated_or_missing"
+              ]
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:f5387f42bf1e682bd490c4fd05c42f4b",
+            "home": "Benfica",
+            "away": "Sporting Lisbon",
+            "league": "Primeira Liga",
+            "kickoff": "2026-12-29T20:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.6,
+            "probability": 0.5802,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-29T00:13:19Z",
+            "bookmakerCount": 19,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": false,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable",
+                "quote_outdated_or_missing"
+              ]
+            }
+          },
+          {
+            "matchId": "562041",
+            "home": "Southampton",
+            "away": "West Ham",
+            "league": "Championship",
+            "kickoff": "2026-12-29T20:15:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.52,
+            "probability": 0.6021,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-29T00:13:00Z",
+            "bookmakerCount": 6,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWLDL",
+              "awayLastFive": "DWWLD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.497,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": false,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "quote_outdated_or_missing"
+              ]
+            }
+          }
+        ],
+        "watch": []
+      }
     }
   ]
 }

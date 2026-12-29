@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-29|hullcity|leedsunited",
       "selectionId": "v40:fb0913019af4fb0d146a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -122,7 +127,12 @@
       "publicationKey": "2026-12-29|middlesbrough|bolton",
       "selectionId": "v40:32c6a1dce2dbcf35cb1b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -184,7 +194,12 @@
       "publicationKey": "2026-12-29|watford|wolverhampton",
       "selectionId": "v40:e3f18e3d0e66783aa2cf",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -283,7 +298,14 @@
       "publicationKey": "2026-12-29|wrexham|blackburn",
       "selectionId": "v40:9668539d2bcc103fdafd",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 0,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-21&dateTo=2026-12-31",
+        "sourceMatchId": "562044"
       }
     },
     {
@@ -318,7 +340,12 @@
       "publicationKey": "2026-12-29|westbrom|prestonne",
       "selectionId": "v40:ec0df0af17d877465822",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -452,7 +479,12 @@
       "publicationKey": "2026-12-29|hullcity|leedsunited",
       "selectionId": "v40:fb0913019af4fb0d146a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -514,7 +546,12 @@
       "publicationKey": "2026-12-29|middlesbrough|bolton",
       "selectionId": "v40:32c6a1dce2dbcf35cb1b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -576,7 +613,12 @@
       "publicationKey": "2026-12-29|watford|wolverhampton",
       "selectionId": "v40:e3f18e3d0e66783aa2cf",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -673,7 +715,12 @@
       "publicationKey": "2026-12-29|norwich|charlton",
       "selectionId": "v40:0c733310c76bbd5c5cf5",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -18043,7 +18090,12 @@
       "publicationKey": "2026-12-29|tottenham|brightonhove",
       "selectionId": "v40:f6311ed7639ec6578f8a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     },
     {
@@ -18103,7 +18155,12 @@
       "publicationKey": "2026-12-29|millwall|portsmouth",
       "selectionId": "v40:d9e3a4fa122387642c8d",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -18446,6 +18503,6 @@
     ]
   },
   "editionDate": "2026-12-29",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-29T20:06:02.274329+00:00",
   "editionLocked": true
 }
