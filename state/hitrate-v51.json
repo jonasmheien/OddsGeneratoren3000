@@ -9549,7 +9549,8 @@
       ],
       "result": {
         "status": "unverified"
-      }
+      },
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "567384",
@@ -9964,7 +9965,12 @@
         "562045"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 4
+        }
       }
     },
     {
@@ -10016,7 +10022,12 @@
         "562041"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -10064,7 +10075,7 @@
         "phase": "Live",
         "score": {
           "home": 0,
-          "away": 0
+          "away": 6
         }
       }
     },
@@ -10087,13 +10098,16 @@
         "560716"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
-          "away": 1
-        }
-      }
+          "away": 5
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560716"
+      },
+      "settledAt": "2026-12-29T21:41:41.013505+00:00"
     },
     {
       "matchId": "562048",
@@ -10117,8 +10131,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 0
+          "home": 4,
+          "away": 2
         }
       }
     },
@@ -10144,8 +10158,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 0
+          "home": 3,
+          "away": 2
         }
       }
     },
@@ -10168,13 +10182,16 @@
         "560719"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 1,
-          "away": 0
-        }
-      }
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560719"
+      },
+      "settledAt": "2026-12-29T21:41:41.013505+00:00"
     },
     {
       "matchId": "560720",
@@ -10195,7 +10212,12 @@
         "560720"
       ],
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -10217,13 +10239,16 @@
         "562042"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562042"
+      },
+      "settledAt": "2026-12-29T21:41:41.013505+00:00"
     }
   ]
 }

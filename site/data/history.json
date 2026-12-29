@@ -3,10 +3,28 @@
     "date": "2026-12-29",
     "picks": [
       {
+        "status": "lost",
+        "matchId": "560716",
+        "market": "H",
+        "price": 4.4
+      },
+      {
         "status": "won",
         "matchId": "562044",
         "market": "U35",
         "price": 1.29
+      },
+      {
+        "status": "lost",
+        "matchId": "562042",
+        "market": "B",
+        "price": 5.82
+      },
+      {
+        "status": "won",
+        "matchId": "560719",
+        "market": "U25",
+        "price": 1.98
       }
     ]
   },

@@ -60,12 +60,14 @@
       "publicationKey": "2026-12-29|hullcity|leedsunited",
       "selectionId": "v40:fb0913019af4fb0d146a",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
-          "away": 1
-        }
+          "away": 5
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560716"
       }
     },
     {
@@ -130,8 +132,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 0
+          "home": 3,
+          "away": 2
         }
       }
     },
@@ -261,7 +263,12 @@
       "publicationKey": "2026-12-29|everton|mancity",
       "selectionId": "v40:860b25ce54a3f9685cc6",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -344,7 +351,7 @@
         "phase": "Live",
         "score": {
           "home": 0,
-          "away": 0
+          "away": 6
         }
       }
     },
@@ -415,7 +422,12 @@
       "publicationKey": "2026-12-29|southampton|westham",
       "selectionId": "v40:9b07e64b4614ab7076c4",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     }
   ],
@@ -479,12 +491,14 @@
       "publicationKey": "2026-12-29|hullcity|leedsunited",
       "selectionId": "v40:fb0913019af4fb0d146a",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
-          "away": 1
-        }
+          "away": 5
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560716"
       }
     },
     {
@@ -549,8 +563,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 0
+          "home": 3,
+          "away": 2
         }
       }
     },
@@ -680,7 +694,12 @@
       "publicationKey": "2026-12-29|everton|mancity",
       "selectionId": "v40:860b25ce54a3f9685cc6",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -715,12 +734,14 @@
       "publicationKey": "2026-12-29|norwich|charlton",
       "selectionId": "v40:0c733310c76bbd5c5cf5",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562042"
       }
     }
   ],
@@ -18090,12 +18111,14 @@
       "publicationKey": "2026-12-29|tottenham|brightonhove",
       "selectionId": "v40:f6311ed7639ec6578f8a",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 1,
-          "away": 0
-        }
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560719"
       }
     },
     {
@@ -18125,7 +18148,12 @@
       "publicationKey": "2026-12-29|birmingham|cardiff",
       "selectionId": "v40:36cc1e43601de5a8a53e",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 4
+        }
       }
     },
     {
@@ -18158,8 +18186,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 0
+          "home": 4,
+          "away": 2
         }
       }
     }
@@ -18503,6 +18531,6 @@
     ]
   },
   "editionDate": "2026-12-29",
-  "resultUpdatedAt": "2026-12-29T20:06:02.274329+00:00",
+  "resultUpdatedAt": "2026-12-29T21:41:41.013505+00:00",
   "editionLocked": true
 }
