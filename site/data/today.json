@@ -129,12 +129,14 @@
       "publicationKey": "2026-12-29|middlesbrough|bolton",
       "selectionId": "v40:32c6a1dce2dbcf35cb1b",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 3,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562046"
       }
     },
     {
@@ -196,12 +198,14 @@
       "publicationKey": "2026-12-29|watford|wolverhampton",
       "selectionId": "v40:e3f18e3d0e66783aa2cf",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562040"
       }
     },
     {
@@ -263,12 +267,14 @@
       "publicationKey": "2026-12-29|everton|mancity",
       "selectionId": "v40:860b25ce54a3f9685cc6",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560720"
       }
     }
   ],
@@ -347,12 +353,14 @@
       "publicationKey": "2026-12-29|westbrom|prestonne",
       "selectionId": "v40:ec0df0af17d877465822",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 6
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562037"
       }
     },
     {
@@ -422,12 +430,14 @@
       "publicationKey": "2026-12-29|southampton|westham",
       "selectionId": "v40:9b07e64b4614ab7076c4",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 0,
-          "away": 1
-        }
+          "away": 3
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562041"
       }
     }
   ],
@@ -560,12 +570,14 @@
       "publicationKey": "2026-12-29|middlesbrough|bolton",
       "selectionId": "v40:32c6a1dce2dbcf35cb1b",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 3,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562046"
       }
     },
     {
@@ -627,12 +639,14 @@
       "publicationKey": "2026-12-29|watford|wolverhampton",
       "selectionId": "v40:e3f18e3d0e66783aa2cf",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562040"
       }
     },
     {
@@ -694,12 +708,14 @@
       "publicationKey": "2026-12-29|everton|mancity",
       "selectionId": "v40:860b25ce54a3f9685cc6",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "560720"
       }
     },
     {
@@ -18148,12 +18164,14 @@
       "publicationKey": "2026-12-29|birmingham|cardiff",
       "selectionId": "v40:36cc1e43601de5a8a53e",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 4
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562045"
       }
     },
     {
@@ -18183,12 +18201,14 @@
       "publicationKey": "2026-12-29|millwall|portsmouth",
       "selectionId": "v40:d9e3a4fa122387642c8d",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 4,
           "away": 2
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2026-12-31",
+        "sourceMatchId": "562048"
       }
     }
   ],
@@ -18531,6 +18551,6 @@
     ]
   },
   "editionDate": "2026-12-29",
-  "resultUpdatedAt": "2026-12-29T21:41:41.013505+00:00",
+  "resultUpdatedAt": "2026-12-29T23:44:52.903195+00:00",
   "editionLocked": true
 }
