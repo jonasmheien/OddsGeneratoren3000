@@ -1,51 +1,59 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-28T22:36:59.652619+00:00",
-  "checkedAt": "2026-12-29T00:02:09.034260+00:00",
+  "outlookGeneratedAt": "2026-12-29T00:12:53.323638+00:00",
+  "checkedAt": "2026-12-29T00:14:17.644901+00:00",
   "checkedHour": "2026-12-29T00:00:00+00:00",
   "targetDate": "2026-12-29",
-  "reason": "not_checked",
-  "editionDate": "2026-12-27",
-  "editionGeneratedAt": "2026-12-27T18:06:57.287224+00:00",
+  "reason": "ready",
+  "editionDate": "2026-12-29",
+  "editionGeneratedAt": "2026-12-29T00:12:53.323638+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-28",
-    "reason": "no_fixtures",
+    "targetDate": "2026-12-29",
+    "reason": "ready",
     "coverage": {
-      "upcoming": 0,
-      "withOdds": 0,
-      "withModel": 0
+      "upcoming": 29,
+      "withOdds": 28,
+      "withModel": 27
     },
     "providers": {
       "fixtures": "ok",
-      "odds": "empty",
+      "odds": "ok",
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
         "read": 33,
-        "matched": 6,
+        "matched": 5,
         "failedDates": []
       },
       "catalogAvailable": true,
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [],
-    "oddsCreditsRemaining": 315,
+    "requestedLeagues": [
+      "soccer_efl_champ",
+      "soccer_epl",
+      "soccer_portugal_primeira_liga"
+    ],
+    "oddsCreditsRemaining": 305,
     "budget": {
-      "remaining": 315,
-      "checkedAt": "2026-12-28T22:36:59.652619+00:00",
-      "dailyCredits": {},
+      "remaining": 305,
+      "checkedAt": "2026-12-29T00:12:53.323638+00:00",
+      "dailyCredits": {
+        "core": 6,
+        "requests": 4,
+        "extra": 4
+      },
       "dailyLimits": {
         "core": 6,
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
+      "cacheHits": 1,
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-28T22:36:59.652619+00:00",
-    "runId": "52400516316"
+    "checkedAt": "2026-12-29T00:12:53.323638+00:00",
+    "runId": "52414887970"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -99,13 +107,13 @@
     "runId": "50550791638"
   },
   "results": {
-    "state": "degraded",
+    "state": "checked",
     "sources": [
       {
         "provider": "football-data.org",
-        "state": "unavailable",
+        "state": "checked",
         "matchedFixtures": 0,
-        "error": "HTTPError"
+        "error": null
       },
       {
         "provider": "football-data.org",
@@ -114,21 +122,21 @@
         "error": null
       },
       {
-        "provider": "Sportmonks",
+        "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
       {
-        "provider": "football-data.org",
+        "provider": "UEFA",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-29T00:01:57.380346+00:00",
+    "checkedAt": "2026-12-29T00:14:12.000399+00:00",
     "unresolved": 54,
-    "pending": 0
+    "pending": 12
   }
 }

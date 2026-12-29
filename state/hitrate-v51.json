@@ -3182,7 +3182,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:9529ee7ca79126460eb063f53187f321",
@@ -3715,7 +3715,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:159554f486f93d1d8d4213c570117a0e",
@@ -3798,7 +3798,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:d548fa34308b91eb158670eb18e1deae",
@@ -3882,7 +3882,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:570ec7734e1f7d9e813ab0013291f5f5",
@@ -3905,7 +3905,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:c745f84500717bc671c4cd864624cca8",
@@ -4018,7 +4018,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:159554f486f93d1d8d4213c570117a0e",
@@ -4131,7 +4131,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:570ec7734e1f7d9e813ab0013291f5f5",
@@ -4154,7 +4154,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2026-12-28"
+      "lastHistoricalCheckDay": "2026-12-29"
     },
     {
       "matchId": "odds:9cb05a2b01f14b556d7c79f7d060f2b9",
@@ -9916,6 +9916,270 @@
         "sourceMatchId": "560704"
       },
       "settledAt": "2026-12-27T22:23:56.363385+00:00"
+    },
+    {
+      "matchId": "562040",
+      "home": "Watford",
+      "away": "Wolverhampton",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.4,
+      "id": "01df16a5c11531f36157e00f",
+      "selectionKey": "2026-12-29|watford|wolverhampton|H",
+      "category": "high",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562040"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562045",
+      "home": "Birmingham",
+      "away": "Cardiff",
+      "league": "Championship",
+      "kickoff": "2026-12-29T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.95,
+      "id": "05b5098536b10a7d5d528ba8",
+      "selectionKey": "2026-12-29|birmingham|cardiff|U25",
+      "category": "watch",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562045"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562044",
+      "home": "Wrexham",
+      "away": "Blackburn",
+      "league": "Championship",
+      "kickoff": "2026-12-29T18:00:00+00:00",
+      "market": "U35",
+      "label": "Under 3,5 mål",
+      "price": 1.29,
+      "id": "5dc96410c2263832dd17383e",
+      "selectionKey": "2026-12-29|wrexham|blackburn|U35",
+      "category": "safe",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562044"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562041",
+      "home": "Southampton",
+      "away": "West Ham",
+      "league": "Championship",
+      "kickoff": "2026-12-29T20:15:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.52,
+      "id": "68cd03813d51d71c34eb486f",
+      "selectionKey": "2026-12-29|southampton|westham|O25",
+      "category": "safe",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562041"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:f5387f42bf1e682bd490c4fd05c42f4b",
+      "home": "Benfica",
+      "away": "Sporting Lisbon",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-29T20:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.6,
+      "id": "73699589d15cac54a7864e91",
+      "selectionKey": "2026-12-29|benfica|sportinglisbon|H",
+      "category": "safe",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "odds:f5387f42bf1e682bd490c4fd05c42f4b"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562037",
+      "home": "West Brom",
+      "away": "Preston NE",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.4,
+      "id": "7595d02f5756742ab36f7127",
+      "selectionKey": "2026-12-29|westbrom|prestonne|H",
+      "category": "safe",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562037"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560716",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4.4,
+      "id": "7984571979ab92ea18cbe723",
+      "selectionKey": "2026-12-29|hullcity|leedsunited|H",
+      "category": "high",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "560716"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562048",
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.62,
+      "id": "9b9174a3c59ed8017e9f4042",
+      "selectionKey": "2026-12-29|millwall|portsmouth|B",
+      "category": "watch",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562048"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562046",
+      "home": "Middlesbrough",
+      "away": "Bolton",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 7.27,
+      "id": "a31380ffe780290f60d77bff",
+      "selectionKey": "2026-12-29|middlesbrough|bolton|B",
+      "category": "high",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562046"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560719",
+      "home": "Tottenham",
+      "away": "Brighton Hove",
+      "league": "Premier League",
+      "kickoff": "2026-12-29T19:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 1.98,
+      "id": "a328059e1830722daed1e54b",
+      "selectionKey": "2026-12-29|tottenham|brightonhove|U25",
+      "category": "watch",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "560719"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560720",
+      "home": "Everton",
+      "away": "Man City",
+      "league": "Premier League",
+      "kickoff": "2026-12-29T20:15:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.04,
+      "id": "ddf89d2565599240b2eddcf6",
+      "selectionKey": "2026-12-29|everton|mancity|H",
+      "category": "high",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "560720"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562042",
+      "home": "Norwich",
+      "away": "Charlton",
+      "league": "Championship",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.82,
+      "id": "f24b326791a9654d8f1a1adc",
+      "selectionKey": "2026-12-29|norwich|charlton|B",
+      "category": "high",
+      "editionDate": "2026-12-29",
+      "firstPublishedAt": "2026-12-29T00:14:11.924000+00:00",
+      "publicationRevision": "04d38472ec5856876452b380",
+      "sourceIds": [
+        "562042"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

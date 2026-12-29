@@ -1,11 +1,11 @@
 {
-  "state": "degraded",
+  "state": "checked",
   "sources": [
     {
       "provider": "football-data.org",
-      "state": "unavailable",
+      "state": "checked",
       "matchedFixtures": 0,
-      "error": "HTTPError"
+      "error": null
     },
     {
       "provider": "football-data.org",
@@ -14,20 +14,20 @@
       "error": null
     },
     {
-      "provider": "Sportmonks",
+      "provider": "football-data.org",
       "state": "checked",
       "matchedFixtures": 0,
       "error": null
     },
     {
-      "provider": "football-data.org",
+      "provider": "UEFA",
       "state": "checked",
       "matchedFixtures": 0,
       "error": null
     }
   ],
   "matchedFixtures": 0,
-  "checkedAt": "2026-12-29T00:01:57.380346+00:00",
+  "checkedAt": "2026-12-29T00:14:12.000399+00:00",
   "unresolved": 54,
-  "pending": 0
+  "pending": 12
 }
