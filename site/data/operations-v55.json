@@ -1,7 +1,7 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-29T01:58:18.693987+00:00",
-  "checkedAt": "2026-12-29T04:11:32.309825+00:00",
+  "checkedAt": "2026-12-29T04:34:48.341884+00:00",
   "checkedHour": "2026-12-29T04:00:00+00:00",
   "targetDate": "2026-12-29",
   "reason": "quota_limited",
@@ -123,20 +123,26 @@
         "error": null
       },
       {
+        "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
         "provider": "football-data.org",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       },
       {
-        "provider": "Sportmonks",
+        "provider": "UEFA",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-29T04:11:24.249318+00:00",
+    "checkedAt": "2026-12-29T04:34:41.043271+00:00",
     "unresolved": 54,
     "pending": 12
   }
