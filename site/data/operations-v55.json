@@ -1,19 +1,19 @@
 {
   "schemaVersion": 55,
-  "outlookGeneratedAt": "2026-12-29T20:05:37.603041+00:00",
-  "checkedAt": "2026-12-29T21:41:45.012119+00:00",
+  "outlookGeneratedAt": "2026-12-29T21:51:10.415206+00:00",
+  "checkedAt": "2026-12-29T21:51:31.297137+00:00",
   "checkedHour": "2026-12-29T21:00:00+00:00",
   "targetDate": "2026-12-29",
-  "reason": "quota_limited",
+  "reason": "no_fixtures",
   "editionDate": "2026-12-29",
   "editionGeneratedAt": "2026-12-29T00:12:53.323638+00:00",
   "lastAnalysis": {
     "targetDate": "2026-12-29",
-    "reason": "quota_limited",
+    "reason": "no_fixtures",
     "coverage": {
-      "upcoming": 3,
+      "upcoming": 0,
       "withOdds": 0,
-      "withModel": 2
+      "withModel": 0
     },
     "providers": {
       "fixtures": "ok",
@@ -21,22 +21,19 @@
       "sportmonks": "ok",
       "vitibet": {
         "state": "ok",
-        "read": 28,
-        "matched": 6,
+        "read": 26,
+        "matched": 5,
         "failedDates": []
       },
       "catalogAvailable": true,
       "failedEventLists": 0,
       "failedOddsRequests": 0
     },
-    "requestedLeagues": [
-      "soccer_efl_champ",
-      "soccer_epl"
-    ],
+    "requestedLeagues": [],
     "oddsCreditsRemaining": 305,
     "budget": {
       "remaining": 305,
-      "checkedAt": "2026-12-29T20:05:37.603041+00:00",
+      "checkedAt": "2026-12-29T21:51:10.415206+00:00",
       "dailyCredits": {
         "core": 6,
         "requests": 4,
@@ -47,14 +44,12 @@
         "preview": 2,
         "extra": 4
       },
-      "cacheHits": 0,
-      "denied": [
-        "core"
-      ],
+      "cacheHits": 1,
+      "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-29T20:05:37.603041+00:00",
-    "runId": "52603034236"
+    "checkedAt": "2026-12-29T21:51:10.415206+00:00",
+    "runId": "52621380519"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-20",
@@ -113,18 +108,12 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 10,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 7,
         "error": null
       }
     ],
-    "matchedFixtures": 10,
-    "checkedAt": "2026-12-29T21:41:41.013505+00:00",
+    "matchedFixtures": 7,
+    "checkedAt": "2026-12-29T21:51:30.858277+00:00",
     "unresolved": 54,
     "pending": 8
   }
