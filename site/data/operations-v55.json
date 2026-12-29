@@ -1,10 +1,10 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-28T22:36:59.652619+00:00",
-  "checkedAt": "2026-12-28T22:37:28.846869+00:00",
-  "checkedHour": "2026-12-28T22:00:00+00:00",
-  "targetDate": "2026-12-28",
-  "reason": "no_fixtures",
+  "checkedAt": "2026-12-29T00:02:09.034260+00:00",
+  "checkedHour": "2026-12-29T00:00:00+00:00",
+  "targetDate": "2026-12-29",
+  "reason": "not_checked",
   "editionDate": "2026-12-27",
   "editionGeneratedAt": "2026-12-27T18:06:57.287224+00:00",
   "lastAnalysis": {
@@ -99,8 +99,14 @@
     "runId": "50550791638"
   },
   "results": {
-    "state": "checked",
+    "state": "degraded",
     "sources": [
+      {
+        "provider": "football-data.org",
+        "state": "unavailable",
+        "matchedFixtures": 0,
+        "error": "HTTPError"
+      },
       {
         "provider": "football-data.org",
         "state": "checked",
@@ -108,7 +114,7 @@
         "error": null
       },
       {
-        "provider": "football-data.org",
+        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
@@ -121,7 +127,7 @@
       }
     ],
     "matchedFixtures": 0,
-    "checkedAt": "2026-12-28T22:37:22.799344+00:00",
+    "checkedAt": "2026-12-29T00:01:57.380346+00:00",
     "unresolved": 54,
     "pending": 0
   }
