@@ -10270,6 +10270,182 @@
         "sourceMatchId": "562042"
       },
       "settledAt": "2026-12-29T21:41:41.013505+00:00"
+    },
+    {
+      "matchId": "odds:e7ff75466d68b3ed4cf5991364aaf453",
+      "home": "Kilmarnock",
+      "away": "Falkirk F.C.",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.6,
+      "id": "254f92e55afa646f2ff1c38f",
+      "selectionKey": "2026-12-30|kilmarnock|falkirkfc|O25",
+      "category": "safe",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "odds:e7ff75466d68b3ed4cf5991364aaf453"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722701",
+      "home": "Hibernian",
+      "away": "St. Mirren",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.25,
+      "id": "612e396462e928376d581950",
+      "selectionKey": "2026-12-30|hibernian|stmirren|B",
+      "category": "high",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "sm-match:19722701"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722698",
+      "home": "St. Johnstone",
+      "away": "Hearts",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4.83,
+      "id": "61743d2ca544497afef64095",
+      "selectionKey": "2026-12-30|stjohnstone|hearts|H",
+      "category": "high",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "sm-match:19722698"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560718",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "kickoff": "2026-12-30T20:15:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.03,
+      "id": "6b4133dd1fc52f6870c71455",
+      "selectionKey": "2026-12-30|ipswichtown|chelsea|H",
+      "category": "high",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "560718"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722702",
+      "home": "Dundee United",
+      "away": "Celtic",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.4,
+      "id": "9aa9ce6949ac8798586d21d8",
+      "selectionKey": "2026-12-30|dundeeunited|celtic|H",
+      "category": "high",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "sm-match:19722702"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:1ab7c73655a4bd8084c599fdfed40988",
+      "home": "Rangers",
+      "away": "Dundee FC",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.05,
+      "id": "a13e542ec28d10c02979740a",
+      "selectionKey": "2026-12-30|rangers|dundeefc|U25",
+      "category": "watch",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "odds:1ab7c73655a4bd8084c599fdfed40988"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "sm-match:19722699",
+      "home": "Rangers",
+      "away": "Dundee",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.05,
+      "id": "c3b7157ae4ace69a228835cd",
+      "selectionKey": "2026-12-30|rangers|dundee|U25",
+      "category": "watch",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "sm-match:19722699"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "560714",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "kickoff": "2026-12-30T20:15:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.83,
+      "id": "c642d0d583d28dbad41deb7f",
+      "selectionKey": "2026-12-30|astonvilla|liverpool|U25",
+      "category": "high",
+      "editionDate": "2026-12-30",
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "publicationRevision": "b29f4675c9446184bf4bc088",
+      "sourceIds": [
+        "560714"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }

@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 34,
+  "editionDate": "2026-12-30",
+  "revisions": [
+    {
+      "id": "b29f4675c9446184bf4bc088",
+      "editionGeneratedAt": "2026-12-30T19:40:44.394905+00:00",
+      "recordedAt": "2026-12-30T19:42:25.637Z",
+      "summary": {
+        "total": 8,
+        "qualified": 0,
+        "high": 5,
+        "safe": 1,
+        "watch": 2,
+        "withBothFive": 7,
+        "withFormModel": 7,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 8
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "560714",
+            "home": "Aston Villa",
+            "away": "Liverpool",
+            "league": "Premier League",
+            "kickoff": "2026-12-30T20:15:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 2.83,
+            "probability": 0.3894,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-30T19:40:59Z",
+            "bookmakerCount": 2,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWDW",
+              "awayLastFive": "DWDLW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5181,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "560718",
+            "home": "Ipswich Town",
+            "away": "Chelsea",
+            "league": "Premier League",
+            "kickoff": "2026-12-30T20:15:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 5.03,
+            "probability": 0.2045,
+            "probabilitySource": "uncalibrated_conservative_scenario",
+            "quotedAt": "2026-12-30T19:41:03Z",
+            "bookmakerCount": 25,
+            "sourceType": "qualified_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "DLLLL",
+              "awayLastFive": "WLDWW",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.3198,
+              "bookmakerImpliedProbability": 0.18984462836397756,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "sm-match:19722702",
+            "home": "Dundee United",
+            "away": "Celtic",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 5.4,
+            "probability": 0.3417,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 18,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLWL",
+              "awayLastFive": "DWWWL",
+              "modelSample": [
+                12,
+                12
+              ],
+              "formModelProbability": 0.3417,
+              "bookmakerImpliedProbability": 0.17101131435976671,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "sm-match:19722698",
+            "home": "St. Johnstone",
+            "away": "Hearts",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 4.83,
+            "probability": 0.3181,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 18,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDLLW",
+              "awayLastFive": "WLWWW",
+              "modelSample": [
+                12,
+                12
+              ],
+              "formModelProbability": 0.3181,
+              "bookmakerImpliedProbability": 0.19381609356397506,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          },
+          {
+            "matchId": "sm-match:19722701",
+            "home": "Hibernian",
+            "away": "St. Mirren",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 4.25,
+            "probability": 0.2846,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 18,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LDLWL",
+              "awayLastFive": "LDWLW",
+              "modelSample": [
+                12,
+                13
+              ],
+              "formModelProbability": 0.2846,
+              "bookmakerImpliedProbability": 0.21992558908639934,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:e7ff75466d68b3ed4cf5991364aaf453",
+            "home": "Kilmarnock",
+            "away": "Falkirk F.C.",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.6,
+            "probability": 0.5812,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 11,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "LLWWL",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.5811518324607331,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "odds:1ab7c73655a4bd8084c599fdfed40988",
+            "home": "Rangers",
+            "away": "Dundee FC",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 3.05,
+            "probability": 0.4377,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWWW",
+              "awayLastFive": "WLLWL",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.4377,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          },
+          {
+            "matchId": "sm-match:19722699",
+            "home": "Rangers",
+            "away": "Dundee",
+            "league": "Scottish Premiership",
+            "kickoff": "2026-12-30T19:45:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 3.05,
+            "probability": 0.4062,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2026-12-30T19:41:00Z",
+            "bookmakerCount": 2,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWWWW",
+              "awayLastFive": "WLLWL",
+              "modelSample": [
+                12,
+                13
+              ],
+              "formModelProbability": 0.4062,
+              "bookmakerImpliedProbability": null,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "few_quoting_bookmakers"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

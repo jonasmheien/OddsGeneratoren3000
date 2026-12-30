@@ -1,53 +1,88 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-30T01:18:17.619901+00:00",
+  "generatedAt": "2026-12-30T19:42:25.710083+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 301,
+    "total": 309,
     "wins": 89,
     "losses": 157,
     "settled": 246,
     "voids": 0,
     "unverified": 55,
-    "pending": 0,
+    "pending": 8,
     "hitRatePct": 36.2
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 106,
+      "total": 107,
       "wins": 45,
       "losses": 27,
       "settled": 72,
       "voids": 0,
       "unverified": 34,
-      "pending": 0,
+      "pending": 1,
       "hitRatePct": 62.5
     },
     "high": {
       "label": "High Risk",
-      "total": 160,
+      "total": 165,
       "wins": 32,
       "losses": 107,
       "settled": 139,
       "voids": 0,
       "unverified": 21,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 23.0
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 35,
+      "total": 37,
       "wins": 12,
       "losses": 23,
       "settled": 35,
       "voids": 0,
       "unverified": 0,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 34.3
     }
   },
   "days": [
+    {
+      "date": "2026-12-30",
+      "categories": {
+        "safe": {
+          "total": 1,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 1,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-29",
       "categories": {
@@ -1345,6 +1380,126 @@
     }
   ],
   "tips": [
+    {
+      "id": "61743d2ca544497afef64095",
+      "editionDate": "2026-12-30",
+      "category": "high",
+      "home": "St. Johnstone",
+      "away": "Hearts",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 4.83,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "c3b7157ae4ace69a228835cd",
+      "editionDate": "2026-12-30",
+      "category": "watch",
+      "home": "Rangers",
+      "away": "Dundee",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.05,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "a13e542ec28d10c02979740a",
+      "editionDate": "2026-12-30",
+      "category": "watch",
+      "home": "Rangers",
+      "away": "Dundee FC",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.05,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "254f92e55afa646f2ff1c38f",
+      "editionDate": "2026-12-30",
+      "category": "safe",
+      "home": "Kilmarnock",
+      "away": "Falkirk F.C.",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.6,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "6b4133dd1fc52f6870c71455",
+      "editionDate": "2026-12-30",
+      "category": "high",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.03,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "612e396462e928376d581950",
+      "editionDate": "2026-12-30",
+      "category": "high",
+      "home": "Hibernian",
+      "away": "St. Mirren",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.25,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "9aa9ce6949ac8798586d21d8",
+      "editionDate": "2026-12-30",
+      "category": "high",
+      "home": "Dundee United",
+      "away": "Celtic",
+      "kickoff": "2026-12-30T19:45:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5.4,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "c642d0d583d28dbad41deb7f",
+      "editionDate": "2026-12-30",
+      "category": "high",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "kickoff": "2026-12-30T20:15:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.83,
+      "firstPublishedAt": "2026-12-30T19:42:25.637000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "5dc96410c2263832dd17383e",
       "editionDate": "2026-12-29",
@@ -7568,24 +7723,6 @@
   "resultFeed": {
     "state": "checked",
     "sources": [
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
       {
         "provider": "football-data.org",
         "state": "checked",
