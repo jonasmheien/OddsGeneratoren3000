@@ -60,7 +60,12 @@
       "publicationKey": "2026-12-30|astonvilla|liverpool",
       "selectionId": "v40:f44c476092ef5bfd084a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     },
     {
@@ -122,7 +127,12 @@
       "publicationKey": "2026-12-30|ipswichtown|chelsea",
       "selectionId": "v40:d4988cc3b346fd58637f",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     }
   ],
@@ -223,7 +233,12 @@
       "publicationKey": "2026-12-30|astonvilla|liverpool",
       "selectionId": "v40:f44c476092ef5bfd084a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     },
     {
@@ -285,7 +300,12 @@
       "publicationKey": "2026-12-30|ipswichtown|chelsea",
       "selectionId": "v40:d4988cc3b346fd58637f",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -7540,6 +7560,6 @@
     ]
   },
   "editionDate": "2026-12-30",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2026-12-30T21:00:44.774324+00:00",
   "editionLocked": true
 }
