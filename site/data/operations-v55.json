@@ -1,14 +1,14 @@
 {
   "schemaVersion": 55,
   "outlookGeneratedAt": "2026-12-30T21:00:20.163769+00:00",
-  "checkedAt": "2026-12-30T21:26:38.560666+00:00",
-  "checkedHour": "2026-12-30T21:00:00+00:00",
-  "targetDate": "2026-12-30",
+  "checkedAt": "2026-12-30T23:42:22.975733+00:00",
+  "checkedHour": "2026-12-30T23:00:00+00:00",
+  "targetDate": "2026-12-31",
   "reason": "no_fixtures",
   "editionDate": "2026-12-30",
   "editionGeneratedAt": "2026-12-30T19:40:44.394905+00:00",
   "lastAnalysis": {
-    "targetDate": "2026-12-30",
+    "targetDate": "2026-12-31",
     "reason": "no_fixtures",
     "coverage": {
       "upcoming": 0,
@@ -33,7 +33,7 @@
     "oddsCreditsRemaining": 301,
     "budget": {
       "remaining": 301,
-      "checkedAt": "2026-12-30T21:26:26.575070+00:00",
+      "checkedAt": "2026-12-30T23:42:12.318863+00:00",
       "dailyCredits": {
         "core": 4,
         "requests": 2
@@ -47,8 +47,8 @@
       "denied": [],
       "uncertainCredits": 0
     },
-    "checkedAt": "2026-12-30T21:26:26.575070+00:00",
-    "runId": "52843223670"
+    "checkedAt": "2026-12-30T23:42:12.318863+00:00",
+    "runId": "52864068332"
   },
   "previewAnalysis": {
     "targetDate": "2026-12-31",
@@ -105,13 +105,13 @@
       {
         "provider": "Sportmonks",
         "state": "checked",
-        "matchedFixtures": 0,
+        "matchedFixtures": 4,
         "error": null
       }
     ],
-    "matchedFixtures": 2,
-    "checkedAt": "2026-12-30T21:26:32.967524+00:00",
-    "unresolved": 55,
-    "pending": 8
+    "matchedFixtures": 6,
+    "checkedAt": "2026-12-30T23:42:19.742723+00:00",
+    "unresolved": 57,
+    "pending": 0
   }
 }

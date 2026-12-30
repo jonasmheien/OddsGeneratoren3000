@@ -60,12 +60,14 @@
       "publicationKey": "2026-12-30|astonvilla|liverpool",
       "selectionId": "v40:f44c476092ef5bfd084a",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
-          "away": 1
-        }
+          "away": 5
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-01",
+        "sourceMatchId": "560714"
       }
     },
     {
@@ -127,12 +129,14 @@
       "publicationKey": "2026-12-30|ipswichtown|chelsea",
       "selectionId": "v40:d4988cc3b346fd58637f",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
-          "away": 1
-        }
+          "away": 4
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-01",
+        "sourceMatchId": "560718"
       }
     }
   ],
@@ -233,12 +237,14 @@
       "publicationKey": "2026-12-30|astonvilla|liverpool",
       "selectionId": "v40:f44c476092ef5bfd084a",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 2,
-          "away": 1
-        }
+          "away": 5
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-01",
+        "sourceMatchId": "560714"
       }
     },
     {
@@ -300,12 +306,14 @@
       "publicationKey": "2026-12-30|ipswichtown|chelsea",
       "selectionId": "v40:d4988cc3b346fd58637f",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "lost",
         "score": {
           "home": 0,
-          "away": 1
-        }
+          "away": 4
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-01",
+        "sourceMatchId": "560718"
       }
     },
     {
@@ -340,7 +348,11 @@
       "publicationKey": "2026-12-30|dundeeunited|celtic",
       "selectionId": "v40:13f0ae499ead83ac1ae2",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 2
+        }
       }
     },
     {
@@ -375,7 +387,11 @@
       "publicationKey": "2026-12-30|stjohnstone|hearts",
       "selectionId": "v40:ebac700cefa3a1493c48",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -410,7 +426,11 @@
       "publicationKey": "2026-12-30|hibernian|stmirren",
       "selectionId": "v40:e803e915329be2bf5297",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 0
+        }
       }
     }
   ],
@@ -7383,7 +7403,11 @@
       "publicationKey": "2026-12-30|rangers|dundee",
       "selectionId": "v40:855f804e402b286389f9",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 0
+        }
       }
     }
   ],
@@ -7560,6 +7584,6 @@
     ]
   },
   "editionDate": "2026-12-30",
-  "resultUpdatedAt": "2026-12-30T21:26:32.967524+00:00",
+  "resultUpdatedAt": "2026-12-30T23:42:19.742723+00:00",
   "editionLocked": true
 }
