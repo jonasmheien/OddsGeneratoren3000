@@ -1,15 +1,15 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2026-12-30T23:42:19.742723+00:00",
+  "generatedAt": "2026-12-31T23:41:58.509553+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 309,
+    "total": 316,
     "wins": 89,
     "losses": 163,
     "settled": 252,
     "voids": 0,
     "unverified": 57,
-    "pending": 0,
+    "pending": 7,
     "hitRatePct": 35.3
   },
   "categories": {
@@ -26,28 +26,63 @@
     },
     "high": {
       "label": "High Risk",
-      "total": 165,
+      "total": 170,
       "wins": 32,
       "losses": 112,
       "settled": 144,
       "voids": 0,
       "unverified": 21,
-      "pending": 0,
+      "pending": 5,
       "hitRatePct": 22.2
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 37,
+      "total": 39,
       "wins": 12,
       "losses": 24,
       "settled": 36,
       "voids": 0,
       "unverified": 1,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 33.3
     }
   },
   "days": [
+    {
+      "date": "2027-01-01",
+      "categories": {
+        "safe": {
+          "total": 0,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 0,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "categories": {
@@ -1380,6 +1415,111 @@
     }
   ],
   "tips": [
+    {
+      "id": "e46aa5e54a0fd82e72f8c0dc",
+      "editionDate": "2027-01-01",
+      "category": "high",
+      "home": "Swansea",
+      "away": "Charlton",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.59,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "21fed77026000e32470001c6",
+      "editionDate": "2027-01-01",
+      "category": "high",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.59,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "8cc4605c28ccbb0845c2dd09",
+      "editionDate": "2027-01-01",
+      "category": "watch",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.38,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "deb98aa13ff5fe42e20c58fa",
+      "editionDate": "2027-01-01",
+      "category": "high",
+      "home": "Millwall",
+      "away": "Wolverhampton",
+      "kickoff": "2027-01-01T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.41,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "5845334642a6657ab1339b47",
+      "editionDate": "2027-01-01",
+      "category": "high",
+      "home": "Middlesbrough",
+      "away": "Preston NE",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 9,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "7194a0623fc0532140f72289",
+      "editionDate": "2027-01-01",
+      "category": "high",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "06f4338585554d714a96638d",
+      "editionDate": "2027-01-01",
+      "category": "watch",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.6,
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
     {
       "id": "61743d2ca544497afef64095",
       "editionDate": "2026-12-30",
@@ -7756,17 +7896,17 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 2,
+        "matchedFixtures": 0,
         "error": null
       },
       {
         "provider": "Sportmonks",
         "state": "checked",
-        "matchedFixtures": 4,
+        "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 6
+    "matchedFixtures": 0
   },
   "publicationPolicy": {
     "version": 53,

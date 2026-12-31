@@ -10482,6 +10482,160 @@
         "sourceMatchId": "560714"
       },
       "settledAt": "2026-12-30T23:42:19.742723+00:00"
+    },
+    {
+      "matchId": "562054",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.6,
+      "id": "06f4338585554d714a96638d",
+      "selectionKey": "2027-01-01|birmingham|portsmouth|B",
+      "category": "watch",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562054"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "odds:5fb2429c81f14e98a729e6f7f5019f53",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.59,
+      "id": "21fed77026000e32470001c6",
+      "selectionKey": "2027-01-01|swanseacity|charlton|B",
+      "category": "high",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "odds:5fb2429c81f14e98a729e6f7f5019f53"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562049",
+      "home": "Middlesbrough",
+      "away": "Preston NE",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 9,
+      "id": "5845334642a6657ab1339b47",
+      "selectionKey": "2027-01-01|middlesbrough|prestonne|B",
+      "category": "high",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562049"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562060",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 5,
+      "id": "7194a0623fc0532140f72289",
+      "selectionKey": "2027-01-01|bristolcity|westham|H",
+      "category": "high",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562060"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562050",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.38,
+      "id": "8cc4605c28ccbb0845c2dd09",
+      "selectionKey": "2027-01-01|southampton|cardiff|U25",
+      "category": "watch",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562050"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562059",
+      "home": "Millwall",
+      "away": "Wolverhampton",
+      "league": "Championship",
+      "kickoff": "2027-01-01T12:30:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 3.41,
+      "id": "deb98aa13ff5fe42e20c58fa",
+      "selectionKey": "2027-01-01|millwall|wolverhampton|H",
+      "category": "high",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562059"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "matchId": "562057",
+      "home": "Swansea",
+      "away": "Charlton",
+      "league": "Championship",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.59,
+      "id": "e46aa5e54a0fd82e72f8c0dc",
+      "selectionKey": "2027-01-01|swansea|charlton|B",
+      "category": "high",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
+      "publicationRevision": "cb23d9cea3a72b388d31409e",
+      "sourceIds": [
+        "562057"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }
