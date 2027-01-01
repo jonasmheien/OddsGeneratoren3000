@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2027-01-01T16:35:22.608378+00:00",
+  "generatedAt": "2027-01-01T18:10:46.515714+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 316,
@@ -8,8 +8,8 @@
     "losses": 163,
     "settled": 252,
     "voids": 0,
-    "unverified": 57,
-    "pending": 7,
+    "unverified": 63,
+    "pending": 1,
     "hitRatePct": 35.3
   },
   "categories": {
@@ -31,8 +31,8 @@
       "losses": 112,
       "settled": 144,
       "voids": 0,
-      "unverified": 21,
-      "pending": 5,
+      "unverified": 25,
+      "pending": 1,
       "hitRatePct": 22.2
     },
     "watch": {
@@ -42,8 +42,8 @@
       "losses": 24,
       "settled": 36,
       "voids": 0,
-      "unverified": 1,
-      "pending": 2,
+      "unverified": 3,
+      "pending": 0,
       "hitRatePct": 33.3
     }
   },
@@ -67,8 +67,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 5,
+          "unverified": 4,
+          "pending": 1,
           "hitRatePct": null
         },
         "watch": {
@@ -77,8 +77,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 2,
+          "unverified": 2,
+          "pending": 0,
           "hitRatePct": null
         }
       }
@@ -1427,7 +1427,7 @@
       "price": 5.59,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1442,7 +1442,7 @@
       "price": 5.59,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1457,7 +1457,7 @@
       "price": 3.38,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1492,7 +1492,7 @@
       "price": 9,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1507,7 +1507,7 @@
       "price": 5,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -1522,7 +1522,7 @@
       "price": 4.6,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7912,18 +7912,6 @@
       },
       {
         "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "football-data.org",
-        "state": "checked",
-        "matchedFixtures": 0,
-        "error": null
-      },
-      {
-        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
