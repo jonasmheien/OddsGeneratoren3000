@@ -1,53 +1,88 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2027-01-01T19:58:05.696814+00:00",
+  "generatedAt": "2027-01-01T23:49:13.614605+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
-    "total": 317,
+    "total": 329,
     "wins": 89,
     "losses": 163,
     "settled": 252,
     "voids": 0,
-    "unverified": 63,
-    "pending": 2,
+    "unverified": 64,
+    "pending": 13,
     "hitRatePct": 35.3
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
-      "total": 108,
+      "total": 113,
       "wins": 45,
       "losses": 27,
       "settled": 72,
       "voids": 0,
-      "unverified": 35,
-      "pending": 1,
+      "unverified": 36,
+      "pending": 5,
       "hitRatePct": 62.5
     },
     "high": {
       "label": "High Risk",
-      "total": 170,
+      "total": 175,
       "wins": 32,
       "losses": 112,
       "settled": 144,
       "voids": 0,
       "unverified": 25,
-      "pending": 1,
+      "pending": 6,
       "hitRatePct": 22.2
     },
     "watch": {
       "label": "Interessante objekter",
-      "total": 39,
+      "total": 41,
       "wins": 12,
       "losses": 24,
       "settled": 36,
       "voids": 0,
       "unverified": 3,
-      "pending": 0,
+      "pending": 2,
       "hitRatePct": 33.3
     }
   },
   "days": [
+    {
+      "date": "2027-01-02",
+      "categories": {
+        "safe": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "high": {
+          "total": 5,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 5,
+          "hitRatePct": null
+        },
+        "watch": {
+          "total": 2,
+          "wins": 0,
+          "losses": 0,
+          "settled": 0,
+          "voids": 0,
+          "unverified": 0,
+          "pending": 2,
+          "hitRatePct": null
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "categories": {
@@ -57,8 +92,8 @@
           "losses": 0,
           "settled": 0,
           "voids": 0,
-          "unverified": 0,
-          "pending": 1,
+          "unverified": 1,
+          "pending": 0,
           "hitRatePct": null
         },
         "high": {
@@ -1416,6 +1451,186 @@
   ],
   "tips": [
     {
+      "id": "b71cdb4296599a657a5898cc",
+      "editionDate": "2027-01-02",
+      "category": "safe",
+      "home": "Troyes",
+      "away": "Rennes",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.58,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "bb9a18e7b21212e313c51660",
+      "editionDate": "2027-01-02",
+      "category": "safe",
+      "home": "Toulouse",
+      "away": "Angers",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.48,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "213ccf4900f5830b24902c35",
+      "editionDate": "2027-01-02",
+      "category": "high",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.15,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "00c9d118acdd0efcbb3fb03b",
+      "editionDate": "2027-01-02",
+      "category": "watch",
+      "home": "Nottingham",
+      "away": "Fulham",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 4.28,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "9bf3d06c4d6288b785900f36",
+      "editionDate": "2027-01-02",
+      "category": "watch",
+      "home": "Monaco",
+      "away": "Nice",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 3.75,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "7160b0e8e52f87fcb8a3cae0",
+      "editionDate": "2027-01-02",
+      "category": "high",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 5.75,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "da0cd07e2bd038f982d0159e",
+      "editionDate": "2027-01-02",
+      "category": "high",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 3.36,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "adb89d1c7bd4300f4a46972c",
+      "editionDate": "2027-01-02",
+      "category": "high",
+      "home": "Brighton Hove",
+      "away": "Man United",
+      "kickoff": "2027-01-02T12:30:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 2.58,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "1c6a11f24f9177ff5c05081d",
+      "editionDate": "2027-01-02",
+      "category": "safe",
+      "home": "Brighton and Hove Albion",
+      "away": "Manchester United",
+      "kickoff": "2027-01-02T12:30:00+00:00",
+      "market": "O15",
+      "label": "Over 1,5 mål",
+      "price": 1.14,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "5dcc1e4221b1c461ce16aad3",
+      "editionDate": "2027-01-02",
+      "category": "safe",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "market": "H",
+      "label": "Hjemmeseier",
+      "price": 1.56,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "e66df1c99fe8e1a468c764c4",
+      "editionDate": "2027-01-02",
+      "category": "safe",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00+00:00",
+      "market": "O25",
+      "label": "Over 2,5 mål",
+      "price": 1.59,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
+      "id": "58b3adec3fa1db7fd84a2db9",
+      "editionDate": "2027-01-02",
+      "category": "high",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "market": "B",
+      "label": "Borteseier",
+      "price": 18,
+      "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
+      "result": {
+        "status": "scheduled"
+      }
+    },
+    {
       "id": "9c7b91a2ee13961c1732ee53",
       "editionDate": "2027-01-01",
       "category": "safe",
@@ -1427,7 +1642,7 @@
       "price": 1.6,
       "firstPublishedAt": "2027-01-01T19:58:05.564000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "unverified"
       }
     },
     {
@@ -7916,7 +8131,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 6,
+        "matchedFixtures": 7,
         "error": null
       },
       {
@@ -7926,7 +8141,7 @@
         "error": null
       }
     ],
-    "matchedFixtures": 6
+    "matchedFixtures": 7
   },
   "publicationPolicy": {
     "version": 53,

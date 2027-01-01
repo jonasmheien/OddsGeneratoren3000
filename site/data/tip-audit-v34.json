@@ -1,21 +1,21 @@
 {
   "schemaVersion": 34,
-  "editionDate": "2027-01-01",
-  "revisionId": "36fcacc564a9d57865a9eeb9",
-  "editionGeneratedAt": "2027-01-01T19:57:40.956193+00:00",
-  "recordedAt": "2027-01-01T19:58:05.564Z",
+  "editionDate": "2027-01-02",
+  "revisionId": "760ff80b4d4db4113363211b",
+  "editionGeneratedAt": "2027-01-01T23:47:59.735238+00:00",
+  "recordedAt": "2027-01-01T23:49:13.536Z",
   "summary": {
-    "total": 1,
+    "total": 12,
     "qualified": 0,
-    "high": 0,
-    "safe": 1,
-    "watch": 0,
-    "withBothFive": 1,
-    "withFormModel": 1,
-    "marketBased": 1,
+    "high": 5,
+    "safe": 5,
+    "watch": 2,
+    "withBothFive": 9,
+    "withFormModel": 9,
+    "marketBased": 5,
     "expertWritten": 0,
     "modelMarketConflicts": 0,
-    "unverifiedResults": 1
+    "unverifiedResults": 12
   },
   "notes": [
     "Records are exactly the preselected backend v40 objects visible in the shared frontend projection at capture time.",
