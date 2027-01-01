@@ -443,7 +443,12 @@
       "publicationKey": "2027-01-01|millwall|wolverhampton",
       "selectionId": "v40:fe94d4517db633a0240a",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 2,
+          "away": 0
+        }
       }
     }
   ],
@@ -20944,6 +20949,6 @@
     ]
   },
   "editionDate": "2027-01-01",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2027-01-01T16:35:22.608378+00:00",
   "editionLocked": true
 }
