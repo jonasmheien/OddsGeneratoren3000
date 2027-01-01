@@ -260,6 +260,64 @@
           }
         ]
       }
+    },
+    {
+      "id": "36fcacc564a9d57865a9eeb9",
+      "editionGeneratedAt": "2027-01-01T19:57:40.956193+00:00",
+      "recordedAt": "2027-01-01T19:58:05.564Z",
+      "summary": {
+        "total": 1,
+        "qualified": 0,
+        "high": 0,
+        "safe": 1,
+        "watch": 0,
+        "withBothFive": 1,
+        "withFormModel": 1,
+        "marketBased": 1,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 1
+      },
+      "groups": {
+        "qualified": [],
+        "high": [],
+        "safe": [
+          {
+            "matchId": "560724",
+            "home": "Leeds United",
+            "away": "Everton",
+            "league": "Premier League",
+            "kickoff": "2027-01-01T20:00:00+00:00",
+            "market": "U25",
+            "label": "Under 2,5 mål",
+            "price": 1.6,
+            "probability": 0.5844,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2027-01-01T19:58:00Z",
+            "bookmakerCount": 12,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLWDW",
+              "awayLastFive": "DLLLD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5713,
+              "bookmakerImpliedProbability": 0.5844155844155844,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "watch": []
+      }
     }
   ]
 }

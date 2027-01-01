@@ -10641,6 +10641,28 @@
       "result": {
         "status": "unverified"
       }
+    },
+    {
+      "matchId": "560724",
+      "home": "Leeds United",
+      "away": "Everton",
+      "league": "Premier League",
+      "kickoff": "2027-01-01T20:00:00+00:00",
+      "market": "U25",
+      "label": "Under 2,5 mål",
+      "price": 1.6,
+      "id": "9c7b91a2ee13961c1732ee53",
+      "selectionKey": "2027-01-01|leedsunited|everton|U25",
+      "category": "safe",
+      "editionDate": "2027-01-01",
+      "firstPublishedAt": "2027-01-01T19:58:05.564000+00:00",
+      "publicationRevision": "36fcacc564a9d57865a9eeb9",
+      "sourceIds": [
+        "560724"
+      ],
+      "result": {
+        "status": "scheduled"
+      }
     }
   ]
 }
