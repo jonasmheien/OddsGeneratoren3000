@@ -1,39 +1,39 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2027-01-02T01:55:25.231869+00:00",
+  "generatedAt": "2027-01-02T15:15:53.821086+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 329,
-    "wins": 90,
-    "losses": 169,
-    "settled": 259,
+    "wins": 91,
+    "losses": 170,
+    "settled": 261,
     "voids": 0,
     "unverified": 58,
-    "pending": 12,
-    "hitRatePct": 34.7
+    "pending": 10,
+    "hitRatePct": 34.9
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 113,
-      "wins": 45,
+      "wins": 46,
       "losses": 28,
-      "settled": 73,
+      "settled": 74,
       "voids": 0,
       "unverified": 35,
-      "pending": 5,
-      "hitRatePct": 61.6
+      "pending": 4,
+      "hitRatePct": 62.2
     },
     "high": {
       "label": "High Risk",
       "total": 175,
       "wins": 33,
-      "losses": 115,
-      "settled": 148,
+      "losses": 116,
+      "settled": 149,
       "voids": 0,
       "unverified": 22,
-      "pending": 5,
-      "hitRatePct": 22.3
+      "pending": 4,
+      "hitRatePct": 22.1
     },
     "watch": {
       "label": "Interessante objekter",
@@ -53,23 +53,23 @@
       "categories": {
         "safe": {
           "total": 5,
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
-          "settled": 0,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
-          "hitRatePct": null
+          "pending": 4,
+          "hitRatePct": 100.0
         },
         "high": {
           "total": 5,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
           "unverified": 0,
-          "pending": 5,
-          "hitRatePct": null
+          "pending": 4,
+          "hitRatePct": 0.0
         },
         "watch": {
           "total": 2,
@@ -1492,7 +1492,12 @@
       "price": 4.15,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1507,7 +1512,12 @@
       "price": 4.28,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1552,7 +1562,12 @@
       "price": 3.36,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -1567,7 +1582,14 @@
       "price": 2.58,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-04",
+        "sourceMatchId": "560730"
       }
     },
     {
@@ -1582,7 +1604,14 @@
       "price": 1.14,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-04",
+        "sourceMatchId": "560730"
       }
     },
     {
@@ -1597,7 +1626,12 @@
       "price": 1.56,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -1627,7 +1661,12 @@
       "price": 18,
       "firstPublishedAt": "2027-01-01T23:49:13.536000+00:00",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -8197,7 +8236,7 @@
         "error": null
       },
       {
-        "provider": "UEFA",
+        "provider": "Sportmonks",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null

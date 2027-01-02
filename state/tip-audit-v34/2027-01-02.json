@@ -427,6 +427,199 @@
           }
         ]
       }
+    },
+    {
+      "id": "28a958af141756b817a22d3a",
+      "editionGeneratedAt": "2027-01-01T23:47:59.735238+00:00",
+      "recordedAt": "2027-01-02T15:15:53.707Z",
+      "summary": {
+        "total": 5,
+        "qualified": 0,
+        "high": 1,
+        "safe": 3,
+        "watch": 1,
+        "withBothFive": 3,
+        "withFormModel": 3,
+        "marketBased": 3,
+        "expertWritten": 0,
+        "modelMarketConflicts": 0,
+        "unverifiedResults": 5
+      },
+      "groups": {
+        "qualified": [],
+        "high": [
+          {
+            "matchId": "559592",
+            "home": "Lorient",
+            "away": "Auxerre",
+            "league": "Ligue 1",
+            "kickoff": "2027-01-02T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 5.75,
+            "probability": 0.2353,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2027-01-01T23:48:19Z",
+            "bookmakerCount": 22,
+            "sourceType": "form_model",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WWLDW",
+              "awayLastFive": "DDLDL",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.2353,
+              "bookmakerImpliedProbability": 0.16479598573880894,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "safe": [
+          {
+            "matchId": "odds:4090dc4cb10ca182aaeceebaf1ec4eea",
+            "home": "Toulouse",
+            "away": "Angers",
+            "league": "Ligue 1",
+            "kickoff": "2027-01-02T20:00:00+00:00",
+            "market": "H",
+            "label": "Hjemmeseier",
+            "price": 1.48,
+            "probability": 0.6382,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2027-01-01T23:48:19Z",
+            "bookmakerCount": 22,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "partial_form",
+              "homeLastFive": "DLWDW",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.6382309214786709,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "odds:906346f7b6b9a79b8e1995cdcbfc8120",
+            "home": "Troyes",
+            "away": "Rennes",
+            "league": "Ligue 1",
+            "kickoff": "2027-01-02T20:00:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.58,
+            "probability": 0.5949,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2027-01-01T23:48:01Z",
+            "bookmakerCount": 9,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "odds_only",
+              "homeLastFive": "",
+              "awayLastFive": "",
+              "modelSample": null,
+              "formModelProbability": null,
+              "bookmakerImpliedProbability": 0.5948717948717949,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": [
+                "home_form_missing",
+                "away_form_missing",
+                "model_unavailable"
+              ]
+            }
+          },
+          {
+            "matchId": "560722",
+            "home": "Bournemouth",
+            "away": "Aston Villa",
+            "league": "Premier League",
+            "kickoff": "2027-01-02T17:30:00+00:00",
+            "market": "O25",
+            "label": "Over 2,5 mål",
+            "price": 1.59,
+            "probability": 0.5985,
+            "probabilitySource": "no_vig_bookmaker_market",
+            "quotedAt": "2027-01-01T23:48:17Z",
+            "bookmakerCount": 8,
+            "sourceType": "bookmaker_market",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "WLDLL",
+              "awayLastFive": "LWWWD",
+              "modelSample": [
+                16,
+                16
+              ],
+              "formModelProbability": 0.5364,
+              "bookmakerImpliedProbability": 0.5984848484848484,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ],
+        "watch": [
+          {
+            "matchId": "559590",
+            "home": "Monaco",
+            "away": "Nice",
+            "league": "Ligue 1",
+            "kickoff": "2027-01-02T20:00:00+00:00",
+            "market": "B",
+            "label": "Borteseier",
+            "price": 3.75,
+            "probability": 0.3135,
+            "probabilitySource": "uncalibrated_form_model",
+            "quotedAt": "2027-01-01T23:48:19Z",
+            "bookmakerCount": 22,
+            "sourceType": "observation",
+            "result": {
+              "status": "not_verified"
+            },
+            "quality": {
+              "evidenceTier": "form_and_model",
+              "homeLastFive": "LWWDD",
+              "awayLastFive": "LLWLW",
+              "modelSample": [
+                14,
+                14
+              ],
+              "formModelProbability": 0.3135,
+              "bookmakerImpliedProbability": 0.2521026296178005,
+              "quoteFresh": true,
+              "quoteMatchesListing": true,
+              "independentlySourcedWrittenExpert": false,
+              "issues": []
+            }
+          }
+        ]
+      }
     }
   ]
 }

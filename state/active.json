@@ -60,7 +60,12 @@
       "publicationKey": "2027-01-02|arsenal|ipswichtown",
       "selectionId": "v40:fbaa84c02fcdbd15c69d",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -122,7 +127,12 @@
       "publicationKey": "2027-01-02|liverpool|coventrycity",
       "selectionId": "v40:979aa6d62cbb56974524",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -184,7 +194,12 @@
       "publicationKey": "2027-01-02|sunderland|hullcity",
       "selectionId": "v40:cdabef81740e7a85b57d",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -221,7 +236,14 @@
       "publicationKey": "2027-01-02|brightonandhovealbion|manunited",
       "selectionId": "v40:1c3502fed1f2ece631e2",
       "result": {
-        "status": "scheduled"
+        "status": "won",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-04",
+        "sourceMatchId": "560730"
       }
     },
     {
@@ -291,7 +313,12 @@
       "publicationKey": "2027-01-02|brentford|crystalpalace",
       "selectionId": "v40:34a246304c472e39ca0c",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 1
+        }
       }
     },
     {
@@ -425,7 +452,12 @@
       "publicationKey": "2027-01-02|arsenal|ipswichtown",
       "selectionId": "v40:fbaa84c02fcdbd15c69d",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -487,7 +519,12 @@
       "publicationKey": "2027-01-02|liverpool|coventrycity",
       "selectionId": "v40:979aa6d62cbb56974524",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -549,7 +586,12 @@
       "publicationKey": "2027-01-02|sunderland|hullcity",
       "selectionId": "v40:cdabef81740e7a85b57d",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     },
     {
@@ -584,7 +626,14 @@
       "publicationKey": "2027-01-02|brightonhove|manunited",
       "selectionId": "v40:8c27828db51e61536dfc",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 4,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-04",
+        "sourceMatchId": "560730"
       }
     },
     {
@@ -20200,7 +20249,12 @@
       "publicationKey": "2027-01-02|nottingham|fulham",
       "selectionId": "v40:f082852fdd60a45b5a5b",
       "result": {
-        "status": "scheduled"
+        "status": "live",
+        "phase": "Live",
+        "score": {
+          "home": 0,
+          "away": 0
+        }
       }
     }
   ],
@@ -20477,6 +20531,6 @@
     ]
   },
   "editionDate": "2027-01-02",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2027-01-02T15:15:53.821086+00:00",
   "editionLocked": true
 }
