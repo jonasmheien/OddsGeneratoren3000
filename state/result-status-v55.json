@@ -4,7 +4,7 @@
     {
       "provider": "football-data.org",
       "state": "checked",
-      "matchedFixtures": 7,
+      "matchedFixtures": 5,
       "error": null
     },
     {
@@ -20,20 +20,26 @@
       "error": null
     },
     {
+      "provider": "Sportmonks",
+      "state": "checked",
+      "matchedFixtures": 0,
+      "error": null
+    },
+    {
       "provider": "football-data.org",
       "state": "checked",
       "matchedFixtures": 0,
       "error": null
     },
     {
-      "provider": "Sportmonks",
+      "provider": "UEFA",
       "state": "checked",
       "matchedFixtures": 0,
       "error": null
     }
   ],
-  "matchedFixtures": 7,
-  "checkedAt": "2027-01-02T15:15:53.821086+00:00",
+  "matchedFixtures": 5,
+  "checkedAt": "2027-01-02T15:18:17.887148+00:00",
   "unresolved": 58,
   "pending": 10
 }
