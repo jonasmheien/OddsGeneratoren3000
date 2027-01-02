@@ -1,6 +1,6 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2027-01-02T15:15:53.821086+00:00",
+  "generatedAt": "2027-01-02T15:45:30.860924+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 329,
@@ -1629,8 +1629,8 @@
         "status": "live",
         "phase": "Live",
         "score": {
-          "home": 0,
-          "away": 1
+          "home": 1,
+          "away": 2
         }
       }
     },
@@ -8214,7 +8214,7 @@
       {
         "provider": "football-data.org",
         "state": "checked",
-        "matchedFixtures": 7,
+        "matchedFixtures": 5,
         "error": null
       },
       {
@@ -8236,13 +8236,13 @@
         "error": null
       },
       {
-        "provider": "Sportmonks",
+        "provider": "UEFA",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null
       }
     ],
-    "matchedFixtures": 7
+    "matchedFixtures": 5
   },
   "publicationPolicy": {
     "version": 53,
