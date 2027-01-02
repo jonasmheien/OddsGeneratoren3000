@@ -34,7 +34,14 @@
       "publicationKey": "2027-01-01|leedsunited|everton",
       "selectionId": "v40:396bc934e99818251cbf",
       "result": {
-        "status": "scheduled"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "560724"
       }
     }
   ],
@@ -7675,6 +7682,6 @@
     ]
   },
   "editionDate": "2027-01-01",
-  "resultUpdatedAt": null,
+  "resultUpdatedAt": "2027-01-02T01:55:25.231869+00:00",
   "editionLocked": true
 }

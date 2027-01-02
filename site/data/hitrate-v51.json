@@ -1,50 +1,50 @@
 {
   "schemaVersion": 51,
-  "generatedAt": "2027-01-01T23:49:13.614605+00:00",
+  "generatedAt": "2027-01-02T01:55:25.231869+00:00",
   "trackedFrom": "2026-11-05T19:10:01.819000+00:00",
   "overall": {
     "total": 329,
-    "wins": 89,
-    "losses": 163,
-    "settled": 252,
+    "wins": 90,
+    "losses": 169,
+    "settled": 259,
     "voids": 0,
-    "unverified": 64,
-    "pending": 13,
-    "hitRatePct": 35.3
+    "unverified": 58,
+    "pending": 12,
+    "hitRatePct": 34.7
   },
   "categories": {
     "safe": {
       "label": "Safe Bets",
       "total": 113,
       "wins": 45,
-      "losses": 27,
-      "settled": 72,
+      "losses": 28,
+      "settled": 73,
       "voids": 0,
-      "unverified": 36,
+      "unverified": 35,
       "pending": 5,
-      "hitRatePct": 62.5
+      "hitRatePct": 61.6
     },
     "high": {
       "label": "High Risk",
       "total": 175,
-      "wins": 32,
-      "losses": 112,
-      "settled": 144,
+      "wins": 33,
+      "losses": 115,
+      "settled": 148,
       "voids": 0,
-      "unverified": 25,
-      "pending": 6,
-      "hitRatePct": 22.2
+      "unverified": 22,
+      "pending": 5,
+      "hitRatePct": 22.3
     },
     "watch": {
       "label": "Interessante objekter",
       "total": 41,
       "wins": 12,
-      "losses": 24,
-      "settled": 36,
+      "losses": 26,
+      "settled": 38,
       "voids": 0,
-      "unverified": 3,
+      "unverified": 1,
       "pending": 2,
-      "hitRatePct": 33.3
+      "hitRatePct": 31.6
     }
   },
   "days": [
@@ -89,32 +89,32 @@
         "safe": {
           "total": 1,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 1,
+          "settled": 1,
           "voids": 0,
-          "unverified": 1,
+          "unverified": 0,
           "pending": 0,
-          "hitRatePct": null
+          "hitRatePct": 0.0
         },
         "high": {
           "total": 5,
-          "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "wins": 1,
+          "losses": 3,
+          "settled": 4,
           "voids": 0,
-          "unverified": 4,
-          "pending": 1,
-          "hitRatePct": null
+          "unverified": 1,
+          "pending": 0,
+          "hitRatePct": 25.0
         },
         "watch": {
           "total": 2,
           "wins": 0,
-          "losses": 0,
-          "settled": 0,
+          "losses": 2,
+          "settled": 2,
           "voids": 0,
-          "unverified": 2,
+          "unverified": 0,
           "pending": 0,
-          "hitRatePct": null
+          "hitRatePct": 0.0
         }
       }
     },
@@ -1642,7 +1642,14 @@
       "price": 1.6,
       "firstPublishedAt": "2027-01-01T19:58:05.564000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "560724"
       }
     },
     {
@@ -1657,7 +1664,14 @@
       "price": 5.59,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562057"
       }
     },
     {
@@ -1687,7 +1701,14 @@
       "price": 3.38,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562050"
       }
     },
     {
@@ -1702,12 +1723,14 @@
       "price": 3.41,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 2,
           "away": 0
-        }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562059"
       }
     },
     {
@@ -1722,7 +1745,14 @@
       "price": 9,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 7,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562049"
       }
     },
     {
@@ -1737,7 +1767,14 @@
       "price": 5,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562060"
       }
     },
     {
@@ -1752,7 +1789,14 @@
       "price": 4.6,
       "firstPublishedAt": "2026-12-31T23:41:58.394000+00:00",
       "result": {
-        "status": "unverified"
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562054"
       }
     },
     {
@@ -8136,6 +8180,24 @@
       },
       {
         "provider": "Sportmonks",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "football-data.org",
+        "state": "checked",
+        "matchedFixtures": 0,
+        "error": null
+      },
+      {
+        "provider": "UEFA",
         "state": "checked",
         "matchedFixtures": 0,
         "error": null

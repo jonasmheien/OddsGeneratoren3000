@@ -3182,7 +3182,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:9529ee7ca79126460eb063f53187f321",
@@ -3715,7 +3715,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:159554f486f93d1d8d4213c570117a0e",
@@ -3798,7 +3798,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:d548fa34308b91eb158670eb18e1deae",
@@ -3882,7 +3882,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:570ec7734e1f7d9e813ab0013291f5f5",
@@ -3905,7 +3905,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:c745f84500717bc671c4cd864624cca8",
@@ -4018,7 +4018,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:159554f486f93d1d8d4213c570117a0e",
@@ -4131,7 +4131,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:570ec7734e1f7d9e813ab0013291f5f5",
@@ -4154,7 +4154,7 @@
       "result": {
         "status": "unverified"
       },
-      "lastHistoricalCheckDay": "2027-01-01"
+      "lastHistoricalCheckDay": "2027-01-02"
     },
     {
       "matchId": "odds:9cb05a2b01f14b556d7c79f7d060f2b9",
@@ -10502,8 +10502,16 @@
         "562054"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562054"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "odds:5fb2429c81f14e98a729e6f7f5019f53",
@@ -10546,8 +10554,16 @@
         "562049"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 7,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562049"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "562060",
@@ -10568,8 +10584,16 @@
         "562060"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562060"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "562050",
@@ -10590,8 +10614,16 @@
         "562050"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562050"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "562059",
@@ -10612,13 +10644,16 @@
         "562059"
       ],
       "result": {
-        "status": "live",
-        "phase": "Live",
+        "status": "won",
         "score": {
           "home": 2,
           "away": 0
-        }
-      }
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562059"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "562057",
@@ -10639,8 +10674,16 @@
         "562057"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "562057"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "560724",
@@ -10661,8 +10704,16 @@
         "560724"
       ],
       "result": {
-        "status": "unverified"
-      }
+        "status": "lost",
+        "score": {
+          "home": 3,
+          "away": 1
+        },
+        "source": "football-data.org",
+        "sourceUrl": "https://api.football-data.org/v4/matches?dateFrom=2026-12-25&dateTo=2027-01-03",
+        "sourceMatchId": "560724"
+      },
+      "settledAt": "2027-01-02T01:55:25.231869+00:00"
     },
     {
       "matchId": "560729",
